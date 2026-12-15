@@ -1,0 +1,6 @@
+# Preserve original EDA, CAM, shell and CSV bytes recorded in SHA256SUMS.
+* -text
+*.zip binary
+*.glb binary
+*.npz binary
+*.png binary
