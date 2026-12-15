@@ -1,0 +1,4 @@
+PASS mock status mmcblk3 allowed
+PASS mock status mmcblk3p1 refused
+PASS mock status mmcblk2 refused
+PASS mock status mmcblk3 refused

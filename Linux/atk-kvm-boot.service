@@ -1,0 +1,16 @@
+[Unit]
+Description=RV1126B C12 read-only TF boot disk for the target computer
+After=local-fs.target sys-kernel-config.mount systemd-modules-load.service
+Wants=sys-kernel-config.mount
+ConditionPathExists=/etc/atk-kvm-boot.conf
+
+[Service]
+Type=oneshot
+EnvironmentFile=/etc/atk-kvm-boot.conf
+ExecStart=/usr/local/sbin/kvm-gadget.sh start ${CARD} ro disk
+ExecStop=/usr/local/sbin/kvm-gadget.sh stop
+RemainAfterExit=yes
+TimeoutStartSec=25
+
+[Install]
+WantedBy=multi-user.target

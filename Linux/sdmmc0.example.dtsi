@@ -1,0 +1,31 @@
+/* Integration template only. Replace labels using the actual ATK BSP.
+ * Define carrier_tf_3v3 as AP2112K EN GPIO0_B0 active high.
+ * Select SDMMC0 CLK/CMD/D[3:0]/DETN pinctrl. Enable CMD/DAT/CD pulls.
+ * Check the inherited DT for any conflicting UHS flags before use.
+ */
+&sdmmc0 {
+    status = "okay";
+    bus-width = <4>;
+    vmmc-supply = <&carrier_tf_3v3>;
+    cap-sd-highspeed;
+    no-1-8-v;
+    max-frequency = <50000000>;
+    /delete-property/ sd-uhs-sdr12;
+    /delete-property/ sd-uhs-sdr25;
+    /delete-property/ sd-uhs-sdr50;
+    /delete-property/ sd-uhs-ddr50;
+    /delete-property/ sd-uhs-sdr104;
+};
+/* After hardware verification, append a block like this with real labels.
+&sdmmc0 {
+    /delete-property/ no-1-8-v;
+    vqmmc-supply = <&atk_verified_sd_io_regulator>;
+    sd-uhs-sdr12;
+    sd-uhs-sdr25;
+    sd-uhs-sdr50;
+    max-frequency = <100000000>;
+};
+ * For SDR12 or SDR25 bring-up keep only verified modes and set clock limit.
+ * Test sd-uhs-ddr50 independently at <= 50000000 after checking host support.
+ * Enable sd-uhs-sdr104 only if tuning and host clock are validated.
+ */

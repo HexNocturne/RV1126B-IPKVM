@@ -1,0 +1,1374 @@
+{
+ "pcbUuid": "0375cb538d63062d",
+ "layers": 6,
+ "nets": {
+  "AUX_P": {
+   "pins": [
+    "C36.1",
+    "U7.3"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 2,
+   "maxMm": 20
+  },
+  "AUX_N": {
+   "pins": [
+    "C35.1",
+    "U7.2"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 2,
+   "maxMm": 20
+  },
+  "CSI_D0_P": {
+   "pins": [
+    "J1.B110",
+    "J2.11"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 20
+  },
+  "CSI_D0_N": {
+   "pins": [
+    "J1.B111",
+    "J2.12"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 20
+  },
+  "CSI_D1_P": {
+   "pins": [
+    "J1.B107",
+    "J2.14"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 20
+  },
+  "CSI_D1_N": {
+   "pins": [
+    "J1.B108",
+    "J2.15"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 20
+  },
+  "CSI_D2_P": {
+   "pins": [
+    "J1.B95",
+    "J2.20"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 20
+  },
+  "CSI_D2_N": {
+   "pins": [
+    "J1.B96",
+    "J2.21"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 20
+  },
+  "CSI_D3_P": {
+   "pins": [
+    "J1.B98",
+    "J2.23"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 20
+  },
+  "CSI_D3_N": {
+   "pins": [
+    "J1.B99",
+    "J2.24"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 20
+  },
+  "CSI_CK_P": {
+   "pins": [
+    "J1.B104",
+    "J2.17"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 20
+  },
+  "CSI_CK_N": {
+   "pins": [
+    "J1.B105",
+    "J2.18"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 20
+  },
+  "MDI0_P": {
+   "pins": [
+    "J4.1",
+    "U1.1"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 20
+  },
+  "MDI0_N": {
+   "pins": [
+    "J4.2",
+    "U1.2"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 20
+  },
+  "MDI1_P": {
+   "pins": [
+    "J4.3",
+    "U1.4"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 20
+  },
+  "MDI1_N": {
+   "pins": [
+    "J4.6",
+    "U1.5"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 20
+  },
+  "MDI2_P": {
+   "pins": [
+    "J4.7",
+    "U1.6"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 20
+  },
+  "MDI2_N": {
+   "pins": [
+    "J4.8",
+    "U1.7"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 20
+  },
+  "MDI3_P": {
+   "pins": [
+    "J4.9",
+    "U1.9"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 20
+  },
+  "MDI3_N": {
+   "pins": [
+    "J4.10",
+    "U1.10"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 20
+  },
+  "USB_P": {
+   "pins": [
+    "J1.B66",
+    "U5.7"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 20
+  },
+  "USB_N": {
+   "pins": [
+    "J1.B65",
+    "U5.8"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 20
+  },
+  "CAM_D0_P": {
+   "pins": [
+    "J1.B92",
+    "U6.35"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 40
+  },
+  "CAM_D0_N": {
+   "pins": [
+    "J1.B93",
+    "U6.36"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 40
+  },
+  "CAM_D1_P": {
+   "pins": [
+    "J1.B89",
+    "U6.37"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 40
+  },
+  "CAM_D1_N": {
+   "pins": [
+    "J1.B90",
+    "U6.38"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 40
+  },
+  "CAM_D2_P": {
+   "pins": [
+    "J1.B77",
+    "U6.41"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 40
+  },
+  "CAM_D2_N": {
+   "pins": [
+    "J1.B78",
+    "U6.42"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 40
+  },
+  "CAM_D3_P": {
+   "pins": [
+    "J1.B80",
+    "U6.43"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 40
+  },
+  "CAM_D3_N": {
+   "pins": [
+    "J1.B81",
+    "U6.44"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 40
+  },
+  "CAM_CK_P": {
+   "pins": [
+    "J1.B86",
+    "U6.39"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 40
+  },
+  "CAM_CK_N": {
+   "pins": [
+    "J1.B87",
+    "U6.40"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 40
+  },
+  "TXA_P": {
+   "pins": [
+    "J9.A2",
+    "U8.4"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 2,
+   "maxMm": 20
+  },
+  "TXA_N": {
+   "pins": [
+    "J9.A3",
+    "U8.5"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 2,
+   "maxMm": 20
+  },
+  "TXB_P": {
+   "pins": [
+    "J9.B2",
+    "U8.6"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 2,
+   "maxMm": 20
+  },
+  "TXB_N": {
+   "pins": [
+    "J9.B3",
+    "U8.7"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 2,
+   "maxMm": 20
+  },
+  "RXA_P": {
+   "pins": [
+    "J9.A11",
+    "U8.9"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 2,
+   "maxMm": 20
+  },
+  "RXA_N": {
+   "pins": [
+    "J9.A10",
+    "U8.10"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 2,
+   "maxMm": 20
+  },
+  "RXB_P": {
+   "pins": [
+    "J9.B11",
+    "U8.1"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 2,
+   "maxMm": 20
+  },
+  "RXB_N": {
+   "pins": [
+    "J9.B10",
+    "U8.2"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 2,
+   "maxMm": 20
+  },
+  "DP0_P": {
+   "pins": [
+    "U8.19",
+    "U7.6"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 2,
+   "maxMm": 20
+  },
+  "DP0_N": {
+   "pins": [
+    "U8.18",
+    "U7.7"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 2,
+   "maxMm": 20
+  },
+  "DP1_P": {
+   "pins": [
+    "U8.16",
+    "U7.9"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 2,
+   "maxMm": 20
+  },
+  "DP1_N": {
+   "pins": [
+    "U8.15",
+    "U7.10"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 2,
+   "maxMm": 20
+  },
+  "TMC_P": {
+   "pins": [
+    "U6.3",
+    "U7.45"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 20
+  },
+  "TMC_N": {
+   "pins": [
+    "U6.2",
+    "U7.44"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 20
+  },
+  "TM0_P": {
+   "pins": [
+    "U6.6",
+    "U7.47"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 20
+  },
+  "TM0_N": {
+   "pins": [
+    "U6.5",
+    "U7.46"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 20
+  },
+  "TM1_P": {
+   "pins": [
+    "U6.9",
+    "U7.49"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 20
+  },
+  "TM1_N": {
+   "pins": [
+    "U6.8",
+    "U7.48"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 20
+  },
+  "TM2_P": {
+   "pins": [
+    "U6.12",
+    "U7.51"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 20
+  },
+  "TM2_N": {
+   "pins": [
+    "U6.11",
+    "U7.50"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 1,
+   "maxMm": 20
+  },
+  "B_P": {
+   "pins": [
+    "J3.3",
+    "U5.2",
+    "TV1.1"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 2,
+   "maxMm": 20
+  },
+  "B_N": {
+   "pins": [
+    "J3.2",
+    "U5.1",
+    "TV2.1"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 2,
+   "maxMm": 20
+  },
+  "C_P": {
+   "pins": [
+    "U5.4",
+    "TV3.1",
+    "J9.A6",
+    "J9.B6"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 2,
+   "maxMm": 40
+  },
+  "C_N": {
+   "pins": [
+    "U5.3",
+    "TV4.1",
+    "J9.A7",
+    "J9.B7"
+   ],
+   "layers": [
+    1,
+    2
+   ],
+   "maxVias": 2,
+   "maxMm": 40
+  },
+  "SOT_P": {
+   "pins": [
+    "J1.B71",
+    "C76.1"
+   ],
+   "layers": [
+    1,
+    2,
+    16
+   ],
+   "maxVias": 2,
+   "maxMm": 30
+  },
+  "SOT_N": {
+   "pins": [
+    "J1.B72",
+    "C77.1"
+   ],
+   "layers": [
+    1,
+    2,
+    16
+   ],
+   "maxVias": 2,
+   "maxMm": 30
+  },
+  "SIT_P": {
+   "pins": [
+    "U15.3",
+    "C76.2"
+   ],
+   "layers": [
+    1,
+    2,
+    16
+   ],
+   "maxVias": 2,
+   "maxMm": 30
+  },
+  "SIT_N": {
+   "pins": [
+    "U15.4",
+    "C77.2"
+   ],
+   "layers": [
+    1,
+    2,
+    16
+   ],
+   "maxVias": 2,
+   "maxMm": 30
+  },
+  "SIR_P": {
+   "pins": [
+    "J1.B74",
+    "U15.7"
+   ],
+   "layers": [
+    1,
+    2,
+    16
+   ],
+   "maxVias": 2,
+   "maxMm": 30
+  },
+  "SIR_N": {
+   "pins": [
+    "J1.B75",
+    "U15.8"
+   ],
+   "layers": [
+    1,
+    2,
+    16
+   ],
+   "maxVias": 2,
+   "maxMm": 30
+  },
+  "SBT_P": {
+   "pins": [
+    "J3.6",
+    "U15.19"
+   ],
+   "layers": [
+    1,
+    2,
+    16
+   ],
+   "maxVias": 2,
+   "maxMm": 30
+  },
+  "SBT_N": {
+   "pins": [
+    "J3.5",
+    "U15.18"
+   ],
+   "layers": [
+    1,
+    2,
+    16
+   ],
+   "maxVias": 2,
+   "maxMm": 30
+  },
+  "SBR_P": {
+   "pins": [
+    "J3.9",
+    "U15.17"
+   ],
+   "layers": [
+    1,
+    2,
+    16
+   ],
+   "maxVias": 2,
+   "maxMm": 30
+  },
+  "SBR_N": {
+   "pins": [
+    "J3.8",
+    "U15.16"
+   ],
+   "layers": [
+    1,
+    2,
+    16
+   ],
+   "maxVias": 2,
+   "maxMm": 30
+  },
+  "SCT_P": {
+   "pins": [
+    "U8.26",
+    "U15.15"
+   ],
+   "layers": [
+    1,
+    2,
+    16
+   ],
+   "maxVias": 2,
+   "maxMm": 30
+  },
+  "SCT_N": {
+   "pins": [
+    "U8.25",
+    "U15.14"
+   ],
+   "layers": [
+    1,
+    2,
+    16
+   ],
+   "maxVias": 2,
+   "maxMm": 30
+  },
+  "SCR_P": {
+   "pins": [
+    "U8.28",
+    "U15.13"
+   ],
+   "layers": [
+    1,
+    2,
+    16
+   ],
+   "maxVias": 2,
+   "maxMm": 30
+  },
+  "SCR_N": {
+   "pins": [
+    "U8.27",
+    "U15.12"
+   ],
+   "layers": [
+    1,
+    2,
+    16
+   ],
+   "maxVias": 2,
+   "maxMm": 30
+  },
+  "RXC": {
+   "pins": [
+    "J1.A10",
+    "R58.1"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 38.1
+  },
+  "RXEN": {
+   "pins": [
+    "J1.A11",
+    "R59.1"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 38.1
+  },
+  "RX0": {
+   "pins": [
+    "J1.A12",
+    "R60.1"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 38.1
+  },
+  "RX1": {
+   "pins": [
+    "J1.A13",
+    "R61.1"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 38.1
+  },
+  "RX2": {
+   "pins": [
+    "J1.A14",
+    "R62.1"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 38.1
+  },
+  "RX3": {
+   "pins": [
+    "J1.A15",
+    "R63.1"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 38.1
+  },
+  "TXC": {
+   "pins": [
+    "J1.A17",
+    "U1.20"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 38.1
+  },
+  "TXEN": {
+   "pins": [
+    "J1.A19",
+    "U1.19"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 38.1
+  },
+  "TX0": {
+   "pins": [
+    "J1.A20",
+    "U1.18"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 38.1
+  },
+  "TX1": {
+   "pins": [
+    "J1.A21",
+    "U1.17"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 38.1
+  },
+  "TX2": {
+   "pins": [
+    "J1.A22",
+    "U1.16"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 38.1
+  },
+  "TX3": {
+   "pins": [
+    "J1.A23",
+    "U1.15"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 38.1
+  },
+  "PRXC": {
+   "pins": [
+    "U1.27",
+    "R58.2"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 5
+  },
+  "PRXEN": {
+   "pins": [
+    "U1.26",
+    "R59.2"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 5
+  },
+  "PRX0": {
+   "pins": [
+    "U1.25",
+    "R60.2"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 5
+  },
+  "PRX1": {
+   "pins": [
+    "U1.24",
+    "R61.2"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 5
+  },
+  "PRX2": {
+   "pins": [
+    "U1.23",
+    "R62.2"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 5
+  },
+  "PRX3": {
+   "pins": [
+    "U1.22",
+    "R63.2"
+   ],
+   "layers": [
+    1
+   ],
+   "maxVias": 0,
+   "maxMm": 5
+  }
+ },
+ "groups": [
+  {
+   "name": "AUX",
+   "nets": [
+    "AUX_P",
+    "AUX_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "CSI_D0",
+   "nets": [
+    "CSI_D0_P",
+    "CSI_D0_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "CSI_D1",
+   "nets": [
+    "CSI_D1_P",
+    "CSI_D1_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "CSI_D2",
+   "nets": [
+    "CSI_D2_P",
+    "CSI_D2_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "CSI_D3",
+   "nets": [
+    "CSI_D3_P",
+    "CSI_D3_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "CSI_CK",
+   "nets": [
+    "CSI_CK_P",
+    "CSI_CK_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "MDI0",
+   "nets": [
+    "MDI0_P",
+    "MDI0_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "MDI1",
+   "nets": [
+    "MDI1_P",
+    "MDI1_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "MDI2",
+   "nets": [
+    "MDI2_P",
+    "MDI2_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "MDI3",
+   "nets": [
+    "MDI3_P",
+    "MDI3_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "USB",
+   "nets": [
+    "USB_P",
+    "USB_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "CAM_D0",
+   "nets": [
+    "CAM_D0_P",
+    "CAM_D0_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "CAM_D1",
+   "nets": [
+    "CAM_D1_P",
+    "CAM_D1_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "CAM_D2",
+   "nets": [
+    "CAM_D2_P",
+    "CAM_D2_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "CAM_D3",
+   "nets": [
+    "CAM_D3_P",
+    "CAM_D3_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "CAM_CK",
+   "nets": [
+    "CAM_CK_P",
+    "CAM_CK_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "TXA",
+   "nets": [
+    "TXA_P",
+    "TXA_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "TXB",
+   "nets": [
+    "TXB_P",
+    "TXB_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "RXA",
+   "nets": [
+    "RXA_P",
+    "RXA_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "RXB",
+   "nets": [
+    "RXB_P",
+    "RXB_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "DP0",
+   "nets": [
+    "DP0_P",
+    "DP0_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "DP1",
+   "nets": [
+    "DP1_P",
+    "DP1_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "TMC",
+   "nets": [
+    "TMC_P",
+    "TMC_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "TM0",
+   "nets": [
+    "TM0_P",
+    "TM0_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "TM1",
+   "nets": [
+    "TM1_P",
+    "TM1_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "TM2",
+   "nets": [
+    "TM2_P",
+    "TM2_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "B",
+   "nets": [
+    "B_P",
+    "B_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "C",
+   "nets": [
+    "C_P",
+    "C_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "SOT",
+   "nets": [
+    "SOT_P",
+    "SOT_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "SIT",
+   "nets": [
+    "SIT_P",
+    "SIT_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "SIR",
+   "nets": [
+    "SIR_P",
+    "SIR_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "SBT",
+   "nets": [
+    "SBT_P",
+    "SBT_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "SBR",
+   "nets": [
+    "SBR_P",
+    "SBR_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "SCT",
+   "nets": [
+    "SCT_P",
+    "SCT_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "SCR",
+   "nets": [
+    "SCR_P",
+    "SCR_N"
+   ],
+   "maxSpreadMm": 0.2
+  },
+  {
+   "name": "RX",
+   "nets": [
+    "RXC",
+    "RXEN",
+    "RX0",
+    "RX1",
+    "RX2",
+    "RX3"
+   ],
+   "maxSpreadMm": 1.0
+  },
+  {
+   "name": "TX",
+   "nets": [
+    "TXC",
+    "TXEN",
+    "TX0",
+    "TX1",
+    "TX2",
+    "TX3"
+   ],
+   "maxSpreadMm": 1.0
+  },
+  {
+   "name": "PRX",
+   "nets": [
+    "PRXC",
+    "PRXEN",
+    "PRX0",
+    "PRX1",
+    "PRX2",
+    "PRX3"
+   ],
+   "maxSpreadMm": 1.0
+  }
+ ]
+}

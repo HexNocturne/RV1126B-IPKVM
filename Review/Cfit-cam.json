@@ -1,0 +1,40 @@
+{
+  "status": "passed",
+  "issues": [],
+  "limitations": [],
+  "coverage": {
+    "orderedCopperLayers": [
+      ".gtl",
+      ".g1",
+      ".g2",
+      ".g3",
+      ".g4",
+      ".gbl"
+    ],
+    "viaDrills": {
+      "ipcVias": 602,
+      "verifiedVias": 602,
+      "spacingHoles": 602,
+      "excludedConflictingHits": 0,
+      "minRequiredGapMm": 0.2,
+      "ipcMatchToleranceMm": 0.003,
+      "uniqueRoundDrills": 691,
+      "viaSubsetHoles": 602
+    },
+    "testPoints": 1602,
+    "verifiedViaInPadProbes": 0,
+    "ipcMechanicalHoles": 18,
+    "drillShapes": 1293,
+    "testedNets": 195,
+    "copperIslands": 3122
+  },
+  "inputsSha256": {
+    "Cfit-rel/gerber.zip": "7a97b86d7f12980d09bcf7ec56c157be3bb8d9e3c3b616052e056c22815f4a23",
+    "Cfit-rel/board.356": "2e32d4ff6cb7b47a8ecd2aa02f94bbc5fbb8dcc4380658aed6914b05410f6b06"
+  },
+  "parserNotes": [
+    "<unknown>:11 \"G90\": G90 header statement found after end of header",
+    "<unknown>:19 \"G90\": G90 header statement found after end of header",
+    "<unknown>:33 \"G90\": G90 header statement found after end of header"
+  ]
+}
