@@ -1,0 +1,260 @@
+{
+  "sha256": {
+    "gerber": "da7fd4a501a1f63fe277a96586cf0087c7a38b5197cf0d8d7f9229785437d6f6",
+    "ipc": "6dad8aa583df8a058b7278f759ece4f08d6c5fcc2acaab8e2bed2495c9d766a1",
+    "si": "a7cc5c26e631b84f56d8b6e6cd8bf4e99dacdde8acc5e5ad0dd8560697992251"
+  },
+  "temperatureC": 60.0,
+  "wallMm": 0.02,
+  "layerCopperMm": [
+    0.035,
+    0.0152,
+    0.0152,
+    0.0152,
+    0.0152,
+    0.035
+  ],
+  "layerCentersMm": [
+    0.0,
+    0.1245,
+    0.6897,
+    0.8137,
+    1.3789,
+    1.5034
+  ],
+  "rhoMilliOhmMm": 0.019950127999999998,
+  "rails": {
+    "SYS_5V": {
+      "source": "L5.2",
+      "loadsA": {
+        "J1.A117": 0.25,
+        "J1.A118": 0.25,
+        "J1.A119": 0.25,
+        "J1.A120": 0.25
+      },
+      "refinements": [
+        {
+          "meshScaleMm": 0.2,
+          "nodes": 11071,
+          "triangles": 20946,
+          "barrels": 6,
+          "kclMaxA": 1.340705324537339e-12,
+          "energyResidualMw": 7.482015007553855e-12,
+          "areaChangePct": -0.010356,
+          "loadDropMv": {
+            "J1.A117": 9.4372471,
+            "J1.A118": 9.1834461,
+            "J1.A119": 9.0290159,
+            "J1.A120": 8.8803936
+          },
+          "maxDropMv": 9.4372471,
+          "lossMw": 9.1325257
+        },
+        {
+          "meshScaleMm": 0.1,
+          "nodes": 23652,
+          "triangles": 45099,
+          "barrels": 6,
+          "kclMaxA": 9.487965968446588e-13,
+          "energyResidualMw": 4.217071136736195e-12,
+          "areaChangePct": -0.010356,
+          "loadDropMv": {
+            "J1.A117": 9.4908695,
+            "J1.A118": 9.2356729,
+            "J1.A119": 9.0788584,
+            "J1.A120": 8.9249467
+          },
+          "maxDropMv": 9.4908695,
+          "lossMw": 9.1825869
+        },
+        {
+          "meshScaleMm": 0.05,
+          "nodes": 77760,
+          "triangles": 151225,
+          "barrels": 6,
+          "kclMaxA": 9.316991622654314e-13,
+          "energyResidualMw": 9.823253321883385e-12,
+          "areaChangePct": -0.010356,
+          "loadDropMv": {
+            "J1.A117": 9.5184016,
+            "J1.A118": 9.2631884,
+            "J1.A119": 9.101924,
+            "J1.A120": 8.9449038
+          },
+          "maxDropMv": 9.5184016,
+          "lossMw": 9.2071045
+        }
+      ],
+      "maxLastChangeMv": 0.0275321,
+      "maxLastChangePctOfPeak": 0.28925
+    },
+    "ETH_3V3": {
+      "source": "U2.5",
+      "loadsA": {
+        "U1.11": 0.0341,
+        "U1.40": 0.033,
+        "U1.28": 0.0308,
+        "U1.29": 0.0627
+      },
+      "refinements": [
+        {
+          "meshScaleMm": 0.2,
+          "nodes": 15498,
+          "triangles": 28627,
+          "barrels": 17,
+          "kclMaxA": 7.952527525389996e-12,
+          "energyResidualMw": 1.4106626977650194e-10,
+          "areaChangePct": -0.033465,
+          "loadDropMv": {
+            "U1.11": 18.8608335,
+            "U1.40": 18.241185,
+            "U1.28": 15.5204844,
+            "U1.29": 15.5263976
+          },
+          "maxDropMv": 18.8608335,
+          "lossMw": 2.6966496
+        },
+        {
+          "meshScaleMm": 0.1,
+          "nodes": 22769,
+          "triangles": 41247,
+          "barrels": 17,
+          "kclMaxA": 8.165135234605714e-12,
+          "energyResidualMw": 1.447286734901354e-10,
+          "areaChangePct": -0.033465,
+          "loadDropMv": {
+            "U1.11": 18.9344844,
+            "U1.40": 18.3137721,
+            "U1.28": 15.5906389,
+            "U1.29": 15.596205
+          },
+          "maxDropMv": 18.9344844,
+          "lossMw": 2.7080941
+        },
+        {
+          "meshScaleMm": 0.05,
+          "nodes": 52614,
+          "triangles": 96941,
+          "barrels": 17,
+          "kclMaxA": 8.512107685376691e-12,
+          "energyResidualMw": 1.5372370043564842e-10,
+          "areaChangePct": -0.033465,
+          "loadDropMv": {
+            "U1.11": 18.9734106,
+            "U1.40": 18.3496344,
+            "U1.28": 15.6237212,
+            "U1.29": 15.6293025
+          },
+          "maxDropMv": 18.9734106,
+          "lossMw": 2.7136991
+        }
+      ],
+      "maxLastChangeMv": 0.0389262,
+      "maxLastChangePctOfPeak": 0.20516
+    },
+    "VIN": {
+      "source": "D4.1",
+      "loadsA": {
+        "U14.3": 1.0
+      },
+      "refinements": [
+        {
+          "meshScaleMm": 0.2,
+          "nodes": 4935,
+          "triangles": 8986,
+          "barrels": 2,
+          "kclMaxA": 8.559375430650107e-12,
+          "energyResidualMw": 5.594671392827877e-10,
+          "areaChangePct": -0.005133,
+          "loadDropMv": {
+            "U14.3": 82.8162104
+          },
+          "maxDropMv": 82.8162104,
+          "lossMw": 82.8162104
+        },
+        {
+          "meshScaleMm": 0.1,
+          "nodes": 14057,
+          "triangles": 26452,
+          "barrels": 2,
+          "kclMaxA": 6.412204101025054e-12,
+          "energyResidualMw": 3.0166802389430813e-10,
+          "areaChangePct": -0.005133,
+          "loadDropMv": {
+            "U14.3": 82.9433575
+          },
+          "maxDropMv": 82.9433575,
+          "lossMw": 82.9433575
+        },
+        {
+          "meshScaleMm": 0.05,
+          "nodes": 50269,
+          "triangles": 97343,
+          "barrels": 2,
+          "kclMaxA": 1.4017453864312301e-11,
+          "energyResidualMw": 9.878391438178369e-10,
+          "areaChangePct": -0.005133,
+          "loadDropMv": {
+            "U14.3": 82.9996265
+          },
+          "maxDropMv": 82.9996265,
+          "lossMw": 82.9996265
+        }
+      ],
+      "maxLastChangeMv": 0.056269,
+      "maxLastChangePctOfPeak": 0.06779
+    },
+    "BARREL": {
+      "source": "J7.1",
+      "loadsA": {
+        "D4.2": 1.0
+      },
+      "refinements": [
+        {
+          "meshScaleMm": 0.2,
+          "nodes": 2364,
+          "triangles": 4387,
+          "barrels": 1,
+          "kclMaxA": 8.804068585277491e-14,
+          "energyResidualMw": 9.530154443382344e-13,
+          "areaChangePct": -0.010445,
+          "loadDropMv": {
+            "D4.2": 7.8932433
+          },
+          "maxDropMv": 7.8932433,
+          "lossMw": 7.8932433
+        },
+        {
+          "meshScaleMm": 0.1,
+          "nodes": 5786,
+          "triangles": 11098,
+          "barrels": 1,
+          "kclMaxA": 2.5557334026871104e-13,
+          "energyResidualMw": 1.1599610161283636e-12,
+          "areaChangePct": -0.010445,
+          "loadDropMv": {
+            "D4.2": 7.9263268
+          },
+          "maxDropMv": 7.9263268,
+          "lossMw": 7.9263268
+        },
+        {
+          "meshScaleMm": 0.05,
+          "nodes": 20895,
+          "triangles": 41048,
+          "barrels": 1,
+          "kclMaxA": 7.12874204111813e-13,
+          "energyResidualMw": 4.853006885241484e-12,
+          "areaChangePct": -0.010445,
+          "loadDropMv": {
+            "D4.2": 7.9412699
+          },
+          "maxDropMv": 7.9412699,
+          "lossMw": 7.9412699
+        }
+      ],
+      "maxLastChangeMv": 0.0149431,
+      "maxLastChangePctOfPeak": 0.18817
+    }
+  }
+}

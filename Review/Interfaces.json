@@ -1,0 +1,300 @@
+{
+  "status": "pass",
+  "errors": [],
+  "exactNets": 139,
+  "pinChecks": 131,
+  "valueChecks": 34,
+  "routeCount": 88,
+  "pairSkewMm": {
+    "AUX": 0.019068,
+    "CSI_D0": 0.004621,
+    "CSI_D1": 0.004621,
+    "CSI_D2": 0.007955,
+    "CSI_D3": 0.00321,
+    "CSI_CK": 0.017126,
+    "MDI0": 0.0,
+    "MDI1": 0.0,
+    "MDI2": 0.0,
+    "MDI3": 0.0,
+    "USB": 0.118018,
+    "CAM_D0": 0.056425,
+    "CAM_D1": 0.062414,
+    "CAM_D2": 0.072194,
+    "CAM_D3": 0.04961,
+    "CAM_CK": 0.016945,
+    "TXA": 0.032028,
+    "TXB": 0.030962,
+    "RXA": 0.029418,
+    "RXB": 0.098069,
+    "DP0": 0.003904,
+    "DP1": 0.017216,
+    "TMC": 0.030607,
+    "TM0": 0.074482,
+    "TM1": 0.065746,
+    "TM2": 0.085111,
+    "B": 0.045217,
+    "C": 0.19284,
+    "SOT": 0.026049,
+    "SIT": 0.007374,
+    "SIR": 1e-06,
+    "SBT": 0.004317,
+    "SBR": 0.064005,
+    "SCT": 0.134165,
+    "SCR": 0.024214
+  },
+  "lengthsMm": {
+    "AUX_P": 11.948829,
+    "AUX_N": 11.967897,
+    "CSI_D0_P": 16.154441,
+    "CSI_D0_N": 16.14982,
+    "CSI_D1_P": 16.154441,
+    "CSI_D1_N": 16.14982,
+    "CSI_D2_P": 16.158067,
+    "CSI_D2_N": 16.150111,
+    "CSI_D3_P": 16.147041,
+    "CSI_D3_N": 16.143831,
+    "CSI_CK_P": 16.147027,
+    "CSI_CK_N": 16.129901,
+    "MDI0_P": 19.073073,
+    "MDI0_N": 19.073073,
+    "MDI1_P": 18.094712,
+    "MDI1_N": 18.094712,
+    "MDI2_P": 17.33681,
+    "MDI2_N": 17.33681,
+    "MDI3_P": 17.879321,
+    "MDI3_N": 17.879321,
+    "USB_P": 12.042758,
+    "USB_N": 12.160776,
+    "CAM_D0_P": 20.489907,
+    "CAM_D0_N": 20.546332,
+    "CAM_D1_P": 20.507208,
+    "CAM_D1_N": 20.569622,
+    "CAM_D2_P": 19.991103,
+    "CAM_D2_N": 20.063297,
+    "CAM_D3_P": 20.77402,
+    "CAM_D3_N": 20.72441,
+    "CAM_CK_P": 20.473562,
+    "CAM_CK_N": 20.490506,
+    "TXA_P": 4.12974,
+    "TXA_N": 4.161768,
+    "TXB_P": 6.17928,
+    "TXB_N": 6.148318,
+    "RXA_P": 3.766776,
+    "RXA_N": 3.796194,
+    "RXB_P": 5.419477,
+    "RXB_N": 5.517546,
+    "DP0_P": 8.582605,
+    "DP0_N": 8.586509,
+    "DP1_P": 8.613451,
+    "DP1_N": 8.596235,
+    "TMC_P": 7.364677,
+    "TMC_N": 7.395284,
+    "TM0_P": 6.962843,
+    "TM0_N": 7.037325,
+    "TM1_P": 7.627625,
+    "TM1_N": 7.561879,
+    "TM2_P": 8.108075,
+    "TM2_N": 8.022964,
+    "B_P": 18.25808,
+    "B_N": 18.212862,
+    "C_P": 38.247062,
+    "C_N": 38.439902,
+    "SOT_P": 10.321674,
+    "SOT_N": 10.295625,
+    "SIT_P": 3.501077,
+    "SIT_N": 3.508451,
+    "SIR_P": 16.518244,
+    "SIR_N": 16.518245,
+    "SBT_P": 13.281496,
+    "SBT_N": 13.285813,
+    "SBR_P": 17.67421,
+    "SBR_N": 17.738215,
+    "SCT_P": 25.38704,
+    "SCT_N": 25.252875,
+    "SCR_P": 24.519926,
+    "SCR_N": 24.54414,
+    "RXC": 26.58598,
+    "RXEN": 26.442975,
+    "RX0": 26.291168,
+    "RX1": 26.129361,
+    "RX2": 25.959553,
+    "RX3": 25.745746,
+    "PRXC": 3.625684,
+    "PRXEN": 3.768952,
+    "PRX0": 3.921162,
+    "PRX1": 4.082661,
+    "PRX2": 4.252983,
+    "PRX3": 4.431033,
+    "TXC": 25.364645,
+    "TXEN": 24.826485,
+    "TX0": 24.795027,
+    "TX1": 24.770784,
+    "TX2": 24.753891,
+    "TX3": 24.744075
+  },
+  "usbCData": {
+    "netTotalCopperMm": {
+      "C_P": 38.247062,
+      "C_N": 38.439902
+    },
+    "netTotalAbsDiffMm": 0.19284,
+    "netTotalUsedAsPathSkew": false,
+    "activeCopperBudgetMm": 0.2,
+    "branchesCsvChecked": true,
+    "contacts": {
+      "A": {
+        "C_P": {
+          "L1_mm": 1.103821,
+          "L3_mm": 0.0,
+          "L6_mm": 36.397164,
+          "via_barrel_mm": 1.5034,
+          "active_vias": 1,
+          "open_trace_mm": 0.746076,
+          "open_via_mm": 1.5034,
+          "start": "U5.4",
+          "end": "J9.A6",
+          "activeCopperMm": 37.500986
+        },
+        "C_N": {
+          "L1_mm": 0.932768,
+          "L3_mm": 0.0,
+          "L6_mm": 36.413888,
+          "via_barrel_mm": 1.5034,
+          "active_vias": 1,
+          "open_trace_mm": 1.093245,
+          "open_via_mm": 1.5034,
+          "start": "U5.3",
+          "end": "J9.A7",
+          "activeCopperMm": 37.346656
+        },
+        "activeCopperAbsDiffMm": 0.15433,
+        "activeIncludingBarrelAbsDiffMm": 0.15433,
+        "inclJ1ToU5CopperAbsDiffMm": 0.036312
+      },
+      "B": {
+        "C_P": {
+          "L1_mm": 0.746076,
+          "L3_mm": 0.0,
+          "L6_mm": 34.852126,
+          "via_barrel_mm": 1.5034,
+          "active_vias": 1,
+          "open_trace_mm": 2.64886,
+          "open_via_mm": 1.5034,
+          "start": "U5.4",
+          "end": "J9.B6",
+          "activeCopperMm": 35.598202
+        },
+        "C_N": {
+          "L1_mm": 1.093245,
+          "L3_mm": 0.0,
+          "L6_mm": 34.489095,
+          "via_barrel_mm": 1.5034,
+          "active_vias": 1,
+          "open_trace_mm": 2.857561,
+          "open_via_mm": 1.5034,
+          "start": "U5.3",
+          "end": "J9.B7",
+          "activeCopperMm": 35.58234
+        },
+        "activeCopperAbsDiffMm": 0.015862,
+        "activeIncludingBarrelAbsDiffMm": 0.015862,
+        "inclJ1ToU5CopperAbsDiffMm": 0.102156
+      }
+    }
+  },
+  "maxMdiMm": 19.073073,
+  "rxCopperSpreadMm": 0.035758,
+  "txCopperSpreadMm": 0.620569,
+  "mipiDataMinusClockMm": {
+    "CAM_D0": 0.036085,
+    "CAM_D1": 0.05638,
+    "CAM_D2": -0.454834,
+    "CAM_D3": 0.267181,
+    "CSI_D0": 0.013667,
+    "CSI_D1": 0.013667,
+    "CSI_D2": 0.015625,
+    "CSI_D3": 0.006972
+  },
+  "usbSsPaths": {
+    "SOT SIT SBT": {
+      "mmPN": [
+        27.104246,
+        27.089888
+      ],
+      "absDiffMm": 0.014358,
+      "viaCountPN": [
+        0,
+        0
+      ],
+      "overTwoVias": false
+    },
+    "SIR SBR": {
+      "mmPN": [
+        34.192454,
+        34.25646
+      ],
+      "absDiffMm": 0.064006,
+      "viaCountPN": [
+        1,
+        1
+      ],
+      "overTwoVias": false
+    },
+    "SOT SIT SCT TXA": {
+      "mmPN": [
+        43.33953,
+        43.218719
+      ],
+      "absDiffMm": 0.120812,
+      "viaCountPN": [
+        2,
+        2
+      ],
+      "overTwoVias": false
+    },
+    "SIR SCR RXB": {
+      "mmPN": [
+        46.457647,
+        46.579931
+      ],
+      "absDiffMm": 0.122284,
+      "viaCountPN": [
+        4,
+        4
+      ],
+      "overTwoVias": true
+    },
+    "SOT SIT SCT TXB": {
+      "mmPN": [
+        45.38907,
+        45.205269
+      ],
+      "absDiffMm": 0.183801,
+      "viaCountPN": [
+        4,
+        4
+      ],
+      "overTwoVias": true
+    },
+    "SIR SCR RXA": {
+      "mmPN": [
+        44.804946,
+        44.858579
+      ],
+      "absDiffMm": 0.053633,
+      "viaCountPN": [
+        4,
+        4
+      ],
+      "overTwoVias": true
+    }
+  },
+  "allPinCount": 1006,
+  "sha256": {
+    "Review/pcb-netlist.json": "ba3de1c3cba1ec8a53a7250c40b50b4bd5a7faf273fafae545aca9319cba8da9",
+    "Review/schematic-netlist.json": "bdba979230b46c0037dc93188a44e7e90223129f14719b100be85a9136c4b954",
+    "Review/Cfit-routes.json": "dbfa56b787fd549682eff1062870fff3cd67ba9de3cf75a9956468057ab64f79",
+    "Assembly/Pinmap.csv": "7a1fe5b086cd68789683e61054071f10cebda4f746cbb86c3fc2f7245469da5e",
+    "Review/USB/UsbBranches.csv": "67f3803426de875ed2f0d2352d6c4a9e9d24b77bb2223a4f8ef3304c4459cca1"
+  }
+}

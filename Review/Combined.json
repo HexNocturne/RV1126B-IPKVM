@@ -1,0 +1,152 @@
+{
+  "all": {
+    "total": 2592,
+    "better": 2494,
+    "equal": 35,
+    "worse": 63,
+    "max_delta": 1.2113,
+    "worst": [
+      "C POL0 RX",
+      "paired_return",
+      0.5,
+      0.8,
+      1.25,
+      "near",
+      50,
+      2.7066,
+      3.9179,
+      1.2113
+    ]
+  },
+  "paths": {
+    "C A HS": {
+      "total": 432,
+      "better": 417,
+      "equal": 0,
+      "worse": 15,
+      "max_delta": 0.0863,
+      "worst": [
+        "C A HS",
+        "nominal",
+        0.5,
+        0.8,
+        0.75,
+        "far",
+        100,
+        5.3696,
+        5.4559,
+        0.0863
+      ]
+    },
+    "C B HS": {
+      "total": 432,
+      "better": 420,
+      "equal": 0,
+      "worse": 12,
+      "max_delta": 0.0528,
+      "worst": [
+        "C B HS",
+        "nominal",
+        0.5,
+        0.8,
+        1.25,
+        "near",
+        50,
+        23.2742,
+        23.327,
+        0.0528
+      ]
+    },
+    "C POL0 RX": {
+      "total": 432,
+      "better": 407,
+      "equal": 16,
+      "worse": 9,
+      "max_delta": 1.2113,
+      "worst": [
+        "C POL0 RX",
+        "paired_return",
+        0.5,
+        0.8,
+        1.25,
+        "near",
+        50,
+        2.7066,
+        3.9179,
+        1.2113
+      ]
+    },
+    "C POL0 TX": {
+      "total": 432,
+      "better": 419,
+      "equal": 0,
+      "worse": 13,
+      "max_delta": 1.1717,
+      "worst": [
+        "C POL0 TX",
+        "nominal",
+        0.5,
+        0.8,
+        1.25,
+        "far",
+        50,
+        4.3092,
+        5.4809,
+        1.1717
+      ]
+    },
+    "C POL1 RX": {
+      "total": 432,
+      "better": 400,
+      "equal": 19,
+      "worse": 13,
+      "max_delta": 0.7196,
+      "worst": [
+        "C POL1 RX",
+        "paired_return",
+        0.5,
+        0.8,
+        1.25,
+        "near",
+        50,
+        3.1983,
+        3.9179,
+        0.7196
+      ]
+    },
+    "C POL1 TX": {
+      "total": 432,
+      "better": 431,
+      "equal": 0,
+      "worse": 1,
+      "max_delta": 0.1418,
+      "worst": [
+        "C POL1 TX",
+        "nominal",
+        1.5,
+        1.1,
+        1.0,
+        "far",
+        50,
+        9.5025,
+        9.6443,
+        0.1418
+      ]
+    }
+  },
+  "envelope": {
+    "total": 24,
+    "better": 24,
+    "equal": 0,
+    "worse": 0,
+    "max_delta": -0.0351,
+    "worst": [
+      "C A HS",
+      500,
+      3.0068,
+      2.9717,
+      -0.0351
+    ]
+  },
+  "crosscheck": 384
+}

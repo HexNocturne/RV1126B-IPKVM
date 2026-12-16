@@ -1,1 +1,0 @@
-PASS: all native group memberships, lengths and via counts; SS / USB2 pin polarity, U15 selection, power, sense; panel, hole, RGMII and MDI invariants.

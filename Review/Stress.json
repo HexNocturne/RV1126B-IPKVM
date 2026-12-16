@@ -1,0 +1,192 @@
+{
+ "逐端八工况": {
+  "total": 384,
+  "improved": 375,
+  "equal": 9,
+  "worse": 0,
+  "max_delta_pp": 0.0,
+  "worst_row": [
+   "C POL0 RX",
+   "pads_1.5",
+   "near",
+   50,
+   7.6648,
+   7.6648,
+   0.0
+  ]
+ },
+ "双端最大值": {
+  "total": 192,
+  "improved": 185,
+  "equal": 7,
+  "worse": 0,
+  "max_delta_pp": 0.0,
+  "worst_row": [
+   "C POL0 RX",
+   "viaL_0.75",
+   "max",
+   50,
+   5.1642,
+   5.1642,
+   0.0
+  ]
+ },
+ "逐孔两网格": {
+  "total": 96,
+  "improved": 96,
+  "equal": 0,
+  "worse": 0,
+  "max_delta_pp": -0.0135,
+  "worst_row": [
+   "C B HS",
+   30,
+   "paired_return",
+   500,
+   0.6714,
+   0.6579,
+   -0.0135
+  ]
+ },
+ "七工况包络": {
+  "total": 24,
+  "improved": 24,
+  "equal": 0,
+  "worse": 0,
+  "max_delta_pp": -0.0371,
+  "worst_row": [
+   "C A HS",
+   500,
+   1.9206,
+   1.8835,
+   -0.0371
+  ]
+ },
+ "nominal": {
+  "total": 48,
+  "improved": 48,
+  "equal": 0,
+  "worse": 0,
+  "max_delta_pp": -0.0228,
+  "worst_row": [
+   "C A HS",
+   "nominal",
+   "far",
+   100,
+   7.6024,
+   7.5796,
+   -0.0228
+  ]
+ },
+ "pads_0.5": {
+  "total": 48,
+  "improved": 48,
+  "equal": 0,
+  "worse": 0,
+  "max_delta_pp": -0.0173,
+  "worst_row": [
+   "C A HS",
+   "pads_0.5",
+   "far",
+   200,
+   2.5943,
+   2.577,
+   -0.0173
+  ]
+ },
+ "pads_1.5": {
+  "total": 48,
+  "improved": 45,
+  "equal": 3,
+  "worse": 0,
+  "max_delta_pp": 0.0,
+  "worst_row": [
+   "C POL0 RX",
+   "pads_1.5",
+   "near",
+   50,
+   7.6648,
+   7.6648,
+   0.0
+  ]
+ },
+ "paired_return": {
+  "total": 48,
+  "improved": 48,
+  "equal": 0,
+  "worse": 0,
+  "max_delta_pp": -0.0119,
+  "worst_row": [
+   "C B HS",
+   "paired_return",
+   "near",
+   500,
+   0.6949,
+   0.683,
+   -0.0119
+  ]
+ },
+ "viaC_0.8": {
+  "total": 48,
+  "improved": 48,
+  "equal": 0,
+  "worse": 0,
+  "max_delta_pp": -0.0344,
+  "worst_row": [
+   "C B HS",
+   "viaC_0.8",
+   "far",
+   200,
+   2.4368,
+   2.4024,
+   -0.0344
+  ]
+ },
+ "viaC_1.1": {
+  "total": 48,
+  "improved": 47,
+  "equal": 1,
+  "worse": 0,
+  "max_delta_pp": 0.0,
+  "worst_row": [
+   "C POL1 RX",
+   "viaC_1.1",
+   "near",
+   50,
+   5.1642,
+   5.1642,
+   0.0
+  ]
+ },
+ "viaL_0.75": {
+  "total": 48,
+  "improved": 43,
+  "equal": 5,
+  "worse": 0,
+  "max_delta_pp": 0.0,
+  "worst_row": [
+   "C POL0 RX",
+   "viaL_0.75",
+   "near",
+   50,
+   5.1642,
+   5.1642,
+   0.0
+  ]
+ },
+ "viaL_1.25": {
+  "total": 48,
+  "improved": 48,
+  "equal": 0,
+  "worse": 0,
+  "max_delta_pp": -0.0025,
+  "worst_row": [
+   "C B HS",
+   "viaL_1.25",
+   "near",
+   200,
+   2.9857,
+   2.9832,
+   -0.0025
+  ]
+ }
+}

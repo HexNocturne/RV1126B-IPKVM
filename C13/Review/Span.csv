@@ -1,7 +1,0 @@
-﻿组,序号,层,网络,线段ID,对侧ID,原因,实际平行区间mm,同宽两臂含中间区外扩0.0994缺地mm²,核查点数,点至区间最小距离mm,最低孔边距mm,L3上方L2外扩0.55缺地mm²
-USB,4,L6,USB_P,9f8410454d5d3288,25b72c1a20378da1,continuous named reference plane unverified,1.113,0.25067373,0,,-0.15,
-CAM_D3,31,L6,CAM_D3_P,c7148f8dc75b8ca9,2e90bbe3349c2f1a,continuous named reference plane unverified,4.479,0.23632762,0,,-0.15,
-TMC,14,L6,TMC_P,2b0c15f6ac47b32d,6ab01e217926af33,continuous named reference plane unverified,0.15,0.01065118,0,,0.1536,
-TMC,16,L6,TMC_P,2019499c595914e4,6ab01e217926af33,continuous named reference plane unverified,0.15,0.22123021,0,,-0.15,
-SBR,19,L3,SBR_P,165852f48cf153ee,242d00a49964ae1a,continuous named reference plane unverified,0.76,1.22855216,0,,3.10548,2.756010177862012
-SCT,10,L1,SCT_P,8e69662da4f67a0f,821f1d19a2b19f0b,continuous named reference plane unverified,8.527708,0.2639696,0,,-0.15,

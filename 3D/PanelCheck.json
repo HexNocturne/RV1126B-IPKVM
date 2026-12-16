@@ -1,0 +1,256 @@
+{
+  "scope": "Nominal J3/J7/J9 target versus trusted raw, selected drill and top-layer flashes in the listed Gerber archive, and GLB against the three PLY models. Raw and Gerber may describe different routing revisions. Board-top keepout evaluated independently. No assembly tolerances or physical signoff.",
+  "raw_sha256": "8353b0a09994b824d35868e9fc9fab7b0860ed4b8e40ea522e9e40b923e1f5e4",
+  "gerber_sha256": "da7fd4a501a1f63fe277a96586cf0087c7a38b5197cf0d8d7f9229785437d6f6",
+  "glb_sha256": "122a77a7d99b69b18c356e28469ac9621bfec6ec0e53bc7aa5101606a73c5b82",
+  "totals": {
+    "target_contacts_and_locators": 44,
+    "top_copper_and_mask_flashes": 42,
+    "J9_paste_flashes": 24,
+    "plated_round_holes": 11,
+    "plated_slots": 7,
+    "unplated_locators": 2,
+    "GLB_holes": 20
+  },
+  "top_keepout_xyxy": [
+    91.2,
+    55.25,
+    98,
+    62.75
+  ],
+  "raw_keepout": {
+    "objects_checked": 180,
+    "intersection_area_sum_mm2": 0.0,
+    "closest": [
+      [
+        0.004,
+        "via",
+        "CCB",
+        90.996,
+        59.67,
+        0.4
+      ],
+      [
+        0.004,
+        "via",
+        "C_P",
+        90.996,
+        59.015,
+        0.4
+      ],
+      [
+        0.004,
+        "via",
+        "GND",
+        90.996,
+        56.55,
+        0.4
+      ],
+      [
+        0.004,
+        "via",
+        "GND",
+        90.996,
+        61.04,
+        0.4
+      ],
+      [
+        0.004,
+        "via",
+        "SBUB",
+        90.996,
+        57.91,
+        0.4
+      ],
+      [
+        0.004,
+        "via",
+        "VBUS_C",
+        90.996,
+        57.25,
+        0.4
+      ],
+      [
+        0.004,
+        "via",
+        "VBUS_C",
+        90.996,
+        60.34,
+        0.4
+      ]
+    ]
+  },
+  "gerber_keepout": {
+    "objects_checked": 182,
+    "intersection_area_sum_mm2": 0.0,
+    "closest": [
+      [
+        0.004,
+        "flash",
+        90.996,
+        56.55,
+        0.4,
+        0.4
+      ],
+      [
+        0.004,
+        "flash",
+        90.996,
+        57.25,
+        0.4,
+        0.4
+      ],
+      [
+        0.004,
+        "flash",
+        90.996,
+        57.91,
+        0.4,
+        0.4
+      ],
+      [
+        0.004,
+        "flash",
+        90.996,
+        59.015,
+        0.4,
+        0.4
+      ],
+      [
+        0.004,
+        "flash",
+        90.996,
+        59.67,
+        0.4,
+        0.4
+      ],
+      [
+        0.004,
+        "flash",
+        90.996,
+        60.34,
+        0.4,
+        0.4
+      ],
+      [
+        0.004,
+        "flash",
+        90.996,
+        61.04,
+        0.4,
+        0.4
+      ]
+    ]
+  },
+  "geometry": {
+    "J3": {
+      "bounds_mm": [
+        [
+          84.86,
+          76.1,
+          -3.41
+        ],
+        [
+          103.21,
+          88.7,
+          12.9
+        ]
+      ],
+      "max_vertex_error_mm": 2.9e-07,
+      "vertices": 1492,
+      "faces": 2872
+    },
+    "J7": {
+      "bounds_mm": [
+        [
+          84.75,
+          36.4,
+          -4.1
+        ],
+        [
+          99.25,
+          45.8,
+          10.7
+        ]
+      ],
+      "max_vertex_error_mm": 2.9e-07,
+      "vertices": 2930,
+      "faces": 5844
+    },
+    "J9": {
+      "bounds_mm": [
+        [
+          88.34,
+          54.4,
+          -0.9
+        ],
+        [
+          98.84,
+          63.6,
+          3.28
+        ]
+      ],
+      "max_vertex_error_mm": 1.9e-07,
+      "vertices": 5461,
+      "faces": 10790
+    }
+  },
+  "gerber_vias_close_to_keepout": [
+    {
+      "xy": [
+        90.996,
+        59.015
+      ],
+      "outer_diameter": 0.4,
+      "aperture_overlap_mm2": 0.0
+    },
+    {
+      "xy": [
+        90.996,
+        57.25
+      ],
+      "outer_diameter": 0.4,
+      "aperture_overlap_mm2": 0.0
+    },
+    {
+      "xy": [
+        90.996,
+        60.34
+      ],
+      "outer_diameter": 0.4,
+      "aperture_overlap_mm2": 0.0
+    },
+    {
+      "xy": [
+        90.996,
+        59.67
+      ],
+      "outer_diameter": 0.4,
+      "aperture_overlap_mm2": 0.0
+    },
+    {
+      "xy": [
+        90.996,
+        57.91
+      ],
+      "outer_diameter": 0.4,
+      "aperture_overlap_mm2": 0.0
+    },
+    {
+      "xy": [
+        90.996,
+        56.55
+      ],
+      "outer_diameter": 0.4,
+      "aperture_overlap_mm2": 0.0
+    },
+    {
+      "xy": [
+        90.996,
+        61.04
+      ],
+      "outer_diameter": 0.4,
+      "aperture_overlap_mm2": 0.0
+    }
+  ]
+}

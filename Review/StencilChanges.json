@@ -1,0 +1,154 @@
+{
+  "nativeGerberSha256": "541594dfbbe9ae652460d8333e25a5a211c82f9944e53b7bfb5ed94563588a40",
+  "originalGtpSha256": "3853fd2833bece333aefd8dd0a69e6b9755ad39e67a42e64734c27d2472e1f64",
+  "finalGtpSha256": "5913f6cdc413694d8bbaa0c6c6c4cb9acfae50058974e76079bb281d729e2716",
+  "removedFlashes": 240,
+  "stencilThicknessUm": 120,
+  "apertureMm": [
+    0.23,
+    1.35
+  ],
+  "rowOffsetMm": 0.225,
+  "unexpectedAreaChangeMm2": 0.0,
+  "finalGerberSha256": "da7fd4a501a1f63fe277a96586cf0087c7a38b5197cf0d8d7f9229785437d6f6",
+  "changedMembers": [
+    "Gerber_TopPasteMaskLayer.GTP"
+  ],
+  "unchangedMembers": 18,
+  "members": [
+    {
+      "member": "Gerber_TopLayer.GTL",
+      "nativeSha256": "c2f22e7a9b7ed6c322c2cc555e654fb975855a77f1af94ff79a050cec7fe5560",
+      "finalSha256": "c2f22e7a9b7ed6c322c2cc555e654fb975855a77f1af94ff79a050cec7fe5560",
+      "bytesIdentical": true,
+      "localRecordIdentical": true
+    },
+    {
+      "member": "Gerber_BottomLayer.GBL",
+      "nativeSha256": "a9c5569f3b2f3dac6a76be41639d8c8e7823f52dd0c0e0e299bf1336b95e25bf",
+      "finalSha256": "a9c5569f3b2f3dac6a76be41639d8c8e7823f52dd0c0e0e299bf1336b95e25bf",
+      "bytesIdentical": true,
+      "localRecordIdentical": true
+    },
+    {
+      "member": "Gerber_TopSilkscreenLayer.GTO",
+      "nativeSha256": "8c031ebe7aa2d5b782f64c00df644a5ee64aa64a02c62dc33bfa5acf2333c7c2",
+      "finalSha256": "8c031ebe7aa2d5b782f64c00df644a5ee64aa64a02c62dc33bfa5acf2333c7c2",
+      "bytesIdentical": true,
+      "localRecordIdentical": true
+    },
+    {
+      "member": "Gerber_BottomSilkscreenLayer.GBO",
+      "nativeSha256": "448431f75be2d8b1196da78907cd1b30eb7b337c537036f4eda54bbc1a1e3b33",
+      "finalSha256": "448431f75be2d8b1196da78907cd1b30eb7b337c537036f4eda54bbc1a1e3b33",
+      "bytesIdentical": true,
+      "localRecordIdentical": true
+    },
+    {
+      "member": "Gerber_TopSolderMaskLayer.GTS",
+      "nativeSha256": "490e0295fb3000110e42fb7c8414ad9a423c6d30296ba093baeab83103c9e883",
+      "finalSha256": "490e0295fb3000110e42fb7c8414ad9a423c6d30296ba093baeab83103c9e883",
+      "bytesIdentical": true,
+      "localRecordIdentical": true
+    },
+    {
+      "member": "Gerber_BottomSolderMaskLayer.GBS",
+      "nativeSha256": "6a12638cb29b4f72c80069ada8f548619162aaf9e38e32c5cc4931e2bd778f6f",
+      "finalSha256": "6a12638cb29b4f72c80069ada8f548619162aaf9e38e32c5cc4931e2bd778f6f",
+      "bytesIdentical": true,
+      "localRecordIdentical": true
+    },
+    {
+      "member": "Gerber_TopPasteMaskLayer.GTP",
+      "nativeSha256": "3853fd2833bece333aefd8dd0a69e6b9755ad39e67a42e64734c27d2472e1f64",
+      "finalSha256": "5913f6cdc413694d8bbaa0c6c6c4cb9acfae50058974e76079bb281d729e2716",
+      "bytesIdentical": false,
+      "localRecordIdentical": false
+    },
+    {
+      "member": "Gerber_BottomPasteMaskLayer.GBP",
+      "nativeSha256": "dddb9e5e7d919898e5fab62e18c1d8bcd316894df140d5515b7f3ddd0b76d189",
+      "finalSha256": "dddb9e5e7d919898e5fab62e18c1d8bcd316894df140d5515b7f3ddd0b76d189",
+      "bytesIdentical": true,
+      "localRecordIdentical": true
+    },
+    {
+      "member": "Gerber_BoardOutlineLayer.GKO",
+      "nativeSha256": "020380fcc4fdfca52779fa3f98d20053c054be37ec662a41c99ba59fa29a40b4",
+      "finalSha256": "020380fcc4fdfca52779fa3f98d20053c054be37ec662a41c99ba59fa29a40b4",
+      "bytesIdentical": true,
+      "localRecordIdentical": true
+    },
+    {
+      "member": "Gerber_InnerLayer1.G1",
+      "nativeSha256": "ab9c94adfd6dc79274dd17de220c86c18b8a9ffade05aae74c96231a434b7e52",
+      "finalSha256": "ab9c94adfd6dc79274dd17de220c86c18b8a9ffade05aae74c96231a434b7e52",
+      "bytesIdentical": true,
+      "localRecordIdentical": true
+    },
+    {
+      "member": "Gerber_InnerLayer2.G2",
+      "nativeSha256": "0324272a90f62be0e158d88375ae7cf00e053fb2d93b35271edaf96a78383a7e",
+      "finalSha256": "0324272a90f62be0e158d88375ae7cf00e053fb2d93b35271edaf96a78383a7e",
+      "bytesIdentical": true,
+      "localRecordIdentical": true
+    },
+    {
+      "member": "Gerber_InnerLayer3.G3",
+      "nativeSha256": "ef3abb1d4e3464bd1a16770be23a846e01ba20a61a48dc1fc0469083c124ba49",
+      "finalSha256": "ef3abb1d4e3464bd1a16770be23a846e01ba20a61a48dc1fc0469083c124ba49",
+      "bytesIdentical": true,
+      "localRecordIdentical": true
+    },
+    {
+      "member": "Gerber_InnerLayer4.G4",
+      "nativeSha256": "a3d81d04c997b1b8d32de8026499012bbc91a0e5fa0965b81e649b5504e1c323",
+      "finalSha256": "a3d81d04c997b1b8d32de8026499012bbc91a0e5fa0965b81e649b5504e1c323",
+      "bytesIdentical": true,
+      "localRecordIdentical": true
+    },
+    {
+      "member": "Gerber_DrillDrawingLayer.GDD",
+      "nativeSha256": "89634fcd84daa933bd1dbc17bcf1905a089c41ae8f9fc84fe9f4ab6797ef7fcf",
+      "finalSha256": "89634fcd84daa933bd1dbc17bcf1905a089c41ae8f9fc84fe9f4ab6797ef7fcf",
+      "bytesIdentical": true,
+      "localRecordIdentical": true
+    },
+    {
+      "member": "Drill_PTH_Through.DRL",
+      "nativeSha256": "c4293fe2d831ec7bc2ef7b2bed2ab58bdc1284c58c91f5345df099752a884fe2",
+      "finalSha256": "c4293fe2d831ec7bc2ef7b2bed2ab58bdc1284c58c91f5345df099752a884fe2",
+      "bytesIdentical": true,
+      "localRecordIdentical": true
+    },
+    {
+      "member": "Drill_NPTH_Through.DRL",
+      "nativeSha256": "e5d5471e0490b4e389802a202fab79819e7adf67250284fd65938990bf0c349c",
+      "finalSha256": "e5d5471e0490b4e389802a202fab79819e7adf67250284fd65938990bf0c349c",
+      "bytesIdentical": true,
+      "localRecordIdentical": true
+    },
+    {
+      "member": "Drill_PTH_Through_Via.DRL",
+      "nativeSha256": "0b1c49dbf459b0b695564eea1729161ca65249ac1b92a9b248d66beb9888e405",
+      "finalSha256": "0b1c49dbf459b0b695564eea1729161ca65249ac1b92a9b248d66beb9888e405",
+      "bytesIdentical": true,
+      "localRecordIdentical": true
+    },
+    {
+      "member": "FlyingProbeTesting.json",
+      "nativeSha256": "971452eaecb82f6f561608f57150eca2b308e0c6a48cba42c820c82f3c01bc1d",
+      "finalSha256": "971452eaecb82f6f561608f57150eca2b308e0c6a48cba42c820c82f3c01bc1d",
+      "bytesIdentical": true,
+      "localRecordIdentical": true
+    },
+    {
+      "member": "PCB下单必读.txt",
+      "nativeSha256": "dcb3ee1c645c17a009d70726ad9ab708b68a074556fabcf75a4a059d3b43ec59",
+      "finalSha256": "dcb3ee1c645c17a009d70726ad9ab708b68a074556fabcf75a4a059d3b43ec59",
+      "bytesIdentical": true,
+      "localRecordIdentical": true
+    }
+  ],
+  "status": "passed"
+}

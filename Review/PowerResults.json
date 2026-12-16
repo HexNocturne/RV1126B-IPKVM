@@ -1,0 +1,148 @@
+{
+  "gerberSha256": "da7fd4a501a1f63fe277a96586cf0087c7a38b5197cf0d8d7f9229785437d6f6",
+  "ipcSha256": "6dad8aa583df8a058b7278f759ece4f08d6c5fcc2acaab8e2bed2495c9d766a1",
+  "J1": {
+    "aperturesChecked": 240,
+    "failed": 0,
+    "firstErrors": [],
+    "worstAreaDifferenceMm2": 0.0
+  },
+  "maskGapMm": {
+    "L5.2_to_C28.1": 0.14,
+    "L5.2_to_C74.1": 0.14
+  },
+  "camStatus": "passed",
+  "camIssues": [],
+  "camLimits": [],
+  "J7": {
+    "J7.1": {
+      "boundsMm": [
+        85.1,
+        39.25,
+        85.8,
+        42.55
+      ],
+      "connectedLayers": [
+        ".gtl",
+        ".g1",
+        ".g2",
+        ".g3",
+        ".g4",
+        ".gbl"
+      ],
+      "nets": [
+        "BARREL"
+      ],
+      "otherNetClearanceMm": {
+        ".g1": 0.49405,
+        ".g2": 2.91021,
+        ".g3": 0.49405,
+        ".g4": 0.49405
+      },
+      "annularRingMm": {
+        ".gtl": 0.35997,
+        ".gbl": 0.35997
+      }
+    },
+    "J7.2": {
+      "boundsMm": [
+        91.25,
+        39.55,
+        91.75,
+        42.25
+      ],
+      "connectedLayers": [
+        ".gtl",
+        ".g1",
+        ".g2",
+        ".g3",
+        ".g4",
+        ".gbl"
+      ],
+      "nets": [
+        "GND"
+      ],
+      "otherNetClearanceMm": {
+        ".g1": 5.09,
+        ".g2": 5.09,
+        ".g3": 5.09,
+        ".g4": 5.09
+      },
+      "annularRingMm": {
+        ".gtl": 0.35997,
+        ".gbl": 0.35997
+      }
+    },
+    "J7.3": {
+      "boundsMm": [
+        87.15,
+        45.25,
+        89.95,
+        45.95
+      ],
+      "connectedLayers": [
+        ".gtl",
+        ".g1",
+        ".g2",
+        ".g3",
+        ".g4",
+        ".gbl"
+      ],
+      "nets": [
+        "GND"
+      ],
+      "otherNetClearanceMm": {
+        ".g1": 2.91021,
+        ".g2": 2.91021,
+        ".g3": 2.91021,
+        ".g4": 2.91021
+      },
+      "annularRingMm": {
+        ".gtl": 0.35997,
+        ".gbl": 0.35997
+      }
+    }
+  },
+  "ipcAssignmentsChecked": 89,
+  "feedbackChecks": {
+    "pcb": {
+      "sha256": "ba3de1c3cba1ec8a53a7250c40b50b4bd5a7faf273fafae545aca9319cba8da9",
+      "values": {
+        "R56": [
+          "102k 0.1%",
+          "RT0402BRD07102KL",
+          "C852473"
+        ],
+        "R57": [
+          "13.7k 0.1%",
+          "ARG02BTC1372",
+          "C1509606"
+        ]
+      }
+    },
+    "schematic": {
+      "sha256": "bdba979230b46c0037dc93188a44e7e90223129f14719b100be85a9136c4b954",
+      "values": {
+        "R56": [
+          "102k 0.1%",
+          "RT0402BRD07102KL",
+          "C852473"
+        ],
+        "R57": [
+          "13.7k 0.1%",
+          "ARG02BTC1372",
+          "C1509606"
+        ]
+      }
+    }
+  },
+  "calculatedSys5vAtVin12V": {
+    "minV": 4.898051,
+    "nominalV": 5.033372,
+    "maxV": 5.169158,
+    "includesTempco": false,
+    "includesLoadAndTransientEffects": false
+  },
+  "issues": [],
+  "status": "passed"
+}

@@ -1,7 +1,0 @@
-PASS simulated DTB + directory dual ['DT candidate only, verify schematic, CMD11, waveforms and Linux ios']
-PASS simulated DTB + directory fixed ['fixed supply']
-PASS simulated DTB + directory blocked ['no-1-8-v']
-PASS simulated DTB + directory unresolved ['unresolved vqmmc', '1.8 and 3.3 V span not established']
-PASS simulated DTB + directory disabled ['host disabled']
-PASS simulated DTB + directory shared ['shared vmmc/vqmmc']
-PASS simulated DTB + directory no modes ['no explicit UHS mode']

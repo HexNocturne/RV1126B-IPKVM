@@ -1,0 +1,57 @@
+{
+  "name": "KVM",
+  "uuid": "e86695571019972a",
+  "format": "folder",
+  "boards": [],
+  "config": {
+    "defaultSheet": "14940e5fa9f76feb",
+    "settings": {}
+  },
+  "default_sheet": "14940e5fa9f76feb",
+  "profile": {
+    "boards": {
+      "9ac907d78c55bcc5": {
+        "uuid": "9ac907d78c55bcc5",
+        "title": "KVM",
+        "zIndex": 1
+      }
+    },
+    "schematics": {
+      "32f27abcc6218774": {
+        "uuid": "32f27abcc6218774",
+        "name": "KVM",
+        "board": "9ac907d78c55bcc5",
+        "source": "",
+        "version": "1",
+        "updateTime": 1
+      }
+    },
+    "sheets": {
+      "14940e5fa9f76feb": {
+        "uuid": "14940e5fa9f76feb",
+        "title": "KVM",
+        "schematic_uuid": "32f27abcc6218774",
+        "zIndex": 1,
+        "source": "",
+        "version": "1",
+        "updateTime": 1
+      }
+    },
+    "pcbs": {
+      "49fb5ee16ea100bc": {
+        "uuid": "49fb5ee16ea100bc",
+        "title": "KVM",
+        "board": "9ac907d78c55bcc5",
+        "parent_uuid": "",
+        "source": "",
+        "version": "1797389838265",
+        "updateTime": 1797389838265
+      }
+    },
+    "panels": {},
+    "blockSymbols": {},
+    "owner": {},
+    "simSchematics": {},
+    "simulations": {}
+  }
+}

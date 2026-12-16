@@ -1,0 +1,32 @@
+{
+  "version": "C16",
+  "document": "49fb5ee16ea100bc",
+  "source": {
+    "gerber": "da7fd4a501a1f63fe277a96586cf0087c7a38b5197cf0d8d7f9229785437d6f6",
+    "ipc": "6dad8aa583df8a058b7278f759ece4f08d6c5fcc2acaab8e2bed2495c9d766a1",
+    "si": "52939363a0b8f7ca2267a23d488863cf124369049e8ceed47491f1296d046989",
+    "routes": "dbfa56b787fd549682eff1062870fff3cd67ba9de3cf75a9956468057ab64f79",
+    "sites": "df45524457a8b8a83bea489eac39f76132536e33b86295a1403007b6664e2212",
+    "samples": "6248f9093dbe93755e394a9dd702af4438bc8bf43245baa629e4bbe7798d0636",
+    "cell": "62a35186883890d8d2c466a0360d929419f9daf8db9758923b865dd0b0ffdab5",
+    "holecap": "dbc1d40b18bdd11934d84d226866f073f1cec2df872309ac4dd271ea197aebf9",
+    "Cell.py": "2c12b630d637ceef8c3d5e907d84c408d2252685ffdece9314076e0c79499041",
+    "Cell.cpp": "1f70b45faacd3959876c0881f84fe7e8a1f24c85c95de747623e80d92b6a7e22",
+    "Cells.npz": "820b910c3793482cff0429d2e8274d48290e8523531e5efcb63245b89e89aa5d",
+    "Holes.npz": "4379bcb4032a749fc1510e4c40c170373c538ac1024fb21e8abcc60a3c6ab33f"
+  },
+  "samples": 28,
+  "segments": 23,
+  "viaSamples": 26,
+  "pthSamples": 2,
+  "uniqueHoles": 19,
+  "uniqueVias": 18,
+  "uniquePTH": 1,
+  "fieldCases": 42,
+  "otherUnresolved": 0,
+  "maxViaMeshDeltaPf": 0.0073518,
+  "maxPTHMeshDeltaPf": 0.013951,
+  "recomputed": true,
+  "matchedFieldCases": 42,
+  "maxReplayDifferencePf": 0.0
+}

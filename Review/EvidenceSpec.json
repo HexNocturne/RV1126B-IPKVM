@@ -1,0 +1,23 @@
+{
+  "reportSha256": "52939363a0b8f7ca2267a23d488863cf124369049e8ceed47491f1296d046989",
+  "positionToleranceMm": 2e-05,
+  "viaKind": "过孔",
+  "sectionKinds": [
+    "线身",
+    "宽度变化",
+    "焊盘或孔区"
+  ],
+  "columns": {
+    "pair": "组",
+    "index": "序号",
+    "net": "网络",
+    "reason": "原判原因",
+    "xMm": "X mm",
+    "yMm": "Y mm",
+    "kind": "类别",
+    "targetOhm": "筛查目标Ω",
+    "estimatedOhm": "折算Ω",
+    "viaPf": "30μm局部反相pF",
+    "layer": "层"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "inputSha256": {
+    "Slice.py": "5833d02c1f664c0f9b403fea87f7f8fb094064f265d9cb275f921eaf2f421451",
+    "Inner.py": "a52d826211210a23c6c0c58847f74e49d475812aa89b3563d8f3e73f459c567d",
+    "SliceInput.json": "04e7fad26ec10534de44e857378f22367d0d5e017ab1355ea65b992daae21146",
+    "Slice.csv": "b93ef0e8ae8f75976e2b339a01c0b7c32db0e622f1d7293753743b5ca000b161",
+    "Cfit-si.json": "52939363a0b8f7ca2267a23d488863cf124369049e8ceed47491f1296d046989"
+  },
+  "total": 770,
+  "selected": 29,
+  "thresholds": {
+    "10": {
+      "initialCrossings": 21,
+      "differentFromOriginal": 5,
+      "stillCrossing": 4,
+      "outsideAt34": 12,
+      "selected": 27
+    },
+    "20": {
+      "initialCrossings": 0,
+      "differentFromOriginal": 1,
+      "stillCrossing": 0,
+      "outsideAt34": 1,
+      "selected": 2
+    }
+  },
+  "maxLastChangeOhm": 0.2301
+}
