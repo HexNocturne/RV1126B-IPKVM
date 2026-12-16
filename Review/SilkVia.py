@@ -33,4 +33,4 @@ def measure(g,v,save):
 if __name__=='__main__':
  via=list(csv.reader(open('Vias.csv',encoding='utf-8-sig')))[1:]
  assert len(via)==603
- measure('../Prototype/C16-Gerber.zip',via,'SilkVia')
+ measure('../Prototype/C17-Gerber.zip',via,'SilkVia')

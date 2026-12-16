@@ -7,7 +7,7 @@ C26,1,顶面,10u 25V,SAMSUNG(三星),CL21A106KAYNNNE,C15850,已匹配料号,0805
 C27,1,顶面,10u 25V,SAMSUNG(三星),CL21A106KAYNNNE,C15850,已匹配料号,0805,0805,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL21A106KAYNNNE/16532.html,贴片,25 V 或更高，核查有效容量
 C28,1,顶面,22u 10V,muRata(村田),GRM21BR61A226ME51L,C77074,已匹配料号,0805,0805,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/GRM21BR61A226ME51L/78201.html,贴片,X7R/X5R ≥10 V，核查直流偏压
 C72,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压
-C73,1,顶面,75p C0G,EYANG(宇阳科技),C0402C0G750J500NTB,C115646,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/C0402C0G750J500NTB/116894.html,贴片,75 pF C0G，备选 GRM1555C1H750JA01D / C162121，确认封装与耐压
+C73,1,顶面,75p C0G,EYANG(宇阳科技),C0402C0G750J500NTB,C115646,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/C0402C0G750J500NTB/116894.html,贴片,75 pF C0G，备选 GRM1555C1H750JA01D / C172121，确认封装与耐压
 C74,1,顶面,22u 10V,muRata(村田),GRM21BR61A226ME51L,C77074,已匹配料号,0805,0805,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/GRM21BR61A226ME51L/78201.html,贴片,X7R/X5R ≥10 V，核查直流偏压
 R56,1,顶面,102k 0.1%,YAGEO,RT0402BRD07102KL,C852473,已匹配料号,0402,0402,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C852473,贴片,5 V 上臂，±0.1%，25 ppm/°C
 R57,1,顶面,13.7k 0.1%,Viking,ARG02BTC1372,C1509606,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://datasheet.lcsc.com/datasheet/pdf/ec3e308e963624b453a77b63220f4bbf.pdf?productCode=C1509606,贴片,5 V 下臂，±0.1%，25 ppm/°C

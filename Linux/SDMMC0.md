@@ -1,4 +1,4 @@
-# C16 TF 接口与 UHS-I 启用条件
+# C17 TF 接口与 UHS-I 启用条件
 
 **建议先用 3.3 V High Speed 验证整卡读写与启动，再试 SDR50。** 正点原子 ATK-CLRV1126B 的引脚资料确认 B32–B37 具有 1.8/3.3 V 双电压标注。未找到该批核心板的电源原理图、出厂电阻配置、对应 Linux DTS、实测协商日志或电压波形。单凭引脚表不能确认自动切换，也无法承诺五档都能用。
 
@@ -8,7 +8,7 @@
 - Rockchip RV1126B Datasheet V1.4 第 1 章 SD/MMC Interface 列 SD3.0 兼容和 1/4 位总线，表中未逐一保证这块核心板的频率和 DDR50。可参照[瑞芯微公开手册](https://opensource.rock-chips.com/images/8/82/Rockchip_RV1126B_Datasheet_V1.4-20250930_%28public%29.pdf)。
 - 速率源自 [SD Association 总线表](https://www.sdcard.org/cms/wp-content/uploads/2023/06/SDA_computex2023_Overview.pdf#page=13)。[瑞芯微《RV1126B 硬件设计指南 V1.0》](https://github.com/gsimon75/DeciHD_rockchip_docs/blob/main/rv1126b/RV1126B_Hardware_Design_Guide_V1.0_20250828_CN.pdf)第 69～71 页明确该芯片 SDR104 最高 200 MHz，VCCIO2 需可切换供电。核心板实现仍待核实。
 
-| 模式 | 信号电平 | 规范时钟 | 四位理论上限 | C16 判定与验证重点 |
+| 模式 | 信号电平 | 规范时钟 | 四位理论上限 | C17 判定与验证重点 |
 |---|---|---|---|---|
 | High Speed | 3.3 V | 50 MHz | 25 MB/s | 初始调试，先做满盘读写与断电重枚举 |
 | SDR12 | 1.8 V | 25 MHz | 12.5 MB/s | 待核实控制器、卡和电平切换，适合检验 CMD11 |

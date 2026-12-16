@@ -213,7 +213,7 @@ def main():
     cli.add_argument("--multi",type=Path,help="Folder containing MultiSliceInput.json and MultiSlice.csv")
     cli.add_argument("--gerber",type=Path)
     cli.add_argument("--ipc",type=Path)
-    cli.add_argument("--version",default="C16")
+    cli.add_argument("--version",default="C17")
     cli.add_argument("--out",type=Path)
     cli.add_argument("--recompute",action="store_true")
     cli.add_argument("--jobs",type=int,default=4)

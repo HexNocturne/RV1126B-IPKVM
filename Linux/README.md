@@ -1,8 +1,8 @@
-# C16 · 将 TF 卡导出为被控电脑的 USB 引导盘
+# C17 · 将 TF 卡导出为被控电脑的 USB 引导盘
 
 RV1126B 先从自身 eMMC 启动 Linux，J8 里的整张卡作为一个可移动磁盘导出。被控 PC 负责从这个 USB 磁盘引导。无需在卡里安装底板的 Linux 系统。先让底板启动并绑定 gadget，再让 PC 扫描 USB 设备。
 
-**吞吐限制**　C16 采用双电压标注的 SDMMC0，首次启动仍按 3.3 V、50 MHz 四位总线调试，上限 25 MB/s。核实核心板电源后可尝试 SDR50。参见 [UHS-I 模式与引脚核验](SDMMC0.md) 和 [只读状态脚本](mmc-status.sh)。
+**吞吐限制**　C17 采用双电压标注的 SDMMC0，首次启动仍按 3.3 V、50 MHz 四位总线调试，上限 25 MB/s。核实核心板电源后可尝试 SDR50。参见 [UHS-I 模式与引脚核验](SDMMC0.md) 和 [只读状态脚本](mmc-status.sh)。
 
 ## 首焊限制与端口选择
 
@@ -25,7 +25,7 @@ R1 10 kΩ、R2 14.3 kΩ 均为 1%，C78 100 nF 对地。仅按外部分压，5 V
 
 ### 网络与 ATX 管脚
 
-以下按正点原子两份 V1.1 引脚表与 C16 网表核对。内核应使用对应的 GPIO 控制器与引脚名，勿硬编码全局 GPIO 序号。以下管脚均为 3.3 V 域，脚本不主动操作 GPIO。
+以下按正点原子两份 V1.1 引脚表与 C17 网表核对。内核应使用对应的 GPIO 控制器与引脚名，勿硬编码全局 GPIO 序号。以下管脚均为 3.3 V 域，脚本不主动操作 GPIO。
 
 | 管脚 | GPIO | 接口设置 |
 |---|---|---|
@@ -69,7 +69,7 @@ R1 10 kΩ、R2 14.3 kΩ 均为 1%，C78 100 nF 对地。仅按外部分压，5 V
 
 ## 可选的上电只读启动
 
-[systemd 单元样例](atk-kvm-boot.service)只会以只读 disk 配置启动。适用于已启用 systemd 的 BSP。为防止旧版并行导出，沿用 `atk_kvm_c12` 目录和 `/run/atk-kvm-c12.lock`，产品字符串使用 C16。脚本路径为 /usr/local/sbin/kvm-gadget.sh，配置为 /etc/atk-kvm-boot.conf，每行一组 KEY=value，填入 CARD、UDC、VID、PID、SERIAL。由 BSP 预加载 libcomposite，预先关闭自动挂载，并按实际设备单元安排 SD 卡和 UDC 就绪后的服务启动。缺卡或 UDC 未就绪会失败，不会代选其他盘。未自动安装或启用服务。使用手动读写前先弹出并停止服务，避免争用。
+[systemd 单元样例](atk-kvm-boot.service)只会以只读 disk 配置启动。适用于已启用 systemd 的 BSP。为防止旧版并行导出，沿用 `atk_kvm_c12` 目录和 `/run/atk-kvm-c12.lock`，产品字符串使用 C17。脚本路径为 /usr/local/sbin/kvm-gadget.sh，配置为 /etc/atk-kvm-boot.conf，每行一组 KEY=value，填入 CARD、UDC、VID、PID、SERIAL。由 BSP 预加载 libcomposite，预先关闭自动挂载，并按实际设备单元安排 SD 卡和 UDC 就绪后的服务启动。缺卡或 UDC 未就绪会失败，不会代选其他盘。未自动安装或启用服务。使用手动读写前先弹出并停止服务，避免争用。
 
 
 ## 本地复核

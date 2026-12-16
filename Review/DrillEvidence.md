@@ -16,7 +16,7 @@
 
 ## 重算
 
-在 Review 目录运行以下命令可核对当前版本已有的表格和钻带。默认生产包为 `../Prototype/C16-Gerber.zip`。输出目录可自行指定。
+在 Review 目录运行以下命令可核对当前版本已有的表格和钻带。默认生产包为 `../Prototype/C17-Gerber.zip`。输出目录可自行指定。
 
 ```sh
 python3 DrillEvidence.py --out replay

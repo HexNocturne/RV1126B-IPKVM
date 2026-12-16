@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""C16 接口交叉核验，Python 3.9+，只读正式导出的文件。默认放在 Review 下运行。"""
+"""C17 接口交叉核验，Python 3.9+，只读正式导出的文件。默认放在 Review 下运行。"""
 import argparse
 import csv
 import hashlib
@@ -26,7 +26,7 @@ def read_native(data):
 
 
 def check_usb2_c(routes, xy, data_file=None):
-    """Follow the unique planar trace tree of each C16 D line. No EDA or solver dependency."""
+    """Follow the unique planar trace tree of each C17 D line. No EDA or solver dependency."""
     layers = {1:'L1_mm', 16:'L3_mm', 2:'L6_mm'}
     # JLC06161H-3313 copper centre distances for L1-L3-L6. These are geometric lengths only.
     z = {1:0., 16:.6897, 2:1.5034}
@@ -34,17 +34,17 @@ def check_usb2_c(routes, xy, data_file=None):
     if data_file is not None:
         with data_file.open(encoding='utf-8-sig', newline='') as f:
             for row in csv.DictReader(f):
-                if row['version'] != 'C16' or row['net'] not in ('C_P','C_N'):
+                if row['version'] != 'C17' or row['net'] not in ('C_P','C_N'):
                     continue
                 key = (row['net'], row['contact'])
                 if key in csv_rows:
                     raise ValueError(f'USB 分支表重复 {key}')
                 csv_rows[key] = row
         if set(csv_rows) != {(n,c) for n in ('C_P','C_N') for c in 'AB'}:
-            raise ValueError('USB 分支表缺少 C16 双方向正负端或包含未知触点')
+            raise ValueError('USB 分支表缺少 C17 双方向正负端或包含未知触点')
 
     def point(uv):
-        # LCEDA native coordinates may be rounded on export. C16 vertices are at least 1 um apart.
+        # LCEDA native coordinates may be rounded on export. C17 vertices are at least 1 um apart.
         return tuple(round(float(v), 3) for v in uv)
 
     traces = {'A':{},'B':{}}

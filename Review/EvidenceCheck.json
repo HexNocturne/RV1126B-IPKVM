@@ -1,5 +1,5 @@
 {
-  "documentUuid": "49fb5ee16ea100bc",
+  "documentUuid": "91e6f0826e3eaed0",
   "nativeStatus": "incomplete",
   "pairs": {
     "AUX": {
@@ -95,7 +95,7 @@
       "sections": {
         "passed": 7,
         "issues": 0,
-        "incomplete": 23
+        "incomplete": 24
       }
     },
     "CAM_D1": {
@@ -103,7 +103,7 @@
       "sections": {
         "passed": 6,
         "issues": 0,
-        "incomplete": 24
+        "incomplete": 27
       }
     },
     "CAM_D2": {
@@ -111,7 +111,7 @@
       "sections": {
         "passed": 3,
         "issues": 0,
-        "incomplete": 17
+        "incomplete": 18
       }
     },
     "CAM_D3": {
@@ -127,7 +127,7 @@
       "sections": {
         "passed": 5,
         "issues": 0,
-        "incomplete": 24
+        "incomplete": 25
       }
     },
     "TXA": {
@@ -199,7 +199,7 @@
       "sections": {
         "passed": 3,
         "issues": 0,
-        "incomplete": 20
+        "incomplete": 19
       }
     },
     "TM2": {
@@ -207,7 +207,7 @@
       "sections": {
         "passed": 5,
         "issues": 0,
-        "incomplete": 22
+        "incomplete": 21
       }
     },
     "B": {
@@ -239,7 +239,7 @@
       "sections": {
         "passed": 5,
         "issues": 0,
-        "incomplete": 19
+        "incomplete": 18
       }
     },
     "SIR": {
@@ -283,7 +283,7 @@
       }
     }
   },
-  "matchedSections": 770,
+  "matchedSections": 773,
   "matchedVias": 60,
   "supplementalOutliers": [
     {
@@ -295,7 +295,7 @@
         58.09099
       ],
       "line": 7,
-      "deviationPct": 16.6263,
+      "deviationPct": 12.061400000000006,
       "limitPct": 10.0
     },
     {
@@ -303,11 +303,23 @@
       "index": 13,
       "net": "AUX_P",
       "positionMm": [
-        78.054,
-        65.9125
+        78.1365,
+        65.7875
       ],
       "line": 13,
-      "deviationPct": 17.337999999999994,
+      "deviationPct": 14.286000000000001,
+      "limitPct": 10.0
+    },
+    {
+      "pair": "AUX",
+      "index": 14,
+      "net": "AUX_P",
+      "positionMm": [
+        78.1455,
+        66.3125
+      ],
+      "line": 14,
+      "deviationPct": 12.4418,
       "limitPct": 10.0
     },
     {
@@ -324,14 +336,26 @@
     },
     {
       "pair": "AUX",
+      "index": 21,
+      "net": "AUX_P",
+      "positionMm": [
+        77.97949,
+        66.15593
+      ],
+      "line": 19,
+      "deviationPct": 11.882800000000001,
+      "limitPct": 10.0
+    },
+    {
+      "pair": "AUX",
       "index": 24,
       "net": "AUX_P",
       "positionMm": [
-        77.94898,
-        66.02388
+        78.01856,
+        65.957
       ],
       "line": 22,
-      "deviationPct": 33.89160000000001,
+      "deviationPct": 15.042199999999994,
       "limitPct": 10.0
     },
     {
@@ -360,26 +384,14 @@
     },
     {
       "pair": "AUX",
-      "index": 36,
-      "net": "AUX_N",
-      "positionMm": [
-        78.66199,
-        64.8241
-      ],
-      "line": 34,
-      "deviationPct": 36.67660000000001,
-      "limitPct": 10.0
-    },
-    {
-      "pair": "AUX",
       "index": 37,
       "net": "AUX_N",
       "positionMm": [
-        78.54679,
-        65.3354
+        78.545,
+        65.335
       ],
       "line": 35,
-      "deviationPct": 28.979600000000005,
+      "deviationPct": 13.540599999999998,
       "limitPct": 10.0
     },
     {
@@ -403,7 +415,7 @@
         79.85507
       ],
       "line": 317,
-      "deviationPct": 18.965,
+      "deviationPct": 17.470444444444443,
       "limitPct": 10.0
     },
     {
@@ -415,7 +427,7 @@
         80.05309
       ],
       "line": 318,
-      "deviationPct": 17.41777777777778,
+      "deviationPct": 14.871777777777783,
       "limitPct": 10.0
     },
     {
@@ -432,26 +444,14 @@
     },
     {
       "pair": "USB",
-      "index": 27,
-      "net": "USB_N",
-      "positionMm": [
-        71.55,
-        79.6125
-      ],
-      "line": 327,
-      "deviationPct": 11.495888888888887,
-      "limitPct": 10.0
-    },
-    {
-      "pair": "USB",
       "index": 28,
       "net": "USB_N",
       "positionMm": [
-        71.54836,
-        80.41245
+        71.48236,
+        80.43345
       ],
       "line": 328,
-      "deviationPct": 39.12933333333333,
+      "deviationPct": 18.346222222222224,
       "limitPct": 10.0
     },
     {
@@ -462,8 +462,8 @@
         88.30495,
         57.23596
       ],
-      "line": 438,
-      "deviationPct": 10.5745,
+      "line": 444,
+      "deviationPct": 10.574600000000006,
       "limitPct": 10.0
     },
     {
@@ -474,20 +474,8 @@
         85.458,
         59.2485
       ],
-      "line": 443,
-      "deviationPct": 10.328900000000003,
-      "limitPct": 10.0
-    },
-    {
-      "pair": "TXB",
-      "index": 6,
-      "net": "TXB_P",
-      "positionMm": [
-        89.874,
-        61.1225
-      ],
-      "line": 444,
-      "deviationPct": 12.847999999999999,
+      "line": 449,
+      "deviationPct": 13.1451,
       "limitPct": 10.0
     },
     {
@@ -498,8 +486,8 @@
         86.29068,
         59.76473
       ],
-      "line": 445,
-      "deviationPct": 10.570599999999999,
+      "line": 451,
+      "deviationPct": 10.363900000000001,
       "limitPct": 10.0
     },
     {
@@ -510,20 +498,8 @@
         87.54838,
         60.35548
       ],
-      "line": 446,
+      "line": 452,
       "deviationPct": 15.512200000000007,
-      "limitPct": 10.0
-    },
-    {
-      "pair": "TXB",
-      "index": 9,
-      "net": "TXB_P",
-      "positionMm": [
-        88.4807,
-        60.68925
-      ],
-      "line": 447,
-      "deviationPct": 10.616399999999999,
       "limitPct": 10.0
     },
     {
@@ -534,8 +510,8 @@
         85.31873,
         59.77541
       ],
-      "line": 449,
-      "deviationPct": 18.3356,
+      "line": 455,
+      "deviationPct": 19.273600000000002,
       "limitPct": 10.0
     },
     {
@@ -546,8 +522,8 @@
         85.70814,
         59.82358
       ],
-      "line": 450,
-      "deviationPct": 10.149699999999996,
+      "line": 456,
+      "deviationPct": 10.151600000000002,
       "limitPct": 10.0
     },
     {
@@ -558,8 +534,8 @@
         85.88942,
         59.84817
       ],
-      "line": 451,
-      "deviationPct": 13.216700000000003,
+      "line": 457,
+      "deviationPct": 13.218100000000007,
       "limitPct": 10.0
     },
     {
@@ -570,8 +546,8 @@
         86.28574,
         59.54381
       ],
-      "line": 452,
-      "deviationPct": 11.666600000000003,
+      "line": 458,
+      "deviationPct": 11.668300000000002,
       "limitPct": 10.0
     },
     {
@@ -582,7 +558,7 @@
         87.69755,
         60.05003
       ],
-      "line": 455,
+      "line": 461,
       "deviationPct": 14.0479,
       "limitPct": 10.0
     },
@@ -594,8 +570,8 @@
         88.79257,
         60.28645
       ],
-      "line": 456,
-      "deviationPct": 15.1053,
+      "line": 462,
+      "deviationPct": 15.007499999999993,
       "limitPct": 10.0
     },
     {
@@ -606,20 +582,8 @@
         85.545,
         60.7725
       ],
-      "line": 462,
-      "deviationPct": 14.182699999999997,
-      "limitPct": 10.0
-    },
-    {
-      "pair": "RXA",
-      "index": 10,
-      "net": "RXA_N",
-      "positionMm": [
-        88.237,
-        60.8075
-      ],
-      "line": 467,
-      "deviationPct": 11.652299999999995,
+      "line": 468,
+      "deviationPct": 10.354,
       "limitPct": 10.0
     },
     {
@@ -630,8 +594,8 @@
         85.463,
         56.521
       ],
-      "line": 474,
-      "deviationPct": 18.033900000000003,
+      "line": 480,
+      "deviationPct": 18.0629,
       "limitPct": 10.0
     },
     {
@@ -640,10 +604,10 @@
       "net": "RXB_P",
       "positionMm": [
         89.7915,
-        56.37196
+        56.37796
       ],
-      "line": 475,
-      "deviationPct": 19.9366,
+      "line": 481,
+      "deviationPct": 17.6815,
       "limitPct": 10.0
     },
     {
@@ -654,8 +618,20 @@
         87.95415,
         56.14683
       ],
-      "line": 477,
+      "line": 483,
       "deviationPct": 13.048699999999997,
+      "limitPct": 10.0
+    },
+    {
+      "pair": "RXB",
+      "index": 10,
+      "net": "RXB_N",
+      "positionMm": [
+        85.58659,
+        57.20144
+      ],
+      "line": 485,
+      "deviationPct": 11.856800000000007,
       "limitPct": 10.0
     },
     {
@@ -666,8 +642,8 @@
         86.52142,
         56.8575
       ],
-      "line": 481,
-      "deviationPct": 11.366900000000001,
+      "line": 487,
+      "deviationPct": 16.913300000000007,
       "limitPct": 10.0
     },
     {
@@ -678,20 +654,8 @@
         87.66484,
         56.62007
       ],
-      "line": 482,
+      "line": 488,
       "deviationPct": 13.496399999999994,
-      "limitPct": 10.0
-    },
-    {
-      "pair": "RXB",
-      "index": 14,
-      "net": "RXB_N",
-      "positionMm": [
-        88.9985,
-        56.8815
-      ],
-      "line": 483,
-      "deviationPct": 10.632599999999998,
       "limitPct": 10.0
     },
     {
@@ -702,20 +666,20 @@
         60.37,
         60.39
       ],
-      "line": 510,
-      "deviationPct": 17.4204,
+      "line": 516,
+      "deviationPct": 15.161799999999998,
       "limitPct": 10.0
     },
     {
       "pair": "TMC",
-      "index": 23,
+      "index": 22,
       "net": "TMC_N",
       "positionMm": [
-        60.34041,
-        61.07041
+        60.116,
+        60.88
       ],
-      "line": 520,
-      "deviationPct": 16.9902,
+      "line": 525,
+      "deviationPct": 12.654899999999998,
       "limitPct": 10.0
     },
     {
@@ -723,47 +687,11 @@
       "index": 6,
       "net": "TM0_P",
       "positionMm": [
-        61.725,
-        59.0
+        61.7305,
+        59.048
       ],
-      "line": 524,
-      "deviationPct": 18.513000000000005,
-      "limitPct": 10.0
-    },
-    {
-      "pair": "TM0",
-      "index": 9,
-      "net": "TM0_P",
-      "positionMm": [
-        62.01875,
-        59.0
-      ],
-      "line": 527,
-      "deviationPct": 13.766099999999994,
-      "limitPct": 10.0
-    },
-    {
-      "pair": "TM0",
-      "index": 15,
-      "net": "TM0_P",
-      "positionMm": [
-        62.53125,
-        59.0
-      ],
-      "line": 532,
-      "deviationPct": 14.705500000000002,
-      "limitPct": 10.0
-    },
-    {
-      "pair": "TM0",
-      "index": 23,
-      "net": "TM0_N",
-      "positionMm": [
-        61.84362,
-        59.61015
-      ],
-      "line": 538,
-      "deviationPct": 24.715999999999994,
+      "line": 530,
+      "deviationPct": 10.351600000000005,
       "limitPct": 10.0
     },
     {
@@ -771,119 +699,35 @@
       "index": 8,
       "net": "TM1_P",
       "positionMm": [
-        61.6675,
-        57.08
+        61.5735,
+        57.1265
       ],
-      "line": 544,
-      "deviationPct": 47.13059999999999,
-      "limitPct": 10.0
-    },
-    {
-      "pair": "TM1",
-      "index": 10,
-      "net": "TM1_P",
-      "positionMm": [
-        60.82375,
-        57.08
-      ],
-      "line": 546,
-      "deviationPct": 11.083799999999997,
-      "limitPct": 10.0
-    },
-    {
-      "pair": "TM1",
-      "index": 13,
-      "net": "TM1_P",
-      "positionMm": [
-        62.555,
-        57.08
-      ],
-      "line": 549,
-      "deviationPct": 18.694599999999994,
-      "limitPct": 10.0
-    },
-    {
-      "pair": "TM1",
-      "index": 19,
-      "net": "TM1_N",
-      "positionMm": [
-        60.91,
-        57.695
-      ],
-      "line": 555,
-      "deviationPct": 18.893500000000003,
-      "limitPct": 10.0
-    },
-    {
-      "pair": "TM1",
-      "index": 21,
-      "net": "TM1_N",
-      "positionMm": [
-        61.81869,
-        57.75805
-      ],
-      "line": 557,
-      "deviationPct": 15.03,
+      "line": 550,
+      "deviationPct": 16.886200000000002,
       "limitPct": 10.0
     },
     {
       "pair": "TM2",
-      "index": 10,
-      "net": "TM2_P",
-      "positionMm": [
-        61.81192,
-        55.61592
-      ],
-      "line": 565,
-      "deviationPct": 17.845699999999994,
-      "limitPct": 10.0
-    },
-    {
-      "pair": "TM2",
-      "index": 11,
-      "net": "TM2_P",
-      "positionMm": [
-        63.14447,
-        55.78697
-      ],
-      "line": 566,
-      "deviationPct": 16.135000000000005,
-      "limitPct": 10.0
-    },
-    {
-      "pair": "TM2",
-      "index": 15,
-      "net": "TM2_P",
-      "positionMm": [
-        62.675,
-        55.62
-      ],
-      "line": 569,
-      "deviationPct": 15.641000000000005,
-      "limitPct": 10.0
-    },
-    {
-      "pair": "TM2",
-      "index": 24,
+      "index": 23,
       "net": "TM2_N",
       "positionMm": [
-        61.55751,
-        56.34998
+        61.55351,
+        56.37248
       ],
-      "line": 578,
-      "deviationPct": 16.016000000000005,
+      "line": 582,
+      "deviationPct": 14.108000000000004,
       "limitPct": 10.0
     },
     {
       "pair": "TM2",
-      "index": 27,
+      "index": 26,
       "net": "TM2_N",
       "positionMm": [
-        61.85784,
-        56.35038
+        61.82334,
+        56.32388
       ],
-      "line": 581,
-      "deviationPct": 53.153999999999996,
+      "line": 585,
+      "deviationPct": 13.352099999999993,
       "limitPct": 10.0
     },
     {
@@ -894,8 +738,8 @@
         90.2,
         80.89
       ],
-      "line": 591,
-      "deviationPct": 16.573777777777774,
+      "line": 595,
+      "deviationPct": 16.602444444444444,
       "limitPct": 10.0
     },
     {
@@ -904,10 +748,22 @@
       "net": "C_P",
       "positionMm": [
         74.19104,
-        79.6498
+        79.67805
       ],
-      "line": 627,
-      "deviationPct": 15.569777777777775,
+      "line": 631,
+      "deviationPct": 16.016666666666673,
+      "limitPct": 10.0
+    },
+    {
+      "pair": "C",
+      "index": 11,
+      "net": "C_P",
+      "positionMm": [
+        85.09875,
+        67.0665
+      ],
+      "line": 637,
+      "deviationPct": 10.857999999999997,
       "limitPct": 10.0
     },
     {
@@ -915,11 +771,11 @@
       "index": 15,
       "net": "C_P",
       "positionMm": [
-        89.69056,
-        66.15339
+        89.69081,
+        66.18895
       ],
-      "line": 637,
-      "deviationPct": 18.07311111111111,
+      "line": 641,
+      "deviationPct": 15.434222222222221,
       "limitPct": 10.0
     },
     {
@@ -930,8 +786,8 @@
         91.76215,
         65.06667
       ],
-      "line": 639,
-      "deviationPct": 16.62233333333333,
+      "line": 643,
+      "deviationPct": 16.602777777777774,
       "limitPct": 10.0
     },
     {
@@ -942,8 +798,8 @@
         91.81065,
         62.025
       ],
-      "line": 640,
-      "deviationPct": 16.468555555555564,
+      "line": 644,
+      "deviationPct": 16.655666666666665,
       "limitPct": 10.0
     },
     {
@@ -954,8 +810,8 @@
         91.42365,
         59.2225
       ],
-      "line": 641,
-      "deviationPct": 13.818666666666672,
+      "line": 645,
+      "deviationPct": 14.817000000000005,
       "limitPct": 10.0
     },
     {
@@ -966,8 +822,8 @@
         88.9625,
         58.7735
       ],
-      "line": 642,
-      "deviationPct": 17.471,
+      "line": 646,
+      "deviationPct": 16.394555555555552,
       "limitPct": 10.0
     },
     {
@@ -978,7 +834,7 @@
         89.40927,
         58.9595
       ],
-      "line": 643,
+      "line": 647,
       "deviationPct": 13.76288888888889,
       "limitPct": 10.0
     },
@@ -990,7 +846,7 @@
         90.8545,
         59.07105
       ],
-      "line": 645,
+      "line": 649,
       "deviationPct": 16.532555555555557,
       "limitPct": 10.0
     },
@@ -1002,8 +858,8 @@
         89.93027,
         59.136
       ],
-      "line": 646,
-      "deviationPct": 15.532333333333337,
+      "line": 650,
+      "deviationPct": 16.100444444444438,
       "limitPct": 10.0
     },
     {
@@ -1014,8 +870,8 @@
         90.5435,
         59.15215
       ],
-      "line": 647,
-      "deviationPct": 16.66844444444444,
+      "line": 651,
+      "deviationPct": 11.776555555555557,
       "limitPct": 10.0
     },
     {
@@ -1026,7 +882,7 @@
         90.853,
         59.08465
       ],
-      "line": 648,
+      "line": 652,
       "deviationPct": 18.743555555555563,
       "limitPct": 10.0
     },
@@ -1038,7 +894,7 @@
         89.1885,
         59.56496
       ],
-      "line": 651,
+      "line": 655,
       "deviationPct": 14.444555555555558,
       "limitPct": 10.0
     },
@@ -1050,7 +906,7 @@
         89.073,
         59.34146
       ],
-      "line": 652,
+      "line": 656,
       "deviationPct": 18.805999999999994,
       "limitPct": 10.0
     },
@@ -1059,11 +915,11 @@
       "index": 36,
       "net": "C_N",
       "positionMm": [
-        92.63824,
+        92.62874,
         65.07333
       ],
-      "line": 658,
-      "deviationPct": 16.62122222222223,
+      "line": 662,
+      "deviationPct": 16.602777777777774,
       "limitPct": 10.0
     },
     {
@@ -1071,11 +927,11 @@
       "index": 37,
       "net": "C_N",
       "positionMm": [
-        92.63875,
-        62.08594
+        92.6935,
+        62.03094
       ],
-      "line": 659,
-      "deviationPct": 16.470999999999993,
+      "line": 663,
+      "deviationPct": 16.65788888888888,
       "limitPct": 10.0
     },
     {
@@ -1083,11 +939,11 @@
       "index": 38,
       "net": "C_N",
       "positionMm": [
-        91.99819,
-        59.00765
+        92.05294,
+        58.95265
       ],
-      "line": 660,
-      "deviationPct": 11.37022222222222,
+      "line": 664,
+      "deviationPct": 13.392333333333333,
       "limitPct": 10.0
     },
     {
@@ -1098,8 +954,32 @@
         89.915,
         58.4095
       ],
-      "line": 661,
-      "deviationPct": 16.617333333333338,
+      "line": 665,
+      "deviationPct": 16.424222222222227,
+      "limitPct": 10.0
+    },
+    {
+      "pair": "SOT",
+      "index": 6,
+      "net": "SOT_P",
+      "positionMm": [
+        67.75,
+        75.72
+      ],
+      "line": 671,
+      "deviationPct": 11.664000000000007,
+      "limitPct": 10.0
+    },
+    {
+      "pair": "SOT",
+      "index": 8,
+      "net": "SOT_P",
+      "positionMm": [
+        68.34,
+        75.72
+      ],
+      "line": 673,
+      "deviationPct": 12.392,
       "limitPct": 10.0
     },
     {
@@ -1110,7 +990,7 @@
         60.213,
         75.775
       ],
-      "line": 677,
+      "line": 681,
       "deviationPct": 13.351333333333333,
       "limitPct": 10.0
     },
@@ -1119,35 +999,23 @@
       "index": 3,
       "net": "SIT_P",
       "positionMm": [
-        69.985,
+        70.053,
         75.805
       ],
-      "line": 688,
-      "deviationPct": 16.19677777777778,
+      "line": 692,
+      "deviationPct": 19.216222222222225,
       "limitPct": 10.0
     },
     {
       "pair": "SIT",
-      "index": 17,
-      "net": "SIT_N",
+      "index": 6,
+      "net": "SIT_P",
       "positionMm": [
-        69.985,
-        74.8
+        70.5525,
+        75.72
       ],
-      "line": 698,
-      "deviationPct": 53.85011111111111,
-      "limitPct": 10.0
-    },
-    {
-      "pair": "SIT",
-      "index": 19,
-      "net": "SIT_N",
-      "positionMm": [
-        70.645,
-        75.025
-      ],
-      "line": 700,
-      "deviationPct": 12.187222222222228,
+      "line": 694,
+      "deviationPct": 11.87633333333333,
       "limitPct": 10.0
     },
     {
@@ -1158,7 +1026,7 @@
         58.713,
         75.675
       ],
-      "line": 718,
+      "line": 721,
       "deviationPct": 13.216777777777777,
       "limitPct": 10.0
     },
@@ -1170,7 +1038,7 @@
         85.5,
         79.935
       ],
-      "line": 730,
+      "line": 733,
       "deviationPct": 15.803333333333333,
       "limitPct": 10.0
     },
@@ -1182,7 +1050,7 @@
         85.5,
         78.15
       ],
-      "line": 742,
+      "line": 745,
       "deviationPct": 15.803333333333333,
       "limitPct": 10.0
     },
@@ -1194,7 +1062,7 @@
         84.55588,
         78.35827
       ],
-      "line": 745,
+      "line": 748,
       "deviationPct": 18.07311111111111,
       "limitPct": 10.0
     },
@@ -1206,8 +1074,8 @@
         75.644,
         75.814
       ],
-      "line": 746,
-      "deviationPct": 19.117444444444438,
+      "line": 749,
+      "deviationPct": 19.111555555555558,
       "limitPct": 10.0
     },
     {
@@ -1218,7 +1086,7 @@
         85.29647,
         86.64647
       ],
-      "line": 757,
+      "line": 760,
       "deviationPct": 11.053999999999998,
       "limitPct": 10.0
     },
@@ -1227,11 +1095,11 @@
       "index": 10,
       "net": "SBR_N",
       "positionMm": [
-        76.08184,
-        74.76012
+        76.05684,
+        74.75612
       ],
-      "line": 758,
-      "deviationPct": 11.33666666666667,
+      "line": 761,
+      "deviationPct": 15.337111111111108,
       "limitPct": 10.0
     },
     {
@@ -1242,7 +1110,7 @@
         85.31853,
         84.90356
       ],
-      "line": 761,
+      "line": 764,
       "deviationPct": 11.053999999999998,
       "limitPct": 10.0
     },
@@ -1254,8 +1122,8 @@
         84.20562,
         84.35914
       ],
-      "line": 769,
-      "deviationPct": 11.053999999999998,
+      "line": 772,
+      "deviationPct": 10.693111111111115,
       "limitPct": 10.0
     },
     {
@@ -1266,8 +1134,20 @@
         84.31768,
         84.78784
       ],
-      "line": 770,
-      "deviationPct": 11.053999999999998,
+      "line": 773,
+      "deviationPct": 10.678222222222221,
+      "limitPct": 10.0
+    },
+    {
+      "pair": "SCT",
+      "index": 7,
+      "net": "SCT_P",
+      "positionMm": [
+        75.47906,
+        74.24773
+      ],
+      "line": 780,
+      "deviationPct": 12.814888888888891,
       "limitPct": 10.0
     },
     {
@@ -1275,23 +1155,23 @@
       "index": 15,
       "net": "SCT_N",
       "positionMm": [
-        82.5145,
+        82.4995,
         55.4875
       ],
-      "line": 785,
-      "deviationPct": 15.568333333333332,
+      "line": 788,
+      "deviationPct": 18.325000000000006,
       "limitPct": 10.0
     },
     {
       "pair": "SCT",
-      "index": 18,
+      "index": 36,
       "net": "SCT_N",
       "positionMm": [
-        81.65248,
-        67.56618
+        80.94452,
+        57.77138
       ],
-      "line": 788,
-      "deviationPct": 30.677000000000003,
+      "line": 809,
+      "deviationPct": 11.774222222222225,
       "limitPct": 10.0
     },
     {
@@ -1302,8 +1182,8 @@
         84.35542,
         55.4825
       ],
-      "line": 813,
-      "deviationPct": 17.425444444444448,
+      "line": 816,
+      "deviationPct": 18.653888888888886,
       "limitPct": 10.0
     },
     {
@@ -1314,8 +1194,32 @@
         85.18233,
         63.355
       ],
-      "line": 818,
-      "deviationPct": 11.971888888888884,
+      "line": 821,
+      "deviationPct": 12.871444444444442,
+      "limitPct": 10.0
+    },
+    {
+      "pair": "SCR",
+      "index": 13,
+      "net": "SCR_P",
+      "positionMm": [
+        85.18233,
+        57.195
+      ],
+      "line": 822,
+      "deviationPct": 14.742111111111107,
+      "limitPct": 10.0
+    },
+    {
+      "pair": "SCR",
+      "index": 22,
+      "net": "SCR_N",
+      "positionMm": [
+        76.8695,
+        70.18223
+      ],
+      "line": 831,
+      "deviationPct": 18.07311111111111,
       "limitPct": 10.0
     }
   ]

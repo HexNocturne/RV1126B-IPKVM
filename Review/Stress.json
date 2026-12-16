@@ -1,8 +1,8 @@
 {
  "逐端八工况": {
   "total": 384,
-  "improved": 375,
-  "equal": 9,
+  "improved": 376,
+  "equal": 8,
   "worse": 0,
   "max_delta_pp": 0.0,
   "worst_row": [
@@ -36,15 +36,15 @@
   "improved": 96,
   "equal": 0,
   "worse": 0,
-  "max_delta_pp": -0.0135,
+  "max_delta_pp": -0.0168,
   "worst_row": [
    "C B HS",
    30,
    "paired_return",
    500,
    0.6714,
-   0.6579,
-   -0.0135
+   0.6546,
+   -0.0168
   ]
  },
  "七工况包络": {
@@ -52,13 +52,13 @@
   "improved": 24,
   "equal": 0,
   "worse": 0,
-  "max_delta_pp": -0.0371,
+  "max_delta_pp": -0.0388,
   "worst_row": [
    "C A HS",
    500,
    1.9206,
-   1.8835,
-   -0.0371
+   1.8818,
+   -0.0388
   ]
  },
  "nominal": {
@@ -66,15 +66,15 @@
   "improved": 48,
   "equal": 0,
   "worse": 0,
-  "max_delta_pp": -0.0228,
+  "max_delta_pp": -0.03,
   "worst_row": [
    "C A HS",
    "nominal",
    "far",
-   100,
-   7.6024,
-   7.5796,
-   -0.0228
+   200,
+   2.2157,
+   2.1857,
+   -0.03
   ]
  },
  "pads_0.5": {
@@ -82,15 +82,15 @@
   "improved": 48,
   "equal": 0,
   "worse": 0,
-  "max_delta_pp": -0.0173,
+  "max_delta_pp": -0.0103,
   "worst_row": [
    "C A HS",
    "pads_0.5",
    "far",
    200,
    2.5943,
-   2.577,
-   -0.0173
+   2.584,
+   -0.0103
   ]
  },
  "pads_1.5": {
@@ -114,15 +114,15 @@
   "improved": 48,
   "equal": 0,
   "worse": 0,
-  "max_delta_pp": -0.0119,
+  "max_delta_pp": -0.0169,
   "worst_row": [
    "C B HS",
    "paired_return",
-   "near",
+   "far",
    500,
-   0.6949,
-   0.683,
-   -0.0119
+   0.6983,
+   0.6814,
+   -0.0169
   ]
  },
  "viaC_0.8": {
@@ -130,15 +130,15 @@
   "improved": 48,
   "equal": 0,
   "worse": 0,
-  "max_delta_pp": -0.0344,
+  "max_delta_pp": -0.0251,
   "worst_row": [
    "C B HS",
    "viaC_0.8",
    "far",
    200,
    2.4368,
-   2.4024,
-   -0.0344
+   2.4117,
+   -0.0251
   ]
  },
  "viaC_1.1": {
@@ -159,8 +159,8 @@
  },
  "viaL_0.75": {
   "total": 48,
-  "improved": 43,
-  "equal": 5,
+  "improved": 44,
+  "equal": 4,
   "worse": 0,
   "max_delta_pp": 0.0,
   "worst_row": [
@@ -178,15 +178,15 @@
   "improved": 48,
   "equal": 0,
   "worse": 0,
-  "max_delta_pp": -0.0025,
+  "max_delta_pp": -0.013,
   "worst_row": [
    "C B HS",
    "viaL_1.25",
    "near",
    200,
    2.9857,
-   2.9832,
-   -0.0025
+   2.9727,
+   -0.013
   ]
  }
 }

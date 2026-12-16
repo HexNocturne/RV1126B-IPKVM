@@ -1,16 +1,4 @@
 {
-  "C15": {
-    "pcbId": "a0202e605fe59c4d",
-    "source": {
-      "EDA/pcb/KVM.epcb2": "c4cdad9979747c573f1205857f2b9a0749980ec1266b2b915bdb75a9c187e19d",
-      "EDA/sch/KVM/KVM.esch2": "319f0e6dce1cd443bd6048fec50adceb365ba67ebd9c2a2b512c235d8ad6ec22",
-      "Prototype/C15-Gerber.zip": "7294b43390c04aad65cf0e581600b1e1fff5b17ad54c17e7a7248d1523601eae",
-      "Review/Cfit-si.json": "a2148a08b8dd702acae708b6c3cbad438dafa5f34622799567f7d8689d5a5ec5",
-      "Review/Slice.csv": "c3c9d7bc1329beddd935fb536ef1bbe068d6b99e24787dcfc9853b1ece8decb2",
-      "Review/board.356": "35fd2d470d86f6281083ab9ad1f54aa5da0bcc8e0eba89fad86739aad2d0fd77"
-    },
-    "geometry": "975e6bdffb7472f94698a476f854245be23e973144357daca655511ac50f4206"
-  },
   "C16": {
     "pcbId": "49fb5ee16ea100bc",
     "source": {
@@ -23,6 +11,18 @@
     },
     "geometry": "8353b0a09994b824d35868e9fc9fab7b0860ed4b8e40ea522e9e40b923e1f5e4"
   },
+  "C17": {
+    "pcbId": "91e6f0826e3eaed0",
+    "source": {
+      "EDA/pcb/KVM.epcb2": "41e91ab321e4193e8dc7c9d776e72468881ed54e2461ddb2714fe6de4b299804",
+      "EDA/sch/KVM/KVM.esch2": "ba2e696724db516b17f11643fbe7a911cd51e6008df84043d307976e7c0c9677",
+      "Prototype/C17-Gerber.zip": "691db19cd7bc49cf64895a18a4e615cf31a177f19585721f13d03c1e281cd828",
+      "Review/Cfit-si.json": "c4550b8406d0d97aab2eed713d695e97e44005e902d9bcefd7d417d340f341d8",
+      "Review/Slice.csv": "74b51dccb03f2331ca8a50380a04a65a124c2308a2702f4280e1f36838510547",
+      "Review/board.356": "2de3a7c6a8c0626084c6a700abf1117faf68212d4b9adcb7ef1177255f774ffe"
+    },
+    "geometry": "05bf73d9eea6a7ec31a87c5f0dd587b98e21bd277ba4a27732375ff48b712ebb"
+  },
   "identical": {
     "designators": 190,
     "pads": 1006,
@@ -31,7 +31,7 @@
     "mdiSignalTraces": 94
   },
   "changed": {
-    "viaXY": 28,
-    "traceNets": 57
+    "viaXY": 24,
+    "traceNets": 50
   }
 }

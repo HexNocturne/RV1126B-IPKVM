@@ -21,7 +21,7 @@ python3 MultiSlice.py --out replay --jobs 4
 如需从生产文件重新抽切，环境还需 Shapely 2、Gerbonara 和 jlc-pcb-cli 的 `production-dfm.py`。默认读取本目录下的 `Cfit-si.json` 和 `board.356`，可用 `--si`、`--ipc`、`--gerber` 和 `--dfm` 指定其他路径。
 
 ```sh
-python3 MultiSlice.py --extract --gerber ../Prototype/C16-Gerber.zip --out reslice --jobs 4
+python3 MultiSlice.py --extract --gerber ../Prototype/C17-Gerber.zip --out reslice --jobs 4
 ```
 
 `--include-native-passed` 仅用于重新抽切时额外查看原生已通过的均匀段，统计口径会随之变化。相同电极和参考地几何只计算一次，所有原始位置仍逐行保留。

@@ -2,26 +2,26 @@
   "inputSha256": {
     "Slice.py": "5833d02c1f664c0f9b403fea87f7f8fb094064f265d9cb275f921eaf2f421451",
     "Inner.py": "a52d826211210a23c6c0c58847f74e49d475812aa89b3563d8f3e73f459c567d",
-    "SliceInput.json": "04e7fad26ec10534de44e857378f22367d0d5e017ab1355ea65b992daae21146",
-    "Slice.csv": "b93ef0e8ae8f75976e2b339a01c0b7c32db0e622f1d7293753743b5ca000b161",
-    "Cfit-si.json": "52939363a0b8f7ca2267a23d488863cf124369049e8ceed47491f1296d046989"
+    "SliceInput.json": "c776934cac5de0cb0771775173a8c4516ee5e4ed3530f1765f2545f0404b24be",
+    "Slice.csv": "74b51dccb03f2331ca8a50380a04a65a124c2308a2702f4280e1f36838510547",
+    "Cfit-si.json": "c4550b8406d0d97aab2eed713d695e97e44005e902d9bcefd7d417d340f341d8"
   },
-  "total": 770,
-  "selected": 29,
+  "total": 773,
+  "selected": 41,
   "thresholds": {
     "10": {
-      "initialCrossings": 21,
-      "differentFromOriginal": 5,
-      "stillCrossing": 4,
+      "initialCrossings": 23,
+      "differentFromOriginal": 3,
+      "stillCrossing": 2,
       "outsideAt34": 12,
-      "selected": 27
+      "selected": 40
     },
     "20": {
       "initialCrossings": 0,
-      "differentFromOriginal": 1,
+      "differentFromOriginal": 0,
       "stillCrossing": 0,
-      "outsideAt34": 1,
-      "selected": 2
+      "outsideAt34": 0,
+      "selected": 1
     }
   },
   "maxLastChangeOhm": 0.2301

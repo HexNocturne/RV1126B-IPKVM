@@ -25,14 +25,14 @@ class HoleNet(usb.Net):
   return super().barrel(label,x,y,d,ret,hit[0][idx])
 dst=[]
 for idx in [7,8]:
- usb.MODELS={(v,n):HoleNet(v,n) for v in ('C15','C16')for n in sorted(usb.NETS)}
+ usb.MODELS={(v,n):HoleNet(v,n) for v in ('C15','C17')for n in sorted(usb.NETS)}
  usb.transform.cache_clear()
  for title,series in usb.CHANNELS.items():
   orient=title.split()[1] if title in ('C A HS','C B HS')else ''
   for test in ['nominal','paired_return']:
-   results=[usb.reflect(v,series,orient,test) for v in ('C15','C16')]
+   results=[usb.reflect(v,series,orient,test) for v in ('C15','C17')]
    for rise in [50,100,200,500]:
     a,b=[max(usb.tdr(q,rise)[0]for q in ends)for ends in results]
     dst.append([title,40 if idx==7 else 30,test,rise,a,b,round(b-a,5)])
     if idx==8 and test=='nominal'and rise==50:print(dst[-1])
-usb.dump_csv(Path('HoleComparison.csv'),'path grid_um return_model rise_ps C15_peak_pct C16_peak_pct delta_pp',dst)
+usb.dump_csv(Path('HoleComparison.csv'),'path grid_um return_model rise_ps C15_peak_pct C17_peak_pct delta_pp',dst)

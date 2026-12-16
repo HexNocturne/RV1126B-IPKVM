@@ -1,11 +1,11 @@
 {
-  "gerberSha256": "da7fd4a501a1f63fe277a96586cf0087c7a38b5197cf0d8d7f9229785437d6f6",
+  "gerberSha256": "691db19cd7bc49cf64895a18a4e615cf31a177f19585721f13d03c1e281cd828",
   "details": [
     {
       "layer": "GTO",
       "nVias": 603,
-      "strokes": 4305,
-      "minGap_mm": 0.090377,
+      "strokes": 4285,
+      "minGap_mm": 0.072235,
       "holeContact": 0,
       "landContact": 0,
       "under006": 0

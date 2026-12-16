@@ -1,10 +1,10 @@
 {
   "version": "2.0.0",
-  "projectId": "fafd3be9ffc661dd1c8d889c666d88c52c116b48c8492e1a0a659ea9f5de4c1d",
+  "projectId": "0d95805ecc7428661da36f1f9b6496c9596f5b7e11d61cfbff3bb236ced1fb4a",
   "components": {
     "KVM_J1": {
       "props": {
-        "Footprint": "3282e26572ce22ac",
+        "Footprint": "a4b1483e06bcd906",
         "Designator": "J1",
         "Name": "ATK-CLRV1126B / 2x AXK5A2137YG",
         "Add into BOM": "yes",
@@ -22,7 +22,7 @@
         "Quantity per site": "2",
         "DeviceName": "J1 ATK-CLRV1126B / 2x AXK5A2137YG",
         "FootprintName": "J1 ATK-CLRV1126B / 2x AXK5A2137YG",
-        "Device": "2a100d744f26214c",
+        "Device": "9a98ab76b74f0a14",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -1715,7 +1715,7 @@
     },
     "KVM_J2": {
       "props": {
-        "Footprint": "5bea8d7dcad0c5cb",
+        "Footprint": "19ff62b60ae21464",
         "Designator": "J2",
         "Name": "FH12-30S-0.5SH",
         "Add into BOM": "yes",
@@ -1732,7 +1732,7 @@
         "Review": "SKU matched",
         "DeviceName": "J2 FH12-30S-0.5SH",
         "FootprintName": "J2 FH12-30S-0.5SH",
-        "Device": "3206e434e1d80166",
+        "Device": "99b378e59b1ad9b0",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -1969,7 +1969,7 @@
     },
     "KVM_J3": {
       "props": {
-        "Footprint": "67ed71e1f0c20726",
+        "Footprint": "017b8b1e7cc7977a",
         "Designator": "J3",
         "Name": "KUSBX-BS1N9-1-BL30",
         "Add into BOM": "yes",
@@ -1985,7 +1985,7 @@
         "Supplier Footprint": "USB3.0-B TH",
         "DeviceName": "J3 KUSBX-BS1N9-1-BL30",
         "FootprintName": "J3 KUSBX-BS1N9-1-BL30",
-        "Device": "c985a92877921a5c",
+        "Device": "be4d4cf0cf0e2d8b",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -2075,7 +2075,7 @@
     },
     "KVM_R1": {
       "props": {
-        "Footprint": "0e5b0696b99f403f",
+        "Footprint": "bd5be09389a46463",
         "Designator": "R1",
         "Name": "10k",
         "Add into BOM": "yes",
@@ -2095,7 +2095,7 @@
         "Review": "SKU matched",
         "DeviceName": "R1 10k",
         "FootprintName": "R1 10k",
-        "Device": "8403f36bed665cf3",
+        "Device": "f8d51e8591ae19ee",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -2122,7 +2122,7 @@
     },
     "KVM_R2": {
       "props": {
-        "Footprint": "f97bbb3041e6e64e",
+        "Footprint": "7128a3a14b15f773",
         "Designator": "R2",
         "Name": "14.3k 1%",
         "Add into BOM": "yes",
@@ -2141,7 +2141,7 @@
         "Review": "B62 verify before fit",
         "DeviceName": "R2 14.3k 1%",
         "FootprintName": "R2 14.3k 1%",
-        "Device": "81cf742617c6b83e",
+        "Device": "207b5bde4a753305",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -2168,7 +2168,7 @@
     },
     "KVM_C1": {
       "props": {
-        "Footprint": "3617394668e281d3",
+        "Footprint": "dda7e7526894525d",
         "Designator": "C1",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -2188,7 +2188,7 @@
         "Review": "SKU matched",
         "DeviceName": "C1 100n",
         "FootprintName": "C1 100n",
-        "Device": "d5f076513658d1a8",
+        "Device": "7497e533e136e418",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -2215,7 +2215,7 @@
     },
     "KVM_J4": {
       "props": {
-        "Footprint": "bbbfb9d1094ecb71",
+        "Footprint": "bac5eda52700ab56",
         "Designator": "J4",
         "Name": "LINK-PP LPJG0926HENL",
         "Add into BOM": "yes",
@@ -2227,7 +2227,7 @@
         "Review": "Verify C2874230",
         "DeviceName": "J4 LINK-PP LPJG0926HENL",
         "FootprintName": "J4 LINK-PP LPJG0926HENL",
-        "Device": "3ca65f1e0739d2f1",
+        "Device": "f886298f3a64e18e",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -2380,7 +2380,7 @@
     },
     "KVM_C2": {
       "props": {
-        "Footprint": "8af8e1754831285b",
+        "Footprint": "6c2f9cd047fed9d0",
         "Designator": "C2",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -2400,7 +2400,7 @@
         "Review": "SKU matched",
         "DeviceName": "C2 100n",
         "FootprintName": "C2 100n",
-        "Device": "eecca87fe02fd86d",
+        "Device": "95cdd477134ff088",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -2427,7 +2427,7 @@
     },
     "KVM_U1": {
       "props": {
-        "Footprint": "e140d8070e64ac84",
+        "Footprint": "7da43b735f09e66b",
         "Designator": "U1",
         "Name": "YT8531C",
         "Add into BOM": "yes",
@@ -2447,7 +2447,7 @@
         "Review": "SKU matched",
         "DeviceName": "U1 YT8531C",
         "FootprintName": "U1 YT8531C",
-        "Device": "d93cf0312c0badb2",
+        "Device": "c9afa4372c5f75d9",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -2768,7 +2768,7 @@
     },
     "KVM_R5": {
       "props": {
-        "Footprint": "724b5253333306ad",
+        "Footprint": "965abcf3adc8b4bb",
         "Designator": "R5",
         "Name": "2.49k 1%",
         "Add into BOM": "yes",
@@ -2788,7 +2788,7 @@
         "Review": "SKU matched",
         "DeviceName": "R5 2.49k 1%",
         "FootprintName": "R5 2.49k 1%",
-        "Device": "39b3a3fa6ed94185",
+        "Device": "b858a97698206d89",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -2815,7 +2815,7 @@
     },
     "KVM_R6": {
       "props": {
-        "Footprint": "7e008e28dff9e69f",
+        "Footprint": "4b146a5055fdb942",
         "Designator": "R6",
         "Name": "2.2k",
         "Add into BOM": "yes",
@@ -2835,7 +2835,7 @@
         "Review": "SKU matched",
         "DeviceName": "R6 2.2k",
         "FootprintName": "R6 2.2k",
-        "Device": "1875cbfa1752acd6",
+        "Device": "160d5fff83b1e15b",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -2862,7 +2862,7 @@
     },
     "KVM_R7": {
       "props": {
-        "Footprint": "52cb9015a83557db",
+        "Footprint": "a66f4d44d46749ae",
         "Designator": "R7",
         "Name": "2.2k",
         "Add into BOM": "yes",
@@ -2882,7 +2882,7 @@
         "Review": "SKU matched",
         "DeviceName": "R7 2.2k",
         "FootprintName": "R7 2.2k",
-        "Device": "a397bb2d0fec505c",
+        "Device": "6b0672692b7a117b",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -2909,7 +2909,7 @@
     },
     "KVM_R8": {
       "props": {
-        "Footprint": "5596c94d874567a2",
+        "Footprint": "aac60c7595a3a204",
         "Designator": "R8",
         "Name": "2.2k",
         "Add into BOM": "yes",
@@ -2929,7 +2929,7 @@
         "Review": "SKU matched",
         "DeviceName": "R8 2.2k",
         "FootprintName": "R8 2.2k",
-        "Device": "c568c1e5d6b11ba9",
+        "Device": "05b6dc9ca41a4a5b",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -2956,7 +2956,7 @@
     },
     "KVM_R9": {
       "props": {
-        "Footprint": "dff9f80f5eeb42ac",
+        "Footprint": "72426db1ddd19e28",
         "Designator": "R9",
         "Name": "10k",
         "Add into BOM": "yes",
@@ -2976,7 +2976,7 @@
         "Review": "SKU matched",
         "DeviceName": "R9 10k",
         "FootprintName": "R9 10k",
-        "Device": "44809e0f51069cd7",
+        "Device": "a0d27cbced105f9c",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -3003,7 +3003,7 @@
     },
     "KVM_R10": {
       "props": {
-        "Footprint": "f022f0e904d4a892",
+        "Footprint": "6c871b367ff64fb5",
         "Designator": "R10",
         "Name": "1.5k",
         "Add into BOM": "yes",
@@ -3023,7 +3023,7 @@
         "Review": "SKU matched",
         "DeviceName": "R10 1.5k",
         "FootprintName": "R10 1.5k",
-        "Device": "44a7693db4bbb4d5",
+        "Device": "9b101c1699c06748",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -3050,7 +3050,7 @@
     },
     "KVM_C3": {
       "props": {
-        "Footprint": "d0b08680acaed32d",
+        "Footprint": "fa765bf39665bd65",
         "Designator": "C3",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -3070,7 +3070,7 @@
         "Review": "SKU matched",
         "DeviceName": "C3 100n",
         "FootprintName": "C3 100n",
-        "Device": "b72e5fbf9985d30b",
+        "Device": "002b6a7bc3d17ee1",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -3097,7 +3097,7 @@
     },
     "KVM_Y1": {
       "props": {
-        "Footprint": "f4fff29724acc1f9",
+        "Footprint": "e8caf8f074f6eb13",
         "Designator": "Y1",
         "Name": "25MHz 10pF 3225",
         "Add into BOM": "yes",
@@ -3117,7 +3117,7 @@
         "Review": "SKU matched",
         "DeviceName": "Y1 25MHz 10pF 3225",
         "FootprintName": "Y1 25MHz 10pF 3225",
-        "Device": "ca3e544c7de6246e",
+        "Device": "21c95ba253de36d1",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -3158,7 +3158,7 @@
     },
     "KVM_C4": {
       "props": {
-        "Footprint": "b56b3be1c20005c0",
+        "Footprint": "baf533697de5ad56",
         "Designator": "C4",
         "Name": "15p C0G",
         "Add into BOM": "yes",
@@ -3178,7 +3178,7 @@
         "Review": "SKU matched",
         "DeviceName": "C4 15p C0G",
         "FootprintName": "C4 15p C0G",
-        "Device": "5b6290deabcccb3e",
+        "Device": "bf1ee773392fa168",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -3205,7 +3205,7 @@
     },
     "KVM_C5": {
       "props": {
-        "Footprint": "7c811dcfaa4b191f",
+        "Footprint": "7fd7e62385b89e9a",
         "Designator": "C5",
         "Name": "15p C0G",
         "Add into BOM": "yes",
@@ -3225,7 +3225,7 @@
         "Review": "SKU matched",
         "DeviceName": "C5 15p C0G",
         "FootprintName": "C5 15p C0G",
-        "Device": "73400442d8350759",
+        "Device": "fe29414024e836ed",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -3252,7 +3252,7 @@
     },
     "KVM_L1": {
       "props": {
-        "Footprint": "71eec5e87bf95c58",
+        "Footprint": "5d2935d50ec4f4c2",
         "Designator": "L1",
         "Name": "2.2uH SWPA3012S2R2NT",
         "Add into BOM": "yes",
@@ -3272,7 +3272,7 @@
         "Review": "SKU matched",
         "DeviceName": "L1 2.2uH SWPA3012S2R2NT",
         "FootprintName": "L1 2.2uH SWPA3012S2R2NT",
-        "Device": "516dd778a67b9d2a",
+        "Device": "72f6f2b9376d3c13",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -3299,7 +3299,7 @@
     },
     "KVM_C6": {
       "props": {
-        "Footprint": "416dfe9a0d0ec56f",
+        "Footprint": "d9e2832d51e37321",
         "Designator": "C6",
         "Name": "10u",
         "Add into BOM": "yes",
@@ -3319,7 +3319,7 @@
         "Review": "SKU matched",
         "DeviceName": "C6 10u",
         "FootprintName": "C6 10u",
-        "Device": "f2ddcbcbd358d986",
+        "Device": "623a4cdc99bf4226",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -3346,7 +3346,7 @@
     },
     "KVM_C7": {
       "props": {
-        "Footprint": "37fa99dc8c57f016",
+        "Footprint": "1c010f09ea50bcfc",
         "Designator": "C7",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -3366,7 +3366,7 @@
         "Review": "SKU matched",
         "DeviceName": "C7 100n",
         "FootprintName": "C7 100n",
-        "Device": "118499a855fce913",
+        "Device": "fc2994cf86131df2",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -3393,7 +3393,7 @@
     },
     "KVM_C8": {
       "props": {
-        "Footprint": "46cc03fe568bf58d",
+        "Footprint": "154d680e19f51a88",
         "Designator": "C8",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -3413,7 +3413,7 @@
         "Review": "SKU matched",
         "DeviceName": "C8 100n",
         "FootprintName": "C8 100n",
-        "Device": "ade20b0b58ac8146",
+        "Device": "132e845e9be7c2de",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -3440,7 +3440,7 @@
     },
     "KVM_C9": {
       "props": {
-        "Footprint": "62d61337be894c47",
+        "Footprint": "36cda279b13d387c",
         "Designator": "C9",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -3460,7 +3460,7 @@
         "Review": "SKU matched",
         "DeviceName": "C9 100n",
         "FootprintName": "C9 100n",
-        "Device": "a8145ec30dc9c189",
+        "Device": "9bfd49a14bfcd346",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -3487,7 +3487,7 @@
     },
     "KVM_C10": {
       "props": {
-        "Footprint": "483c3b4c231c0ff7",
+        "Footprint": "64dcae075f2aad81",
         "Designator": "C10",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -3507,7 +3507,7 @@
         "Review": "SKU matched",
         "DeviceName": "C10 100n",
         "FootprintName": "C10 100n",
-        "Device": "2c96b5e45a9efab3",
+        "Device": "518e1e8a72180c1d",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -3534,7 +3534,7 @@
     },
     "KVM_C11": {
       "props": {
-        "Footprint": "6656e285cf0b3d96",
+        "Footprint": "d749bb8d1e21f691",
         "Designator": "C11",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -3554,7 +3554,7 @@
         "Review": "SKU matched",
         "DeviceName": "C11 100n",
         "FootprintName": "C11 100n",
-        "Device": "74a28242701726f1",
+        "Device": "1026d03fa471d3d6",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -3581,7 +3581,7 @@
     },
     "KVM_C12": {
       "props": {
-        "Footprint": "ea6040463455ab0d",
+        "Footprint": "18f4a447a929dfcd",
         "Designator": "C12",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -3601,7 +3601,7 @@
         "Review": "SKU matched",
         "DeviceName": "C12 100n",
         "FootprintName": "C12 100n",
-        "Device": "13ab96a781a5bb16",
+        "Device": "8d9c7052cdaf6298",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -3628,7 +3628,7 @@
     },
     "KVM_C13": {
       "props": {
-        "Footprint": "6b3911472a7dada8",
+        "Footprint": "166462768fc89e11",
         "Designator": "C13",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -3648,7 +3648,7 @@
         "Review": "SKU matched",
         "DeviceName": "C13 100n",
         "FootprintName": "C13 100n",
-        "Device": "deedbac50e588969",
+        "Device": "a0d32eeca7f876f3",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -3675,7 +3675,7 @@
     },
     "KVM_C14": {
       "props": {
-        "Footprint": "f364f3de9ed70896",
+        "Footprint": "18b78d68fdf7b3aa",
         "Designator": "C14",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -3695,7 +3695,7 @@
         "Review": "SKU matched",
         "DeviceName": "C14 100n",
         "FootprintName": "C14 100n",
-        "Device": "ea623bc383215c9a",
+        "Device": "f4b2ee8bc5f77177",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -3722,7 +3722,7 @@
     },
     "KVM_C15": {
       "props": {
-        "Footprint": "817b6cd796bee20e",
+        "Footprint": "9dd034e9ecfebec9",
         "Designator": "C15",
         "Name": "10u",
         "Add into BOM": "yes",
@@ -3742,7 +3742,7 @@
         "Review": "SKU matched",
         "DeviceName": "C15 10u",
         "FootprintName": "C15 10u",
-        "Device": "de53b9a49b581ef1",
+        "Device": "9f6a58903998fd0a",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -3769,7 +3769,7 @@
     },
     "KVM_J5": {
       "props": {
-        "Footprint": "fcd0d657c37676b8",
+        "Footprint": "df5d7a1379052691",
         "Designator": "J5",
         "Name": "SYS_5V TEST / DNP",
         "Unique ID": "KVM_J5",
@@ -3779,7 +3779,7 @@
         "Review": "DNP",
         "DeviceName": "J5 SYS_5V TEST / DNP",
         "FootprintName": "J5 SYS_5V TEST / DNP",
-        "Device": "8f4dd5326bef54cc",
+        "Device": "266c0fcf9ab8c55f",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -3806,7 +3806,7 @@
     },
     "KVM_U2": {
       "props": {
-        "Footprint": "82e5ba3d396c866d",
+        "Footprint": "0839b9875218dcb7",
         "Designator": "U2",
         "Name": "AP2112K-3.3TRG1",
         "Add into BOM": "yes",
@@ -3826,7 +3826,7 @@
         "Review": "SKU matched",
         "DeviceName": "U2 AP2112K-3.3TRG1",
         "FootprintName": "U2 AP2112K-3.3TRG1",
-        "Device": "1760e0b9f90f7527",
+        "Device": "2da02371e0d0d58d",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -3874,7 +3874,7 @@
     },
     "KVM_C16": {
       "props": {
-        "Footprint": "19990e3519cb7028",
+        "Footprint": "2de1bf0e7aaf958d",
         "Designator": "C16",
         "Name": "4.7u",
         "Add into BOM": "yes",
@@ -3894,7 +3894,7 @@
         "Review": "SKU matched",
         "DeviceName": "C16 4.7u",
         "FootprintName": "C16 4.7u",
-        "Device": "67186224ac862483",
+        "Device": "5078932d1a10e251",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -3921,7 +3921,7 @@
     },
     "KVM_C17": {
       "props": {
-        "Footprint": "eabd66a269920e8a",
+        "Footprint": "71af81a5d04ac92a",
         "Designator": "C17",
         "Name": "4.7u",
         "Add into BOM": "yes",
@@ -3941,7 +3941,7 @@
         "Review": "SKU matched",
         "DeviceName": "C17 4.7u",
         "FootprintName": "C17 4.7u",
-        "Device": "01dc88557e6d77bf",
+        "Device": "f6349e3e3bd9a26b",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -3968,7 +3968,7 @@
     },
     "KVM_C18": {
       "props": {
-        "Footprint": "d926badabcee37e4",
+        "Footprint": "d77d55f37438a989",
         "Designator": "C18",
         "Name": "22u 10V",
         "Add into BOM": "yes",
@@ -3988,7 +3988,7 @@
         "Review": "SKU matched",
         "DeviceName": "C18 22u 10V",
         "FootprintName": "C18 22u 10V",
-        "Device": "edb900ec60e2fe02",
+        "Device": "7fc814e777d87058",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -4015,7 +4015,7 @@
     },
     "KVM_C19": {
       "props": {
-        "Footprint": "4af1bd63b1aee4e2",
+        "Footprint": "f4b53373e594c682",
         "Designator": "C19",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -4035,7 +4035,7 @@
         "Review": "SKU matched",
         "DeviceName": "C19 100n",
         "FootprintName": "C19 100n",
-        "Device": "0ab0cb1457de187d",
+        "Device": "e6849e36f10e7a28",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -4062,7 +4062,7 @@
     },
     "KVM_C20": {
       "props": {
-        "Footprint": "aeea8c02731834d3",
+        "Footprint": "df6bb889655487cb",
         "Designator": "C20",
         "Name": "10u",
         "Add into BOM": "yes",
@@ -4082,7 +4082,7 @@
         "Review": "SKU matched",
         "DeviceName": "C20 10u",
         "FootprintName": "C20 10u",
-        "Device": "651219c4372ec34f",
+        "Device": "bd35f55bea09f8cc",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -4109,7 +4109,7 @@
     },
     "KVM_C21": {
       "props": {
-        "Footprint": "7a067ceea8312302",
+        "Footprint": "d894d0ac42feda95",
         "Designator": "C21",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -4129,7 +4129,7 @@
         "Review": "SKU matched",
         "DeviceName": "C21 100n",
         "FootprintName": "C21 100n",
-        "Device": "797b2b187c56ff03",
+        "Device": "10a9ad411e195a4c",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -4156,7 +4156,7 @@
     },
     "KVM_SW1": {
       "props": {
-        "Footprint": "3bfa201f6602ae69",
+        "Footprint": "e583773f64b805fc",
         "Designator": "SW1",
         "Name": "B3F-1000",
         "Add into BOM": "yes",
@@ -4176,7 +4176,7 @@
         "Review": "SKU matched",
         "DeviceName": "SW1 B3F-1000",
         "FootprintName": "SW1 B3F-1000",
-        "Device": "611d353c027be7ca",
+        "Device": "590c29a306504544",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -4217,7 +4217,7 @@
     },
     "KVM_SW2": {
       "props": {
-        "Footprint": "a7d1d4460a11d500",
+        "Footprint": "a9a4ba0bf279c025",
         "Designator": "SW2",
         "Name": "B3F-1000",
         "Add into BOM": "yes",
@@ -4237,7 +4237,7 @@
         "Review": "SKU matched",
         "DeviceName": "SW2 B3F-1000",
         "FootprintName": "SW2 B3F-1000",
-        "Device": "5ca701f43508def5",
+        "Device": "ea1e287ab2c83fb0",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -4278,7 +4278,7 @@
     },
     "KVM_J6": {
       "props": {
-        "Footprint": "14e273cca589b7c4",
+        "Footprint": "638fe2d3c3f3729d",
         "Designator": "J6",
         "Name": "UART0 3V3 1x3 P2.54",
         "Add into BOM": "yes",
@@ -4298,7 +4298,7 @@
         "Review": "SKU matched",
         "DeviceName": "J6 UART0 3V3 1x3 P2.54",
         "FootprintName": "J6 UART0 3V3 1x3 P2.54",
-        "Device": "d3b2b0ca93662eaa",
+        "Device": "dafd72046c0a4a2a",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -4332,7 +4332,7 @@
     },
     "KVM_J7": {
       "props": {
-        "Footprint": "53d9e5096a446bdc",
+        "Footprint": "62596cbef58765e9",
         "Designator": "J7",
         "Name": "FOXCONN JPD1030-N521-4F",
         "Add into BOM": "yes",
@@ -4349,7 +4349,7 @@
         "Review": "SKU matched",
         "DeviceName": "J7 FOXCONN JPD1030-N521-4F",
         "FootprintName": "J7 FOXCONN JPD1030-N521-4F",
-        "Device": "65d53512861e3d94",
+        "Device": "658a7be2b6a916ab",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -4383,7 +4383,7 @@
     },
     "KVM_C25": {
       "props": {
-        "Footprint": "f39902f763069c5b",
+        "Footprint": "3adb9059d41dd3f1",
         "Designator": "C25",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -4403,7 +4403,7 @@
         "Review": "SKU matched",
         "DeviceName": "C25 100n",
         "FootprintName": "C25 100n",
-        "Device": "b76efe9ebc58a4c2",
+        "Device": "abaf12cda2479de7",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -4430,7 +4430,7 @@
     },
     "KVM_C26": {
       "props": {
-        "Footprint": "3a824ace444d22a1",
+        "Footprint": "baf7bc2834788777",
         "Designator": "C26",
         "Name": "10u 25V",
         "Add into BOM": "yes",
@@ -4450,7 +4450,7 @@
         "Review": "SKU matched",
         "DeviceName": "C26 10u 25V",
         "FootprintName": "C26 10u 25V",
-        "Device": "db2a7d256bf4644a",
+        "Device": "1ce420b502b7ca71",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -4477,7 +4477,7 @@
     },
     "KVM_D4": {
       "props": {
-        "Footprint": "b5c395d45b075525",
+        "Footprint": "bbde8e0ddcbd65a6",
         "Designator": "D4",
         "Name": "SS34",
         "Add into BOM": "yes",
@@ -4497,7 +4497,7 @@
         "Review": "SKU matched",
         "DeviceName": "D4 SS34",
         "FootprintName": "D4 SS34",
-        "Device": "f978bac3f2aea153",
+        "Device": "d48dfe0f14a33aed",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -4524,7 +4524,7 @@
     },
     "KVM_C27": {
       "props": {
-        "Footprint": "312a011e0565affd",
+        "Footprint": "03cfeeb8b4e10e47",
         "Designator": "C27",
         "Name": "10u 25V",
         "Add into BOM": "yes",
@@ -4544,7 +4544,7 @@
         "Review": "SKU matched",
         "DeviceName": "C27 10u 25V",
         "FootprintName": "C27 10u 25V",
-        "Device": "4567963951d8a3b5",
+        "Device": "6afa6f21b2db5938",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -4571,7 +4571,7 @@
     },
     "KVM_C28": {
       "props": {
-        "Footprint": "9e50f4dc53098e5c",
+        "Footprint": "3a22de72916d7899",
         "Designator": "C28",
         "Name": "22u 10V",
         "Add into BOM": "yes",
@@ -4591,7 +4591,7 @@
         "Review": "SKU matched",
         "DeviceName": "C28 22u 10V",
         "FootprintName": "C28 22u 10V",
-        "Device": "084cbb66bdc193b4",
+        "Device": "94cbf9674355f63a",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -4618,7 +4618,7 @@
     },
     "KVM_R3": {
       "props": {
-        "Footprint": "0df970996618fee5",
+        "Footprint": "1965a98ffe69fec4",
         "Designator": "R3",
         "Name": "470",
         "Add into BOM": "yes",
@@ -4638,7 +4638,7 @@
         "Review": "SKU matched",
         "DeviceName": "R3 470",
         "FootprintName": "R3 470",
-        "Device": "bcb504943d3618de",
+        "Device": "6b74510ee42b3a4c",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -4665,7 +4665,7 @@
     },
     "KVM_LD1": {
       "props": {
-        "Footprint": "7cc82fdab2938bbb",
+        "Footprint": "ec403c8b8e543ce6",
         "Designator": "LD1",
         "Name": "LED 0603 K1",
         "Add into BOM": "yes",
@@ -4685,7 +4685,7 @@
         "Review": "SKU matched",
         "DeviceName": "LD1 LED 0603 K1",
         "FootprintName": "LD1 LED 0603 K1",
-        "Device": "f5f34797bd195f69",
+        "Device": "20ef2913f442dae3",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -4712,7 +4712,7 @@
     },
     "KVM_R4": {
       "props": {
-        "Footprint": "c1ff7b9be337340f",
+        "Footprint": "e35415a76284ee33",
         "Designator": "R4",
         "Name": "470",
         "Add into BOM": "yes",
@@ -4732,7 +4732,7 @@
         "Review": "SKU matched",
         "DeviceName": "R4 470",
         "FootprintName": "R4 470",
-        "Device": "8a613652e4b39495",
+        "Device": "597fb29f522136f9",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -4759,7 +4759,7 @@
     },
     "KVM_LD2": {
       "props": {
-        "Footprint": "bed40b5e8ada9e1d",
+        "Footprint": "ade64d72c81a13a9",
         "Designator": "LD2",
         "Name": "LED 0603 K1",
         "Add into BOM": "yes",
@@ -4779,7 +4779,7 @@
         "Review": "SKU matched",
         "DeviceName": "LD2 LED 0603 K1",
         "FootprintName": "LD2 LED 0603 K1",
-        "Device": "a731fa16a9dd117a",
+        "Device": "e64983711303b042",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -4806,7 +4806,7 @@
     },
     "KVM_J8": {
       "props": {
-        "Footprint": "5d5a529e54784024",
+        "Footprint": "763590e7fb8cb9e8",
         "Designator": "J8",
         "Name": "TF C111196",
         "Add into BOM": "yes",
@@ -4823,7 +4823,7 @@
         "Review": "SKU matched",
         "DeviceName": "J8 TF C111196",
         "FootprintName": "J8 TF C111196",
-        "Device": "25d322870a4886e7",
+        "Device": "1c7ce82ca73ba263",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -4927,7 +4927,7 @@
     },
     "KVM_U3": {
       "props": {
-        "Footprint": "14329cf0619dd734",
+        "Footprint": "cfbbb932ba9a6300",
         "Designator": "U3",
         "Name": "AP2112K-3.3TRG1",
         "Add into BOM": "yes",
@@ -4947,7 +4947,7 @@
         "Review": "SKU matched",
         "DeviceName": "U3 AP2112K-3.3TRG1",
         "FootprintName": "U3 AP2112K-3.3TRG1",
-        "Device": "d3b37b2a27a6c95f",
+        "Device": "62d01529c95e07e5",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -4995,7 +4995,7 @@
     },
     "KVM_C29": {
       "props": {
-        "Footprint": "a440a9e0a9d16da4",
+        "Footprint": "4537756e21c64be0",
         "Designator": "C29",
         "Name": "4.7u",
         "Add into BOM": "yes",
@@ -5015,7 +5015,7 @@
         "Review": "SKU matched",
         "DeviceName": "C29 4.7u",
         "FootprintName": "C29 4.7u",
-        "Device": "98690829fa6c9060",
+        "Device": "288f8d60888455d9",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -5042,7 +5042,7 @@
     },
     "KVM_C30": {
       "props": {
-        "Footprint": "9ee0ab6799415024",
+        "Footprint": "b4dcf67eae9510ac",
         "Designator": "C30",
         "Name": "10u",
         "Add into BOM": "yes",
@@ -5062,7 +5062,7 @@
         "Review": "SKU matched",
         "DeviceName": "C30 10u",
         "FootprintName": "C30 10u",
-        "Device": "89a3e02e7a23eacb",
+        "Device": "b89b07fab45ad879",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -5089,7 +5089,7 @@
     },
     "KVM_C31": {
       "props": {
-        "Footprint": "38011e1c7c69e353",
+        "Footprint": "e8aa04bb3d8d7137",
         "Designator": "C31",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -5109,7 +5109,7 @@
         "Review": "SKU matched",
         "DeviceName": "C31 100n",
         "FootprintName": "C31 100n",
-        "Device": "3e38bfdcb08ef694",
+        "Device": "2910140f8cf4567c",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -5136,7 +5136,7 @@
     },
     "KVM_R16": {
       "props": {
-        "Footprint": "68c36e0f5acdf6b3",
+        "Footprint": "b3ce0f26c42b51dc",
         "Designator": "R16",
         "Name": "47k",
         "Add into BOM": "yes",
@@ -5156,7 +5156,7 @@
         "Review": "SKU matched",
         "DeviceName": "R16 47k",
         "FootprintName": "R16 47k",
-        "Device": "be3af28de29b1611",
+        "Device": "19cfb1cfedac3e45",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -5183,7 +5183,7 @@
     },
     "KVM_R17": {
       "props": {
-        "Footprint": "f6a7ddf23ab9ea93",
+        "Footprint": "84d8bfe82943dcd1",
         "Designator": "R17",
         "Name": "22",
         "Add into BOM": "yes",
@@ -5203,7 +5203,7 @@
         "Review": "SKU matched",
         "DeviceName": "R17 22",
         "FootprintName": "R17 22",
-        "Device": "c6e4228ffe6f6d21",
+        "Device": "ae95ad03e76ab444",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -5230,7 +5230,7 @@
     },
     "KVM_J10": {
       "props": {
-        "Footprint": "f674369536367825",
+        "Footprint": "f170d012287b2412",
         "Designator": "J10",
         "Name": "ATX 2x4 2.54",
         "Add into BOM": "yes",
@@ -5250,7 +5250,7 @@
         "Review": "SKU matched",
         "DeviceName": "J10 ATX 2x4 2.54",
         "FootprintName": "J10 ATX 2x4 2.54",
-        "Device": "2be651697eeda4b1",
+        "Device": "512e0eeb69f4bf73",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -5319,7 +5319,7 @@
     },
     "KVM_OK1": {
       "props": {
-        "Footprint": "e6ffa16561fac026",
+        "Footprint": "2cca205cfa405b6c",
         "Designator": "OK1",
         "Name": "AQY212S",
         "Add into BOM": "yes",
@@ -5339,7 +5339,7 @@
         "Review": "SKU matched",
         "DeviceName": "OK1 AQY212S",
         "FootprintName": "OK1 AQY212S",
-        "Device": "849be73c51041763",
+        "Device": "de5afcefcf2136cc",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -5380,7 +5380,7 @@
     },
     "KVM_Q1": {
       "props": {
-        "Footprint": "ee23edf06c697f5d",
+        "Footprint": "0bc80cff88fd6568",
         "Designator": "Q1",
         "Name": "MMBT3904",
         "Add into BOM": "yes",
@@ -5400,7 +5400,7 @@
         "Review": "SKU matched",
         "DeviceName": "Q1 MMBT3904",
         "FootprintName": "Q1 MMBT3904",
-        "Device": "d90386511c491ee2",
+        "Device": "d5863cff9079fc29",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -5434,7 +5434,7 @@
     },
     "KVM_R18": {
       "props": {
-        "Footprint": "dc959e47919b5e6c",
+        "Footprint": "b60ac8241c105eb1",
         "Designator": "R18",
         "Name": "4.7k",
         "Add into BOM": "yes",
@@ -5454,7 +5454,7 @@
         "Review": "SKU matched",
         "DeviceName": "R18 4.7k",
         "FootprintName": "R18 4.7k",
-        "Device": "cc455f6864924548",
+        "Device": "c49c1ea13972babd",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -5481,7 +5481,7 @@
     },
     "KVM_R20": {
       "props": {
-        "Footprint": "82d822dcad987069",
+        "Footprint": "f206c9a187e05045",
         "Designator": "R20",
         "Name": "47k",
         "Add into BOM": "yes",
@@ -5501,7 +5501,7 @@
         "Review": "SKU matched",
         "DeviceName": "R20 47k",
         "FootprintName": "R20 47k",
-        "Device": "4d8ec2ff3488e759",
+        "Device": "74ec0fdf77b2fc3a",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -5528,7 +5528,7 @@
     },
     "KVM_R22": {
       "props": {
-        "Footprint": "fe702055f1a44c46",
+        "Footprint": "79069ac767dc01bd",
         "Designator": "R22",
         "Name": "330",
         "Add into BOM": "yes",
@@ -5548,7 +5548,7 @@
         "Review": "SKU matched",
         "DeviceName": "R22 330",
         "FootprintName": "R22 330",
-        "Device": "9c30dfbf0584589f",
+        "Device": "10467f1e6cdc90c6",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -5575,7 +5575,7 @@
     },
     "KVM_OK2": {
       "props": {
-        "Footprint": "5a4ce7e4310ecd2a",
+        "Footprint": "6f6dca66c49a7c6c",
         "Designator": "OK2",
         "Name": "AQY212S",
         "Add into BOM": "yes",
@@ -5595,7 +5595,7 @@
         "Review": "SKU matched",
         "DeviceName": "OK2 AQY212S",
         "FootprintName": "OK2 AQY212S",
-        "Device": "1ed6b831761a6d16",
+        "Device": "ae862792b35bd490",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -5636,7 +5636,7 @@
     },
     "KVM_Q2": {
       "props": {
-        "Footprint": "24641b2f45cb83bb",
+        "Footprint": "a36b88ea4d35441d",
         "Designator": "Q2",
         "Name": "MMBT3904",
         "Add into BOM": "yes",
@@ -5656,7 +5656,7 @@
         "Review": "SKU matched",
         "DeviceName": "Q2 MMBT3904",
         "FootprintName": "Q2 MMBT3904",
-        "Device": "3ff621339419fc2b",
+        "Device": "cf3f7823194b019d",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -5690,7 +5690,7 @@
     },
     "KVM_R19": {
       "props": {
-        "Footprint": "26b7178a8ece54d8",
+        "Footprint": "f5012113a85dff26",
         "Designator": "R19",
         "Name": "4.7k",
         "Add into BOM": "yes",
@@ -5710,7 +5710,7 @@
         "Review": "SKU matched",
         "DeviceName": "R19 4.7k",
         "FootprintName": "R19 4.7k",
-        "Device": "317528762d61ea71",
+        "Device": "691000d5c6e8d0f3",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -5737,7 +5737,7 @@
     },
     "KVM_R21": {
       "props": {
-        "Footprint": "0d12591f5c7b16b1",
+        "Footprint": "ba4d129a4fe2ed9b",
         "Designator": "R21",
         "Name": "47k",
         "Add into BOM": "yes",
@@ -5757,7 +5757,7 @@
         "Review": "SKU matched",
         "DeviceName": "R21 47k",
         "FootprintName": "R21 47k",
-        "Device": "96fbad16a0492a33",
+        "Device": "823e5e2e08cac31c",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -5784,7 +5784,7 @@
     },
     "KVM_R23": {
       "props": {
-        "Footprint": "52464252c1271900",
+        "Footprint": "b092be5bdca8faac",
         "Designator": "R23",
         "Name": "330",
         "Add into BOM": "yes",
@@ -5804,7 +5804,7 @@
         "Review": "SKU matched",
         "DeviceName": "R23 330",
         "FootprintName": "R23 330",
-        "Device": "c1937e81f876ca7f",
+        "Device": "86173d149f50895f",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -5831,7 +5831,7 @@
     },
     "KVM_OK3": {
       "props": {
-        "Footprint": "0419fc272baf8b57",
+        "Footprint": "7adb876b20896b66",
         "Designator": "OK3",
         "Name": "LTV-356T-C",
         "Add into BOM": "yes",
@@ -5851,7 +5851,7 @@
         "Review": "SKU matched",
         "DeviceName": "OK3 LTV-356T-C",
         "FootprintName": "OK3 LTV-356T-C",
-        "Device": "c48b0b3c986d799c",
+        "Device": "ec52e0adfe1e60f1",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -5892,7 +5892,7 @@
     },
     "KVM_R24": {
       "props": {
-        "Footprint": "80e804b342fa8750",
+        "Footprint": "6e9e48b579d94413",
         "Designator": "R24",
         "Name": "1k",
         "Add into BOM": "yes",
@@ -5912,7 +5912,7 @@
         "Review": "SKU matched",
         "DeviceName": "R24 1k",
         "FootprintName": "R24 1k",
-        "Device": "311740ba22edbb07",
+        "Device": "704f11cd56cbf250",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -5939,7 +5939,7 @@
     },
     "KVM_R26": {
       "props": {
-        "Footprint": "a97a31cb4c2c01cb",
+        "Footprint": "2a2863bee3d3c8a8",
         "Designator": "R26",
         "Name": "47k",
         "Add into BOM": "yes",
@@ -5959,7 +5959,7 @@
         "Review": "SKU matched",
         "DeviceName": "R26 47k",
         "FootprintName": "R26 47k",
-        "Device": "96b1f31110a340f0",
+        "Device": "a75e5794cb97d51e",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -5986,7 +5986,7 @@
     },
     "KVM_D5": {
       "props": {
-        "Footprint": "538063f8fae928a1",
+        "Footprint": "c876879991ba6070",
         "Designator": "D5",
         "Name": "1N4148WS",
         "Add into BOM": "yes",
@@ -6006,7 +6006,7 @@
         "Review": "SKU matched",
         "DeviceName": "D5 1N4148WS",
         "FootprintName": "D5 1N4148WS",
-        "Device": "0480bf13d122909e",
+        "Device": "0c6b92f078f66688",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -6033,7 +6033,7 @@
     },
     "KVM_OK4": {
       "props": {
-        "Footprint": "e46526af47b0050c",
+        "Footprint": "51e2bc1da183afa1",
         "Designator": "OK4",
         "Name": "LTV-356T-C",
         "Add into BOM": "yes",
@@ -6053,7 +6053,7 @@
         "Review": "SKU matched",
         "DeviceName": "OK4 LTV-356T-C",
         "FootprintName": "OK4 LTV-356T-C",
-        "Device": "15d2a863e1fe8668",
+        "Device": "f6242f0cddd15cf0",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -6094,7 +6094,7 @@
     },
     "KVM_R25": {
       "props": {
-        "Footprint": "27c7e001ccf1f389",
+        "Footprint": "01cfb550e0977566",
         "Designator": "R25",
         "Name": "1k",
         "Add into BOM": "yes",
@@ -6114,7 +6114,7 @@
         "Review": "SKU matched",
         "DeviceName": "R25 1k",
         "FootprintName": "R25 1k",
-        "Device": "ee8bc08eb33af7e7",
+        "Device": "77d5d568361d3a3e",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -6141,7 +6141,7 @@
     },
     "KVM_R27": {
       "props": {
-        "Footprint": "b955c33e63358f20",
+        "Footprint": "537faa74bfe67e9c",
         "Designator": "R27",
         "Name": "47k",
         "Add into BOM": "yes",
@@ -6161,7 +6161,7 @@
         "Review": "SKU matched",
         "DeviceName": "R27 47k",
         "FootprintName": "R27 47k",
-        "Device": "747523da6c46c580",
+        "Device": "1fb888e26b24f76f",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -6188,7 +6188,7 @@
     },
     "KVM_D6": {
       "props": {
-        "Footprint": "801377c3824792bf",
+        "Footprint": "7693937d42a6193a",
         "Designator": "D6",
         "Name": "1N4148WS",
         "Add into BOM": "yes",
@@ -6208,7 +6208,7 @@
         "Review": "SKU matched",
         "DeviceName": "D6 1N4148WS",
         "FootprintName": "D6 1N4148WS",
-        "Device": "cd0b5b8c59d84587",
+        "Device": "3c2a3f6ed6455565",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -6235,7 +6235,7 @@
     },
     "KVM_J11": {
       "props": {
-        "Footprint": "89b674af9ceeada2",
+        "Footprint": "e4ab1d1c9282b6ed",
         "Designator": "J11",
         "Name": "VIDEO SEL 1x3",
         "Add into BOM": "yes",
@@ -6255,7 +6255,7 @@
         "Review": "SKU matched",
         "DeviceName": "J11 VIDEO SEL 1x3",
         "FootprintName": "J11 VIDEO SEL 1x3",
-        "Device": "56b67c14cfecf123",
+        "Device": "e5d3874c2ff0df54",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -6289,7 +6289,7 @@
     },
     "KVM_J12": {
       "props": {
-        "Footprint": "c6c761a240dba3e9",
+        "Footprint": "b126e494b545ab2b",
         "Designator": "J12",
         "Name": "PORT 2x3 PAIR SHUNTS",
         "Add into BOM": "yes",
@@ -6309,7 +6309,7 @@
         "Review": "SKU matched",
         "DeviceName": "J12 PORT 2x3 PAIR SHUNTS",
         "FootprintName": "J12 PORT 2x3 PAIR SHUNTS",
-        "Device": "9bf40fee06ebdbba",
+        "Device": "dbedb91f17385564",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -6364,7 +6364,7 @@
     },
     "KVM_U5": {
       "props": {
-        "Footprint": "e27df882758a52ad",
+        "Footprint": "9567e4a78d084aca",
         "Designator": "U5",
         "Name": "TS3USB221ARSER",
         "Add into BOM": "yes",
@@ -6384,7 +6384,7 @@
         "Review": "SKU matched",
         "DeviceName": "U5 TS3USB221ARSER",
         "FootprintName": "U5 TS3USB221ARSER",
-        "Device": "87fb8eeeb79eecd6",
+        "Device": "ef95eee229755810",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -6467,7 +6467,7 @@
     },
     "KVM_C32": {
       "props": {
-        "Footprint": "a7f4312b677ccc36",
+        "Footprint": "fed9714e40771ee4",
         "Designator": "C32",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -6487,7 +6487,7 @@
         "Review": "SKU matched",
         "DeviceName": "C32 100n",
         "FootprintName": "C32 100n",
-        "Device": "b47be0b409033312",
+        "Device": "4573c0a5ea4fc15f",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -6514,7 +6514,7 @@
     },
     "KVM_R56": {
       "props": {
-        "Footprint": "d4b7471a082b177d",
+        "Footprint": "775c104b4f869ceb",
         "Designator": "R56",
         "Name": "102k 0.1%",
         "Add into BOM": "yes",
@@ -6534,7 +6534,7 @@
         "Review": "SKU matched, 0402 0.1% 25ppm/K",
         "DeviceName": "R56 102k 0.1%",
         "FootprintName": "R56 102k 0.1%",
-        "Device": "7d6c62c66b9cf48f",
+        "Device": "5438e9f28c9e8bc9",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -6561,7 +6561,7 @@
     },
     "KVM_TV1": {
       "props": {
-        "Footprint": "bf8c4e0a0967397e",
+        "Footprint": "078343ba4d92d33b",
         "Designator": "TV1",
         "Name": "PESD5V0F1BL",
         "Add into BOM": "yes",
@@ -6581,7 +6581,7 @@
         "Review": "SKU matched",
         "DeviceName": "TV1 PESD5V0F1BL",
         "FootprintName": "TV1 PESD5V0F1BL",
-        "Device": "90ded1ba883a3317",
+        "Device": "0b09e1b704a7704b",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -6608,7 +6608,7 @@
     },
     "KVM_TV2": {
       "props": {
-        "Footprint": "7167dc133ca26ad8",
+        "Footprint": "fe6198f598e8dd0c",
         "Designator": "TV2",
         "Name": "PESD5V0F1BL",
         "Add into BOM": "yes",
@@ -6628,7 +6628,7 @@
         "Review": "SKU matched",
         "DeviceName": "TV2 PESD5V0F1BL",
         "FootprintName": "TV2 PESD5V0F1BL",
-        "Device": "2f432e325f8b0d9b",
+        "Device": "c546c84c6afaba9e",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -6655,7 +6655,7 @@
     },
     "KVM_TV3": {
       "props": {
-        "Footprint": "6baf3805c48d094b",
+        "Footprint": "f52dc9fc60034435",
         "Designator": "TV3",
         "Name": "PESD5V0F1BL",
         "Add into BOM": "yes",
@@ -6675,7 +6675,7 @@
         "Review": "SKU matched",
         "DeviceName": "TV3 PESD5V0F1BL",
         "FootprintName": "TV3 PESD5V0F1BL",
-        "Device": "da676593498ab67d",
+        "Device": "cacf2b13f6da61e5",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -6702,7 +6702,7 @@
     },
     "KVM_TV4": {
       "props": {
-        "Footprint": "9b7c5ccb9ea9a7a4",
+        "Footprint": "dcf1e9a7e7d3401e",
         "Designator": "TV4",
         "Name": "PESD5V0F1BL",
         "Add into BOM": "yes",
@@ -6722,7 +6722,7 @@
         "Review": "SKU matched",
         "DeviceName": "TV4 PESD5V0F1BL",
         "FootprintName": "TV4 PESD5V0F1BL",
-        "Device": "70811f8ea20ddc43",
+        "Device": "db84ee11f161e5ed",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -6749,7 +6749,7 @@
     },
     "KVM_J9": {
       "props": {
-        "Footprint": "d09f0e0c18c8fb19",
+        "Footprint": "913303b06e4011bc",
         "Designator": "J9",
         "Name": "12401610E4#2A",
         "Add into BOM": "yes",
@@ -6764,7 +6764,7 @@
         "Review": "Rev C, modified NPTH N2 and S3 offset",
         "DeviceName": "J9 12401610E4#2A",
         "FootprintName": "J9 12401610E4#2A",
-        "Device": "c02899fe00be77ad",
+        "Device": "39828ed047a37628",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -6973,7 +6973,7 @@
     },
     "KVM_U8": {
       "props": {
-        "Footprint": "27ef191001f7b981",
+        "Footprint": "87ac3a19984c4839",
         "Designator": "U8",
         "Name": "HD3SS460RHRR",
         "Add into BOM": "yes",
@@ -6993,7 +6993,7 @@
         "Review": "SKU matched",
         "DeviceName": "U8 HD3SS460RHRR",
         "FootprintName": "U8 HD3SS460RHRR",
-        "Device": "429c30cc2f63e442",
+        "Device": "f4889dc37464ffca",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -7216,7 +7216,7 @@
     },
     "KVM_C33": {
       "props": {
-        "Footprint": "70565f142801fe42",
+        "Footprint": "09bb90db5ac3604f",
         "Designator": "C33",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -7236,7 +7236,7 @@
         "Review": "SKU matched",
         "DeviceName": "C33 100n",
         "FootprintName": "C33 100n",
-        "Device": "b5713d6953ea788a",
+        "Device": "575a54a488bde90e",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -7263,7 +7263,7 @@
     },
     "KVM_R28": {
       "props": {
-        "Footprint": "1eacabe5b33bbb82",
+        "Footprint": "d43e864e63842b7e",
         "Designator": "R28",
         "Name": "10k",
         "Add into BOM": "yes",
@@ -7283,7 +7283,7 @@
         "Review": "SKU matched",
         "DeviceName": "R28 10k",
         "FootprintName": "R28 10k",
-        "Device": "f6815f5a09899af1",
+        "Device": "663303927d31fa95",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -7310,7 +7310,7 @@
     },
     "KVM_U9": {
       "props": {
-        "Footprint": "5e15bec6214f2320",
+        "Footprint": "149a4ed36bec28dc",
         "Designator": "U9",
         "Name": "TLV7031DBVR",
         "Add into BOM": "yes",
@@ -7330,7 +7330,7 @@
         "Review": "SKU matched",
         "DeviceName": "U9 TLV7031DBVR",
         "FootprintName": "U9 TLV7031DBVR",
-        "Device": "5921ee8103396992",
+        "Device": "1e89b39cf3310a1a",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -7378,7 +7378,7 @@
     },
     "KVM_R29": {
       "props": {
-        "Footprint": "cb1bc46faf39d98c",
+        "Footprint": "d9d08d9c10d4f064",
         "Designator": "R29",
         "Name": "2.55k 1%",
         "Add into BOM": "yes",
@@ -7397,7 +7397,7 @@
         "Review": "0402 1% Rd split",
         "DeviceName": "R29 2.55k 1%",
         "FootprintName": "R29 2.55k 1%",
-        "Device": "06635903fae339d9",
+        "Device": "a0f42c17740d6b90",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -7424,7 +7424,7 @@
     },
     "KVM_R31": {
       "props": {
-        "Footprint": "1816922cb73d2117",
+        "Footprint": "114ee88197fbe9a5",
         "Designator": "R31",
         "Name": "2.55k 1%",
         "Add into BOM": "yes",
@@ -7443,7 +7443,7 @@
         "Review": "0402 1% Rd split",
         "DeviceName": "R31 2.55k 1%",
         "FootprintName": "R31 2.55k 1%",
-        "Device": "3a3edbacbb60ce6e",
+        "Device": "96ea45da3a10782f",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -7470,7 +7470,7 @@
     },
     "KVM_R30": {
       "props": {
-        "Footprint": "33fef2bb072f852b",
+        "Footprint": "b39e00c186464b1e",
         "Designator": "R30",
         "Name": "2.55k 1%",
         "Add into BOM": "yes",
@@ -7489,7 +7489,7 @@
         "Review": "0402 1% Rd split",
         "DeviceName": "R30 2.55k 1%",
         "FootprintName": "R30 2.55k 1%",
-        "Device": "f3510ee899b2b9cb",
+        "Device": "a9439996ac50d2a3",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -7516,7 +7516,7 @@
     },
     "KVM_R32": {
       "props": {
-        "Footprint": "17a35b57d340d2b9",
+        "Footprint": "384a9503e377b813",
         "Designator": "R32",
         "Name": "2.55k 1%",
         "Add into BOM": "yes",
@@ -7535,7 +7535,7 @@
         "Review": "0402 1% Rd split",
         "DeviceName": "R32 2.55k 1%",
         "FootprintName": "R32 2.55k 1%",
-        "Device": "70158c77d82ef574",
+        "Device": "02ef730cd4637df1",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -7562,7 +7562,7 @@
     },
     "KVM_C34": {
       "props": {
-        "Footprint": "5767d12a1c5e9cea",
+        "Footprint": "fe952f8ea92a0ecb",
         "Designator": "C34",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -7582,7 +7582,7 @@
         "Review": "SKU matched",
         "DeviceName": "C34 100n",
         "FootprintName": "C34 100n",
-        "Device": "0b8e79001b5274a0",
+        "Device": "612dc279d0b5de0c",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -7609,7 +7609,7 @@
     },
     "KVM_C35": {
       "props": {
-        "Footprint": "b099a945a89f0545",
+        "Footprint": "28d0fcd10b4e0bf2",
         "Designator": "C35",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -7629,7 +7629,7 @@
         "Review": "SKU matched",
         "DeviceName": "C35 100n",
         "FootprintName": "C35 100n",
-        "Device": "dc01b87c02faee72",
+        "Device": "bb561ae8771b6c9d",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -7656,7 +7656,7 @@
     },
     "KVM_C36": {
       "props": {
-        "Footprint": "ea2331cf860a4a98",
+        "Footprint": "020ecad9e3f188be",
         "Designator": "C36",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -7676,7 +7676,7 @@
         "Review": "SKU matched",
         "DeviceName": "C36 100n",
         "FootprintName": "C36 100n",
-        "Device": "40a5b4ffe6770e7c",
+        "Device": "36688d47fe77ba6f",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -7703,7 +7703,7 @@
     },
     "KVM_Q3": {
       "props": {
-        "Footprint": "b3d4faca9a57714e",
+        "Footprint": "7a5bac6901773974",
         "Designator": "Q3",
         "Name": "BSS138",
         "Add into BOM": "yes",
@@ -7723,7 +7723,7 @@
         "Review": "SKU matched",
         "DeviceName": "Q3 BSS138",
         "FootprintName": "Q3 BSS138",
-        "Device": "6a838849c44508c8",
+        "Device": "424df1ff38c3d3d9",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -7757,7 +7757,7 @@
     },
     "KVM_R33": {
       "props": {
-        "Footprint": "6a91bc66956dc379",
+        "Footprint": "6a3301d436ab7da6",
         "Designator": "R33",
         "Name": "4.7k",
         "Add into BOM": "yes",
@@ -7777,7 +7777,7 @@
         "Review": "SKU matched",
         "DeviceName": "R33 4.7k",
         "FootprintName": "R33 4.7k",
-        "Device": "dd3b467a89ee9991",
+        "Device": "2beab3ea345e763c",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -7804,7 +7804,7 @@
     },
     "KVM_R37": {
       "props": {
-        "Footprint": "87cf61048a7820a2",
+        "Footprint": "9a0335aab314a903",
         "Designator": "R37",
         "Name": "4.7k",
         "Add into BOM": "yes",
@@ -7824,7 +7824,7 @@
         "Review": "SKU matched",
         "DeviceName": "R37 4.7k",
         "FootprintName": "R37 4.7k",
-        "Device": "cab2cce336324935",
+        "Device": "099503562d53f513",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -7851,7 +7851,7 @@
     },
     "KVM_Q4": {
       "props": {
-        "Footprint": "e761ca36bde5abcb",
+        "Footprint": "7fa9ab8ce6cc9d74",
         "Designator": "Q4",
         "Name": "BSS138",
         "Add into BOM": "yes",
@@ -7871,7 +7871,7 @@
         "Review": "SKU matched",
         "DeviceName": "Q4 BSS138",
         "FootprintName": "Q4 BSS138",
-        "Device": "f15cd28c7effacc8",
+        "Device": "6f2b847fa64203fc",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -7905,7 +7905,7 @@
     },
     "KVM_R34": {
       "props": {
-        "Footprint": "9716902f6e9e1773",
+        "Footprint": "ea2d2b64cd5c1f9d",
         "Designator": "R34",
         "Name": "4.7k",
         "Add into BOM": "yes",
@@ -7925,7 +7925,7 @@
         "Review": "SKU matched",
         "DeviceName": "R34 4.7k",
         "FootprintName": "R34 4.7k",
-        "Device": "ab4e4935b621a211",
+        "Device": "f888ae9ef025d1fe",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -7952,7 +7952,7 @@
     },
     "KVM_R38": {
       "props": {
-        "Footprint": "ca270273327d977d",
+        "Footprint": "9a1ed34f241236d1",
         "Designator": "R38",
         "Name": "4.7k",
         "Add into BOM": "yes",
@@ -7972,7 +7972,7 @@
         "Review": "SKU matched",
         "DeviceName": "R38 4.7k",
         "FootprintName": "R38 4.7k",
-        "Device": "f0a0ab09e1311047",
+        "Device": "004f4b0a1084fa2e",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -7999,7 +7999,7 @@
     },
     "KVM_Q5": {
       "props": {
-        "Footprint": "9528f92ead2e2784",
+        "Footprint": "9d52f3614597889c",
         "Designator": "Q5",
         "Name": "BSS138",
         "Add into BOM": "yes",
@@ -8019,7 +8019,7 @@
         "Review": "SKU matched",
         "DeviceName": "Q5 BSS138",
         "FootprintName": "Q5 BSS138",
-        "Device": "145cbedce7d53b44",
+        "Device": "db03bca404be98d6",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -8053,7 +8053,7 @@
     },
     "KVM_R35": {
       "props": {
-        "Footprint": "44f4504acaa7b073",
+        "Footprint": "d09c7ee7e843f3d9",
         "Designator": "R35",
         "Name": "4.7k",
         "Add into BOM": "yes",
@@ -8073,7 +8073,7 @@
         "Review": "SKU matched",
         "DeviceName": "R35 4.7k",
         "FootprintName": "R35 4.7k",
-        "Device": "aa927cc174b3babf",
+        "Device": "1c9f0ae98c87ef5b",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -8100,7 +8100,7 @@
     },
     "KVM_R39": {
       "props": {
-        "Footprint": "33fd933155d0954c",
+        "Footprint": "d1f2104c8bec4e9f",
         "Designator": "R39",
         "Name": "4.7k",
         "Add into BOM": "yes",
@@ -8120,7 +8120,7 @@
         "Review": "SKU matched",
         "DeviceName": "R39 4.7k",
         "FootprintName": "R39 4.7k",
-        "Device": "0f6c736e02539a38",
+        "Device": "7f05f678624b3132",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -8147,7 +8147,7 @@
     },
     "KVM_Q6": {
       "props": {
-        "Footprint": "9d5b4600febe43f9",
+        "Footprint": "c9dd4a1d9ffbfabc",
         "Designator": "Q6",
         "Name": "BSS138",
         "Add into BOM": "yes",
@@ -8167,7 +8167,7 @@
         "Review": "SKU matched",
         "DeviceName": "Q6 BSS138",
         "FootprintName": "Q6 BSS138",
-        "Device": "d0ac82f0f26100df",
+        "Device": "5d98aa26150f41a5",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -8201,7 +8201,7 @@
     },
     "KVM_R36": {
       "props": {
-        "Footprint": "ee94665ea3165bf6",
+        "Footprint": "e5deb77456f383cc",
         "Designator": "R36",
         "Name": "4.7k",
         "Add into BOM": "yes",
@@ -8221,7 +8221,7 @@
         "Review": "SKU matched",
         "DeviceName": "R36 4.7k",
         "FootprintName": "R36 4.7k",
-        "Device": "11d3489e1f4ce8ce",
+        "Device": "ed483dc1e5200ca6",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -8248,7 +8248,7 @@
     },
     "KVM_R40": {
       "props": {
-        "Footprint": "f7d65f1dc62e8757",
+        "Footprint": "743172dd785d74ed",
         "Designator": "R40",
         "Name": "4.7k",
         "Add into BOM": "yes",
@@ -8268,7 +8268,7 @@
         "Review": "SKU matched",
         "DeviceName": "R40 4.7k",
         "FootprintName": "R40 4.7k",
-        "Device": "b1e457e0389cb89e",
+        "Device": "6865c8dbd6e316d2",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -8295,7 +8295,7 @@
     },
     "KVM_U10": {
       "props": {
-        "Footprint": "c2367b68dbb67ccf",
+        "Footprint": "262f5fabec85557b",
         "Designator": "U10",
         "Name": "AP2112K-1.8TRG1",
         "Add into BOM": "yes",
@@ -8315,7 +8315,7 @@
         "Review": "SKU matched",
         "DeviceName": "U10 AP2112K-1.8TRG1",
         "FootprintName": "U10 AP2112K-1.8TRG1",
-        "Device": "fa7819259df76a38",
+        "Device": "80a5683c7587c7b9",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -8363,7 +8363,7 @@
     },
     "KVM_C37": {
       "props": {
-        "Footprint": "e8411fc93d1071af",
+        "Footprint": "419424eafa98a02b",
         "Designator": "C37",
         "Name": "4.7u",
         "Add into BOM": "yes",
@@ -8383,7 +8383,7 @@
         "Review": "SKU matched",
         "DeviceName": "C37 4.7u",
         "FootprintName": "C37 4.7u",
-        "Device": "a3cdabe96debbb90",
+        "Device": "0b59995d67e2d5e2",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -8410,7 +8410,7 @@
     },
     "KVM_C38": {
       "props": {
-        "Footprint": "239ae0874ca3d3f9",
+        "Footprint": "f4d53a2eb80367df",
         "Designator": "C38",
         "Name": "4.7u",
         "Add into BOM": "yes",
@@ -8430,7 +8430,7 @@
         "Review": "SKU matched",
         "DeviceName": "C38 4.7u",
         "FootprintName": "C38 4.7u",
-        "Device": "09a458f5ab516170",
+        "Device": "f421577a0ff9840a",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -8457,7 +8457,7 @@
     },
     "KVM_U11": {
       "props": {
-        "Footprint": "88f1be4ab2aff525",
+        "Footprint": "e992a125df33a99c",
         "Designator": "U11",
         "Name": "TLV62569DBVR",
         "Add into BOM": "yes",
@@ -8477,7 +8477,7 @@
         "Review": "SKU matched",
         "DeviceName": "U11 TLV62569DBVR",
         "FootprintName": "U11 TLV62569DBVR",
-        "Device": "4c0ba52a82ed5a47",
+        "Device": "aa5ccf437be96062",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -8525,7 +8525,7 @@
     },
     "KVM_L2": {
       "props": {
-        "Footprint": "63a730be76853b04",
+        "Footprint": "7f064778a403ae4e",
         "Designator": "L2",
         "Name": "2.2uH SWPA3012S2R2NT",
         "Add into BOM": "yes",
@@ -8545,7 +8545,7 @@
         "Review": "SKU matched",
         "DeviceName": "L2 2.2uH SWPA3012S2R2NT",
         "FootprintName": "L2 2.2uH SWPA3012S2R2NT",
-        "Device": "fa18ad22ec88bc5b",
+        "Device": "83a433691c8920d3",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -8572,7 +8572,7 @@
     },
     "KVM_C39": {
       "props": {
-        "Footprint": "1ee352c962563410",
+        "Footprint": "b396cbafe1ed099c",
         "Designator": "C39",
         "Name": "10u",
         "Add into BOM": "yes",
@@ -8592,7 +8592,7 @@
         "Review": "SKU matched",
         "DeviceName": "C39 10u",
         "FootprintName": "C39 10u",
-        "Device": "7a6726646f316ffc",
+        "Device": "cb191c8e98a5177c",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -8619,7 +8619,7 @@
     },
     "KVM_C42": {
       "props": {
-        "Footprint": "736a51c849d8cafc",
+        "Footprint": "bd99f7916c3f9a8c",
         "Designator": "C42",
         "Name": "22u 10V",
         "Add into BOM": "yes",
@@ -8639,7 +8639,7 @@
         "Review": "SKU matched",
         "DeviceName": "C42 22u 10V",
         "FootprintName": "C42 22u 10V",
-        "Device": "3f3ca6e119cfb036",
+        "Device": "1578a22782c28b6f",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -8666,7 +8666,7 @@
     },
     "KVM_R41": {
       "props": {
-        "Footprint": "db349896e5789035",
+        "Footprint": "bd3eb5e9553c0d2e",
         "Designator": "R41",
         "Name": "450k",
         "Add into BOM": "yes",
@@ -8686,7 +8686,7 @@
         "Review": "SKU matched",
         "DeviceName": "R41 450k",
         "FootprintName": "R41 450k",
-        "Device": "4ed81e0f2fa3bdb8",
+        "Device": "3e75c26b2b1d72d1",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -8713,7 +8713,7 @@
     },
     "KVM_R44": {
       "props": {
-        "Footprint": "e49cf5cda81dd28b",
+        "Footprint": "99dcb247cc41a6ac",
         "Designator": "R44",
         "Name": "100k",
         "Add into BOM": "yes",
@@ -8733,7 +8733,7 @@
         "Review": "SKU matched",
         "DeviceName": "R44 100k",
         "FootprintName": "R44 100k",
-        "Device": "9db1c5cfabbfbd3a",
+        "Device": "f6ecbb66c838ea0f",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -8760,7 +8760,7 @@
     },
     "KVM_U12": {
       "props": {
-        "Footprint": "ed9e33cdb9c5e1e4",
+        "Footprint": "4931814a8af78ac1",
         "Designator": "U12",
         "Name": "TLV62569DBVR",
         "Add into BOM": "yes",
@@ -8780,7 +8780,7 @@
         "Review": "SKU matched",
         "DeviceName": "U12 TLV62569DBVR",
         "FootprintName": "U12 TLV62569DBVR",
-        "Device": "f7341fe03086396b",
+        "Device": "9b2f5bd13a18bb1b",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -8828,7 +8828,7 @@
     },
     "KVM_L3": {
       "props": {
-        "Footprint": "623d181fdf13de61",
+        "Footprint": "2803595bb5468eda",
         "Designator": "L3",
         "Name": "2.2uH SWPA3012S2R2NT",
         "Add into BOM": "yes",
@@ -8848,7 +8848,7 @@
         "Review": "SKU matched",
         "DeviceName": "L3 2.2uH SWPA3012S2R2NT",
         "FootprintName": "L3 2.2uH SWPA3012S2R2NT",
-        "Device": "9f88eb22ebfd19dc",
+        "Device": "695ff8814bed7db9",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -8875,7 +8875,7 @@
     },
     "KVM_C40": {
       "props": {
-        "Footprint": "dbb17293948a5d65",
+        "Footprint": "5fd028d671a21b8c",
         "Designator": "C40",
         "Name": "10u",
         "Add into BOM": "yes",
@@ -8895,7 +8895,7 @@
         "Review": "SKU matched",
         "DeviceName": "C40 10u",
         "FootprintName": "C40 10u",
-        "Device": "f0f4402a23f9fbbc",
+        "Device": "f1d3685311679977",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -8922,7 +8922,7 @@
     },
     "KVM_C43": {
       "props": {
-        "Footprint": "02229ea3b1779767",
+        "Footprint": "6f48db4933ce76a2",
         "Designator": "C43",
         "Name": "22u 10V",
         "Add into BOM": "yes",
@@ -8942,7 +8942,7 @@
         "Review": "SKU matched",
         "DeviceName": "C43 22u 10V",
         "FootprintName": "C43 22u 10V",
-        "Device": "a310171cd91ac7bd",
+        "Device": "f714fb551d422439",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -8969,7 +8969,7 @@
     },
     "KVM_R42": {
       "props": {
-        "Footprint": "2f4a119917b6dc03",
+        "Footprint": "0179e037f33a4973",
         "Designator": "R42",
         "Name": "100k",
         "Add into BOM": "yes",
@@ -8989,7 +8989,7 @@
         "Review": "SKU matched",
         "DeviceName": "R42 100k",
         "FootprintName": "R42 100k",
-        "Device": "3d102cfaecb82774",
+        "Device": "c89cb04c833594a7",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -9016,7 +9016,7 @@
     },
     "KVM_R45": {
       "props": {
-        "Footprint": "79fa1fb2607ef70a",
+        "Footprint": "7c954f7166735d3a",
         "Designator": "R45",
         "Name": "100k",
         "Add into BOM": "yes",
@@ -9036,7 +9036,7 @@
         "Review": "SKU matched",
         "DeviceName": "R45 100k",
         "FootprintName": "R45 100k",
-        "Device": "d55bff1f609f9651",
+        "Device": "a78aa95a0d336bf9",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -9063,7 +9063,7 @@
     },
     "KVM_U13": {
       "props": {
-        "Footprint": "6ba2929ec790de4e",
+        "Footprint": "9d8444cd9bcc7712",
         "Designator": "U13",
         "Name": "TLV62569DBVR",
         "Add into BOM": "yes",
@@ -9083,7 +9083,7 @@
         "Review": "SKU matched",
         "DeviceName": "U13 TLV62569DBVR",
         "FootprintName": "U13 TLV62569DBVR",
-        "Device": "dddf54b89df518a9",
+        "Device": "2e74723e8d3925af",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -9131,7 +9131,7 @@
     },
     "KVM_L4": {
       "props": {
-        "Footprint": "4c7e7c36f9871012",
+        "Footprint": "7d1ce676fb1af352",
         "Designator": "L4",
         "Name": "2.2uH SWPA3012S2R2NT",
         "Add into BOM": "yes",
@@ -9151,7 +9151,7 @@
         "Review": "SKU matched",
         "DeviceName": "L4 2.2uH SWPA3012S2R2NT",
         "FootprintName": "L4 2.2uH SWPA3012S2R2NT",
-        "Device": "ba976d9345dbef01",
+        "Device": "841a0327332625ed",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -9178,7 +9178,7 @@
     },
     "KVM_C41": {
       "props": {
-        "Footprint": "ec0120d9c8515357",
+        "Footprint": "5333b767d81f18f1",
         "Designator": "C41",
         "Name": "10u",
         "Add into BOM": "yes",
@@ -9198,7 +9198,7 @@
         "Review": "SKU matched",
         "DeviceName": "C41 10u",
         "FootprintName": "C41 10u",
-        "Device": "634364236a7597d1",
+        "Device": "4d81192ae366d506",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -9225,7 +9225,7 @@
     },
     "KVM_C44": {
       "props": {
-        "Footprint": "4f4a9f3cea805899",
+        "Footprint": "75ec9a2363a09e8d",
         "Designator": "C44",
         "Name": "22u 10V",
         "Add into BOM": "yes",
@@ -9245,7 +9245,7 @@
         "Review": "SKU matched",
         "DeviceName": "C44 22u 10V",
         "FootprintName": "C44 22u 10V",
-        "Device": "6d2e3a8f3e05f1a6",
+        "Device": "e7eee200fe000761",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -9272,7 +9272,7 @@
     },
     "KVM_R43": {
       "props": {
-        "Footprint": "1a5380fe9fd620a9",
+        "Footprint": "230ee62e9b3f29d8",
         "Designator": "R43",
         "Name": "66.5k",
         "Add into BOM": "yes",
@@ -9292,7 +9292,7 @@
         "Review": "SKU matched",
         "DeviceName": "R43 66.5k",
         "FootprintName": "R43 66.5k",
-        "Device": "db9c6901c6f556dd",
+        "Device": "92169b20551306b8",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -9319,7 +9319,7 @@
     },
     "KVM_R46": {
       "props": {
-        "Footprint": "8d6336de6e6c13f5",
+        "Footprint": "8cdbdc37d08f60a3",
         "Designator": "R46",
         "Name": "100k",
         "Add into BOM": "yes",
@@ -9339,7 +9339,7 @@
         "Review": "SKU matched",
         "DeviceName": "R46 100k",
         "FootprintName": "R46 100k",
-        "Device": "d2ff79c3009a2d04",
+        "Device": "f6219f9db4c4f9c8",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -9366,7 +9366,7 @@
     },
     "KVM_U6": {
       "props": {
-        "Footprint": "d3740bfbbedb6458",
+        "Footprint": "a7809a884a4f67a2",
         "Designator": "U6",
         "Name": "LT6911UXC QFN64-P0.4 VERIFY",
         "Add into BOM": "yes",
@@ -9381,7 +9381,7 @@
         "Review": "Verify C5261040",
         "DeviceName": "U6 LT6911UXC QFN64-P0.4 VERIFY",
         "FootprintName": "U6 LT6911UXC QFN64-P0.4 VERIFY",
-        "Device": "70528c136640e758",
+        "Device": "052335331fc08fad",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -9870,7 +9870,7 @@
     },
     "KVM_Y2": {
       "props": {
-        "Footprint": "731ef7eed68e4e18",
+        "Footprint": "83756b6a71ea3132",
         "Designator": "Y2",
         "Name": "24MHz 3225",
         "Add into BOM": "yes",
@@ -9890,7 +9890,7 @@
         "Review": "SKU matched",
         "DeviceName": "Y2 24MHz 3225",
         "FootprintName": "Y2 24MHz 3225",
-        "Device": "07ccf5802b5d9863",
+        "Device": "6ffa133adc476bf1",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -9931,7 +9931,7 @@
     },
     "KVM_R47": {
       "props": {
-        "Footprint": "09fd7de299fa1d0a",
+        "Footprint": "0ad9c48609ca8126",
         "Designator": "R47",
         "Name": "1M",
         "Add into BOM": "yes",
@@ -9951,7 +9951,7 @@
         "Review": "SKU matched",
         "DeviceName": "R47 1M",
         "FootprintName": "R47 1M",
-        "Device": "fa797708bcb88a88",
+        "Device": "8d7f6818c7bd2704",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -9978,7 +9978,7 @@
     },
     "KVM_C45": {
       "props": {
-        "Footprint": "84e8d0752d8f9117",
+        "Footprint": "2b45bc9a364bd49a",
         "Designator": "C45",
         "Name": "15p C0G",
         "Add into BOM": "yes",
@@ -9998,7 +9998,7 @@
         "Review": "SKU matched",
         "DeviceName": "C45 15p C0G",
         "FootprintName": "C45 15p C0G",
-        "Device": "ff2cbb4d0703e25e",
+        "Device": "d1d39384d6ce85d4",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -10025,7 +10025,7 @@
     },
     "KVM_C46": {
       "props": {
-        "Footprint": "5fa03cf9af1a297d",
+        "Footprint": "9b0306320e678749",
         "Designator": "C46",
         "Name": "15p C0G",
         "Add into BOM": "yes",
@@ -10045,7 +10045,7 @@
         "Review": "SKU matched",
         "DeviceName": "C46 15p C0G",
         "FootprintName": "C46 15p C0G",
-        "Device": "8113323dc6b90769",
+        "Device": "a2e74d46f1c7d25c",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -10072,7 +10072,7 @@
     },
     "KVM_R48": {
       "props": {
-        "Footprint": "45e7a33b3eff63d0",
+        "Footprint": "1a2711d5f3864dff",
         "Designator": "R48",
         "Name": "7.68k 1%",
         "Add into BOM": "yes",
@@ -10092,7 +10092,7 @@
         "Review": "SKU matched",
         "DeviceName": "R48 7.68k 1%",
         "FootprintName": "R48 7.68k 1%",
-        "Device": "2ad81abe528d1b4f",
+        "Device": "ae96aad001b670bf",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -10119,7 +10119,7 @@
     },
     "KVM_R49": {
       "props": {
-        "Footprint": "6a2678321c333b89",
+        "Footprint": "d04a47f6fbe713c7",
         "Designator": "R49",
         "Name": "1k",
         "Add into BOM": "yes",
@@ -10139,7 +10139,7 @@
         "Review": "SKU matched",
         "DeviceName": "R49 1k",
         "FootprintName": "R49 1k",
-        "Device": "a0bd923750b0d2dc",
+        "Device": "b352aa7fa654a5c4",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -10166,7 +10166,7 @@
     },
     "KVM_C47": {
       "props": {
-        "Footprint": "9f32dab165967fcc",
+        "Footprint": "05f369322f9aaad3",
         "Designator": "C47",
         "Name": "1u",
         "Add into BOM": "yes",
@@ -10186,7 +10186,7 @@
         "Review": "SKU matched",
         "DeviceName": "C47 1u",
         "FootprintName": "C47 1u",
-        "Device": "162f6612ddcd8edd",
+        "Device": "0521860d63546689",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -10213,7 +10213,7 @@
     },
     "KVM_U7": {
       "props": {
-        "Footprint": "770edc39dc611c42",
+        "Footprint": "4e4ddfd2d74ce3db",
         "Designator": "U7",
         "Name": "CS5266AN",
         "Add into BOM": "yes",
@@ -10228,7 +10228,7 @@
         "Review": "Verify C9900040338",
         "DeviceName": "U7 CS5266AN",
         "FootprintName": "U7 CS5266AN",
-        "Device": "f5a456d6dcb2ea2b",
+        "Device": "f2e2a0f8cfb5a4fb",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -10745,7 +10745,7 @@
     },
     "KVM_C48": {
       "props": {
-        "Footprint": "7c544b77937c4d44",
+        "Footprint": "9e968d33f8fd757b",
         "Designator": "C48",
         "Name": "4.7u",
         "Add into BOM": "yes",
@@ -10765,7 +10765,7 @@
         "Review": "SKU matched",
         "DeviceName": "C48 4.7u",
         "FootprintName": "C48 4.7u",
-        "Device": "625b432cb90ffe61",
+        "Device": "e4c3b8f74677f45b",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -10792,7 +10792,7 @@
     },
     "KVM_C49": {
       "props": {
-        "Footprint": "be9e5c787640f9fe",
+        "Footprint": "547b2b42288d37ce",
         "Designator": "C49",
         "Name": "4.7u",
         "Add into BOM": "yes",
@@ -10812,7 +10812,7 @@
         "Review": "SKU matched",
         "DeviceName": "C49 4.7u",
         "FootprintName": "C49 4.7u",
-        "Device": "0ea35ea8c164f022",
+        "Device": "15250d36769de926",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -10839,7 +10839,7 @@
     },
     "KVM_C50": {
       "props": {
-        "Footprint": "d0b1948d198033e3",
+        "Footprint": "393573cd73bb3bc9",
         "Designator": "C50",
         "Name": "4.7u",
         "Add into BOM": "yes",
@@ -10859,7 +10859,7 @@
         "Review": "SKU matched",
         "DeviceName": "C50 4.7u",
         "FootprintName": "C50 4.7u",
-        "Device": "0dd108d3163e8205",
+        "Device": "174248b6afa746a7",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -10886,7 +10886,7 @@
     },
     "KVM_C51": {
       "props": {
-        "Footprint": "1de5e0ba9a664b92",
+        "Footprint": "32a5961c84047e2b",
         "Designator": "C51",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -10906,7 +10906,7 @@
         "Review": "SKU matched",
         "DeviceName": "C51 100n",
         "FootprintName": "C51 100n",
-        "Device": "61b0411eacfff1ee",
+        "Device": "e637701f2a5c0d31",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -10933,7 +10933,7 @@
     },
     "KVM_C52": {
       "props": {
-        "Footprint": "a1882d7797e1a971",
+        "Footprint": "0fb0a158501111a1",
         "Designator": "C52",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -10953,7 +10953,7 @@
         "Review": "SKU matched",
         "DeviceName": "C52 100n",
         "FootprintName": "C52 100n",
-        "Device": "41da7f46d8ce712c",
+        "Device": "229ced67c16f7754",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -10980,7 +10980,7 @@
     },
     "KVM_C53": {
       "props": {
-        "Footprint": "5b188ff9d2023827",
+        "Footprint": "0598e1872c58c61b",
         "Designator": "C53",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -11000,7 +11000,7 @@
         "Review": "SKU matched",
         "DeviceName": "C53 100n",
         "FootprintName": "C53 100n",
-        "Device": "3cc0ca765040d7e0",
+        "Device": "7dd312be5cfc62e4",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -11027,7 +11027,7 @@
     },
     "KVM_C54": {
       "props": {
-        "Footprint": "8eae07ca8c4a3f2c",
+        "Footprint": "fd9dd26e1e8db3b2",
         "Designator": "C54",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -11047,7 +11047,7 @@
         "Review": "SKU matched",
         "DeviceName": "C54 100n",
         "FootprintName": "C54 100n",
-        "Device": "cd2396e76b21d6ee",
+        "Device": "aefe6e4341dea4a1",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -11074,7 +11074,7 @@
     },
     "KVM_C55": {
       "props": {
-        "Footprint": "b24182bb38999b33",
+        "Footprint": "fc218f9651c00586",
         "Designator": "C55",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -11094,7 +11094,7 @@
         "Review": "SKU matched",
         "DeviceName": "C55 100n",
         "FootprintName": "C55 100n",
-        "Device": "7df2c1bc31b3aefd",
+        "Device": "02f6d030d0a05b62",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -11121,7 +11121,7 @@
     },
     "KVM_C56": {
       "props": {
-        "Footprint": "eb42c32dad141fbd",
+        "Footprint": "8c6d8d89b9aa2c03",
         "Designator": "C56",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -11141,7 +11141,7 @@
         "Review": "SKU matched",
         "DeviceName": "C56 100n",
         "FootprintName": "C56 100n",
-        "Device": "1193940a3a13dd21",
+        "Device": "8c1404abf4a668b7",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -11168,7 +11168,7 @@
     },
     "KVM_C57": {
       "props": {
-        "Footprint": "e22a3751121f9fb9",
+        "Footprint": "9fad06bdefd642c1",
         "Designator": "C57",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -11188,7 +11188,7 @@
         "Review": "SKU matched",
         "DeviceName": "C57 100n",
         "FootprintName": "C57 100n",
-        "Device": "5a685595179d889f",
+        "Device": "1688d09edfe4ccda",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -11215,7 +11215,7 @@
     },
     "KVM_C58": {
       "props": {
-        "Footprint": "ffde8cfa820825c6",
+        "Footprint": "d5efdad5e479eec9",
         "Designator": "C58",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -11235,7 +11235,7 @@
         "Review": "SKU matched",
         "DeviceName": "C58 100n",
         "FootprintName": "C58 100n",
-        "Device": "401cf30d520c45a8",
+        "Device": "6c4bd9736780a0cd",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -11262,7 +11262,7 @@
     },
     "KVM_C59": {
       "props": {
-        "Footprint": "5ab02463f4dddd33",
+        "Footprint": "a68db7a41b10d18e",
         "Designator": "C59",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -11282,7 +11282,7 @@
         "Review": "SKU matched",
         "DeviceName": "C59 100n",
         "FootprintName": "C59 100n",
-        "Device": "0d5b3a31cff17a1e",
+        "Device": "f5d55bcc65ac0631",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -11309,7 +11309,7 @@
     },
     "KVM_C60": {
       "props": {
-        "Footprint": "2d60beaf07ec6b34",
+        "Footprint": "2eef65ab7319c747",
         "Designator": "C60",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -11329,7 +11329,7 @@
         "Review": "SKU matched",
         "DeviceName": "C60 100n",
         "FootprintName": "C60 100n",
-        "Device": "9e31a37559b16a18",
+        "Device": "73758c436ae49d6e",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -11356,7 +11356,7 @@
     },
     "KVM_C61": {
       "props": {
-        "Footprint": "25ba9c202cd1d3ca",
+        "Footprint": "da4ebc5f8aac76eb",
         "Designator": "C61",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -11376,7 +11376,7 @@
         "Review": "SKU matched",
         "DeviceName": "C61 100n",
         "FootprintName": "C61 100n",
-        "Device": "624e5b8010e729f0",
+        "Device": "c45853d80e87fcc9",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -11403,7 +11403,7 @@
     },
     "KVM_C62": {
       "props": {
-        "Footprint": "6c77aa197de8d366",
+        "Footprint": "9986baca8a0554fe",
         "Designator": "C62",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -11423,7 +11423,7 @@
         "Review": "SKU matched",
         "DeviceName": "C62 100n",
         "FootprintName": "C62 100n",
-        "Device": "563815f25200db0e",
+        "Device": "77ef81ba7dd01ed9",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -11450,7 +11450,7 @@
     },
     "KVM_C63": {
       "props": {
-        "Footprint": "eef6cfd1c0645398",
+        "Footprint": "44effe41f1c96193",
         "Designator": "C63",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -11470,7 +11470,7 @@
         "Review": "SKU matched",
         "DeviceName": "C63 100n",
         "FootprintName": "C63 100n",
-        "Device": "159f8a6dfaf5e431",
+        "Device": "b5e9e52bd1873b21",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -11497,7 +11497,7 @@
     },
     "KVM_C64": {
       "props": {
-        "Footprint": "be56d41f4ee82437",
+        "Footprint": "619a56715e86dc73",
         "Designator": "C64",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -11517,7 +11517,7 @@
         "Review": "SKU matched",
         "DeviceName": "C64 100n",
         "FootprintName": "C64 100n",
-        "Device": "fa7fb54c1d0c0c73",
+        "Device": "3cc437d998646a0a",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -11544,7 +11544,7 @@
     },
     "KVM_C65": {
       "props": {
-        "Footprint": "23054e2aba394862",
+        "Footprint": "72756aadbd68f3a6",
         "Designator": "C65",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -11564,7 +11564,7 @@
         "Review": "SKU matched",
         "DeviceName": "C65 100n",
         "FootprintName": "C65 100n",
-        "Device": "154f938e7be2bb39",
+        "Device": "92ff02aac6b6fc79",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -11591,7 +11591,7 @@
     },
     "KVM_C66": {
       "props": {
-        "Footprint": "38ad517c0edf970d",
+        "Footprint": "7d65009f7ac70b3a",
         "Designator": "C66",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -11611,7 +11611,7 @@
         "Review": "SKU matched",
         "DeviceName": "C66 100n",
         "FootprintName": "C66 100n",
-        "Device": "629e4d38ff230419",
+        "Device": "61b7d9d3bbfc1330",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -11638,7 +11638,7 @@
     },
     "KVM_C67": {
       "props": {
-        "Footprint": "2ec676412c4752ab",
+        "Footprint": "0a6d949240690c7b",
         "Designator": "C67",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -11658,7 +11658,7 @@
         "Review": "SKU matched",
         "DeviceName": "C67 100n",
         "FootprintName": "C67 100n",
-        "Device": "e9dc9193ef3f9ed2",
+        "Device": "06bf3f9bf6275130",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -11685,7 +11685,7 @@
     },
     "KVM_C68": {
       "props": {
-        "Footprint": "0c4751bd530029db",
+        "Footprint": "d677e3896b72c6f4",
         "Designator": "C68",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -11705,7 +11705,7 @@
         "Review": "SKU matched",
         "DeviceName": "C68 100n",
         "FootprintName": "C68 100n",
-        "Device": "7bb5b3dcaa79b713",
+        "Device": "241475182ad7a0f2",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -11732,7 +11732,7 @@
     },
     "KVM_C69": {
       "props": {
-        "Footprint": "07a763383019fd4e",
+        "Footprint": "b47d9ac5eb4addc2",
         "Designator": "C69",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -11752,7 +11752,7 @@
         "Review": "SKU matched",
         "DeviceName": "C69 100n",
         "FootprintName": "C69 100n",
-        "Device": "b970e6f0f2d6c8fe",
+        "Device": "f942140967a1cf81",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -11779,7 +11779,7 @@
     },
     "KVM_C70": {
       "props": {
-        "Footprint": "51d82e36816d87dd",
+        "Footprint": "9135e6383cdf23ce",
         "Designator": "C70",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -11799,7 +11799,7 @@
         "Review": "SKU matched",
         "DeviceName": "C70 100n",
         "FootprintName": "C70 100n",
-        "Device": "97f1829d62bd210c",
+        "Device": "c15f68c92f6a9b19",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -11826,7 +11826,7 @@
     },
     "KVM_C71": {
       "props": {
-        "Footprint": "4015eab48783e3a7",
+        "Footprint": "a6aeb6add3468005",
         "Designator": "C71",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -11846,7 +11846,7 @@
         "Review": "SKU matched",
         "DeviceName": "C71 100n",
         "FootprintName": "C71 100n",
-        "Device": "f52df58981dd0f03",
+        "Device": "8168ffee4308a9fa",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -11873,7 +11873,7 @@
     },
     "KVM_R50": {
       "props": {
-        "Footprint": "e5e21dcb0871de27",
+        "Footprint": "75d75047026661a7",
         "Designator": "R50",
         "Name": "100k",
         "Add into BOM": "yes",
@@ -11893,7 +11893,7 @@
         "Review": "SKU matched",
         "DeviceName": "R50 100k",
         "FootprintName": "R50 100k",
-        "Device": "3b47ebdc79ee7c8b",
+        "Device": "07b70634786b591c",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -11920,7 +11920,7 @@
     },
     "KVM_R51": {
       "props": {
-        "Footprint": "7a8707978d2ea989",
+        "Footprint": "f862d9bff8a17d45",
         "Designator": "R51",
         "Name": "33k",
         "Add into BOM": "yes",
@@ -11940,7 +11940,7 @@
         "Review": "SKU matched",
         "DeviceName": "R51 33k",
         "FootprintName": "R51 33k",
-        "Device": "7cbc94a5dec17cd0",
+        "Device": "469bf0e21bfd8483",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -11967,7 +11967,7 @@
     },
     "KVM_R52": {
       "props": {
-        "Footprint": "c051652bcfb72d9b",
+        "Footprint": "0b2bdc552d1aa929",
         "Designator": "R52",
         "Name": "2.2k",
         "Add into BOM": "yes",
@@ -11987,7 +11987,7 @@
         "Review": "SKU matched",
         "DeviceName": "R52 2.2k",
         "FootprintName": "R52 2.2k",
-        "Device": "15e0c47c7ea943d3",
+        "Device": "c7a090c9e97c4f8e",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -12014,7 +12014,7 @@
     },
     "KVM_R54": {
       "props": {
-        "Footprint": "d08f1ae38952423e",
+        "Footprint": "7ddabee7e4b688fe",
         "Designator": "R54",
         "Name": "4.7k",
         "Add into BOM": "yes",
@@ -12034,7 +12034,7 @@
         "Review": "SKU matched",
         "DeviceName": "R54 4.7k",
         "FootprintName": "R54 4.7k",
-        "Device": "b657a085528d7db4",
+        "Device": "62da55410f703f78",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -12061,7 +12061,7 @@
     },
     "KVM_R53": {
       "props": {
-        "Footprint": "49077d089afb4512",
+        "Footprint": "1ab1ca39b1c21ff1",
         "Designator": "R53",
         "Name": "2.2k",
         "Add into BOM": "yes",
@@ -12081,7 +12081,7 @@
         "Review": "SKU matched",
         "DeviceName": "R53 2.2k",
         "FootprintName": "R53 2.2k",
-        "Device": "ff80b718ba5e5692",
+        "Device": "d9fe25486edf5a4e",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",
@@ -12108,7 +12108,7 @@
     },
     "KVM_R55": {
       "props": {
-        "Footprint": "6e718a13004e97b4",
+        "Footprint": "553b1d932be61758",
         "Designator": "R55",
         "Name": "4.7k",
         "Add into BOM": "yes",
@@ -12128,7 +12128,7 @@
         "Review": "SKU matched",
         "DeviceName": "R55 4.7k",
         "FootprintName": "R55 4.7k",
-        "Device": "007f4ed195f2afea",
+        "Device": "86d246c946ab2fa3",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -12155,7 +12155,7 @@
     },
     "KVM_J13": {
       "props": {
-        "Footprint": "563cdc0ffab07cb4",
+        "Footprint": "2b655a8e1f219d35",
         "Designator": "J13",
         "Name": "CS I2C 3V3",
         "Add into BOM": "yes",
@@ -12175,7 +12175,7 @@
         "Review": "SKU matched",
         "DeviceName": "J13 CS I2C 3V3",
         "FootprintName": "J13 CS I2C 3V3",
-        "Device": "85af8567cb5d2886",
+        "Device": "95ba633efcac8736",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -12209,7 +12209,7 @@
     },
     "KVM_U14": {
       "props": {
-        "Footprint": "7f73b853efe1fcb6",
+        "Footprint": "1c3f7fcebc6e83bf",
         "Designator": "U14",
         "Name": "TPS54302DDCR",
         "Add into BOM": "yes",
@@ -12229,7 +12229,7 @@
         "Review": "SKU matched",
         "DeviceName": "U14 TPS54302DDCR",
         "FootprintName": "U14 TPS54302DDCR",
-        "Device": "13f659dd04fbd3ea",
+        "Device": "d5470436b86fc6a5",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -12284,7 +12284,7 @@
     },
     "KVM_L5": {
       "props": {
-        "Footprint": "93b9bceae402f64a",
+        "Footprint": "a0aab3444010899c",
         "Designator": "L5",
         "Name": "10uH MWSA0603S",
         "Add into BOM": "yes",
@@ -12304,7 +12304,7 @@
         "Review": "SKU matched",
         "DeviceName": "L5 10uH MWSA0603S",
         "FootprintName": "L5 10uH MWSA0603S",
-        "Device": "becb70a55a9ee297",
+        "Device": "1f7fe47099b4663f",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -12331,7 +12331,7 @@
     },
     "KVM_C72": {
       "props": {
-        "Footprint": "b4edd1514c1d03a7",
+        "Footprint": "47a5be86bca49ce8",
         "Designator": "C72",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -12351,7 +12351,7 @@
         "Review": "SKU matched",
         "DeviceName": "C72 100n",
         "FootprintName": "C72 100n",
-        "Device": "07c580d74b9b5ddb",
+        "Device": "8966b9ebc5cf817f",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -12378,7 +12378,7 @@
     },
     "KVM_R57": {
       "props": {
-        "Footprint": "41f12bd3f1c9c77b",
+        "Footprint": "d2d6ceedb71240a8",
         "Designator": "R57",
         "Name": "13.7k 0.1%",
         "Add into BOM": "yes",
@@ -12398,7 +12398,7 @@
         "Review": "SKU matched, 0402 0.1% 25ppm/K",
         "DeviceName": "R57 13.7k 0.1%",
         "FootprintName": "R57 13.7k 0.1%",
-        "Device": "a7bf513426590fa9",
+        "Device": "b8bf2d02f4d5cf8e",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -12425,7 +12425,7 @@
     },
     "KVM_C73": {
       "props": {
-        "Footprint": "ed84b3405b5b398c",
+        "Footprint": "7b9d2fd0cc94aacc",
         "Designator": "C73",
         "Name": "75p C0G",
         "Add into BOM": "yes",
@@ -12445,7 +12445,7 @@
         "Review": "SKU matched",
         "DeviceName": "C73 75p C0G",
         "FootprintName": "C73 75p C0G",
-        "Device": "e37fa6f3c6c7400c",
+        "Device": "a33cb0ea9eeb4d5b",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -12472,7 +12472,7 @@
     },
     "KVM_C74": {
       "props": {
-        "Footprint": "a7f27f442be06244",
+        "Footprint": "a46114c470f771de",
         "Designator": "C74",
         "Name": "22u 10V",
         "Add into BOM": "yes",
@@ -12492,7 +12492,7 @@
         "Review": "SKU matched",
         "DeviceName": "C74 22u 10V",
         "FootprintName": "C74 22u 10V",
-        "Device": "759b2d0e1734bc60",
+        "Device": "63cd026c16ba73b8",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -12519,7 +12519,7 @@
     },
     "KVM_R58": {
       "props": {
-        "Footprint": "1af3831863a51d6d",
+        "Footprint": "9f29d382a08b5793",
         "Designator": "R58",
         "Name": "22",
         "Add into BOM": "yes",
@@ -12539,7 +12539,7 @@
         "Review": "SKU matched",
         "DeviceName": "R58 22",
         "FootprintName": "R58 22",
-        "Device": "8fdd68d011f50455",
+        "Device": "6f9eae9f5d0aa284",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -12566,7 +12566,7 @@
     },
     "KVM_R59": {
       "props": {
-        "Footprint": "7d3e9dc7a333488f",
+        "Footprint": "067405c379b999b0",
         "Designator": "R59",
         "Name": "22",
         "Add into BOM": "yes",
@@ -12586,7 +12586,7 @@
         "Review": "SKU matched",
         "DeviceName": "R59 22",
         "FootprintName": "R59 22",
-        "Device": "6516185fd543521f",
+        "Device": "3935c8d9f6edb4d8",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -12613,7 +12613,7 @@
     },
     "KVM_R60": {
       "props": {
-        "Footprint": "ae9bf7fb9ab33bc2",
+        "Footprint": "80d657dd49b4b988",
         "Designator": "R60",
         "Name": "22",
         "Add into BOM": "yes",
@@ -12633,7 +12633,7 @@
         "Review": "SKU matched",
         "DeviceName": "R60 22",
         "FootprintName": "R60 22",
-        "Device": "1ba8dca4265f126b",
+        "Device": "cb4674122b34bd51",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -12660,7 +12660,7 @@
     },
     "KVM_R61": {
       "props": {
-        "Footprint": "4f639d953a72ec4f",
+        "Footprint": "c5b6e665c68d6260",
         "Designator": "R61",
         "Name": "22",
         "Add into BOM": "yes",
@@ -12680,7 +12680,7 @@
         "Review": "SKU matched",
         "DeviceName": "R61 22",
         "FootprintName": "R61 22",
-        "Device": "4a621cdfe0ad5531",
+        "Device": "e8b581765b4a2dd4",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -12707,7 +12707,7 @@
     },
     "KVM_R62": {
       "props": {
-        "Footprint": "ff1a41843c18f82b",
+        "Footprint": "5e77d29dfedbf193",
         "Designator": "R62",
         "Name": "22",
         "Add into BOM": "yes",
@@ -12727,7 +12727,7 @@
         "Review": "SKU matched",
         "DeviceName": "R62 22",
         "FootprintName": "R62 22",
-        "Device": "06bcdce7c2b22518",
+        "Device": "e5f2b7624833db47",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -12754,7 +12754,7 @@
     },
     "KVM_R63": {
       "props": {
-        "Footprint": "71eb42acc950ca85",
+        "Footprint": "ec2cd2b426e26cbf",
         "Designator": "R63",
         "Name": "22",
         "Add into BOM": "yes",
@@ -12774,7 +12774,7 @@
         "Review": "SKU matched",
         "DeviceName": "R63 22",
         "FootprintName": "R63 22",
-        "Device": "dbb882d6c9ebaa51",
+        "Device": "b579ad8b29ecdbf7",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -12801,7 +12801,7 @@
     },
     "KVM_U15": {
       "props": {
-        "Footprint": "6741b1dd2927683d",
+        "Footprint": "8999a5571dea5fe6",
         "Designator": "U15",
         "Name": "HD3SS3212RKSR",
         "Add into BOM": "yes",
@@ -12814,7 +12814,7 @@
         "Review": "RKS0020A",
         "DeviceName": "U15 HD3SS3212RKSR",
         "FootprintName": "U15 HD3SS3212RKSR",
-        "Device": "05fc4b8143c03e6e",
+        "Device": "49eddc529c8bead0",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -12974,7 +12974,7 @@
     },
     "KVM_C75": {
       "props": {
-        "Footprint": "433505d0cdc7e142",
+        "Footprint": "5a1403688b6e6c45",
         "Designator": "C75",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -12994,7 +12994,7 @@
         "Review": "SKU matched",
         "DeviceName": "C75 100n",
         "FootprintName": "C75 100n",
-        "Device": "f22e84de7ed737a6",
+        "Device": "fe17d623432f2fb6",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -13021,7 +13021,7 @@
     },
     "KVM_C76": {
       "props": {
-        "Footprint": "6b9cf3c09abae55f",
+        "Footprint": "abcd697d7bbde05e",
         "Designator": "C76",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -13041,7 +13041,7 @@
         "Review": "SKU matched",
         "DeviceName": "C76 100n",
         "FootprintName": "C76 100n",
-        "Device": "ec43d9779ca60465",
+        "Device": "819cfe2e212b4ac4",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -13068,7 +13068,7 @@
     },
     "KVM_C77": {
       "props": {
-        "Footprint": "8243808969659c1b",
+        "Footprint": "b4f7fb7605a01f39",
         "Designator": "C77",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -13088,7 +13088,7 @@
         "Review": "SKU matched",
         "DeviceName": "C77 100n",
         "FootprintName": "C77 100n",
-        "Device": "6d5c2034580462d5",
+        "Device": "ce55c0084cad1d7b",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -13115,7 +13115,7 @@
     },
     "KVM_R64": {
       "props": {
-        "Footprint": "14b2a57a9aa5fe90",
+        "Footprint": "9ca45890a1467ba3",
         "Designator": "R64",
         "Name": "10k",
         "Add into BOM": "yes",
@@ -13135,7 +13135,7 @@
         "Review": "SKU matched",
         "DeviceName": "R64 10k",
         "FootprintName": "R64 10k",
-        "Device": "b2410206252adfbf",
+        "Device": "467a469321f279f3",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -13162,7 +13162,7 @@
     },
     "KVM_R65": {
       "props": {
-        "Footprint": "f0befbb410b57601",
+        "Footprint": "2f019188e6b379f8",
         "Designator": "R65",
         "Name": "10k",
         "Add into BOM": "yes",
@@ -13182,7 +13182,7 @@
         "Review": "SKU matched",
         "DeviceName": "R65 10k",
         "FootprintName": "R65 10k",
-        "Device": "f1eb2115e9c5aee3",
+        "Device": "f21acb42f9f96879",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "TopLayer",
@@ -13209,7 +13209,7 @@
     },
     "KVM_C78": {
       "props": {
-        "Footprint": "01d562dbaeddf441",
+        "Footprint": "f5a6bf74e98780f0",
         "Designator": "C78",
         "Name": "100n",
         "Add into BOM": "yes",
@@ -13229,7 +13229,7 @@
         "Review": "SKU matched",
         "DeviceName": "C78 100n",
         "FootprintName": "C78 100n",
-        "Device": "0cee82cf62961274",
+        "Device": "c50f8f37d26c4a5b",
         "Group ID": "",
         "Reuse Block": "",
         "PCB Layer": "BottomLayer",

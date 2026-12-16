@@ -23,7 +23,7 @@ def write_json(path, data):
 def read_json(path):
     return json.loads(path.read_text(encoding="utf-8-sig"))
 
-def extract(args):
+def extract(args, at_positions=None):
     import shapely as sh
     from shapely.geometry import LineString, Point
     si = read_json(args.si)
@@ -93,6 +93,7 @@ def extract(args):
             ref = {"upper":plane(1),"lower":ref}
         return {"electric":[LAYER[layer],el,ref],"peerCuts":len(companions)}, ""
 
+    if at_positions is not None: return at_positions(sample)
     positions, barrel_checks, groups = [], [], []
     for grp in si["impedance"]:
         if len(grp["nets"]) != 2:
@@ -264,7 +265,7 @@ def main():
     parser.add_argument("--input",type=Path,default=HERE/"MultiSliceInput.json")
     parser.add_argument("--solver",type=Path,default=HERE)
     parser.add_argument("--si",type=Path,default=HERE/"Cfit-si.json")
-    parser.add_argument("--gerber",type=Path,default=HERE.parent/"Prototype/C16-Gerber.zip")
+    parser.add_argument("--gerber",type=Path,default=HERE.parent/"Prototype/C17-Gerber.zip")
     parser.add_argument("--ipc",type=Path,default=HERE/"board.356")
     parser.add_argument("--dfm",type=Path,default=Path.home()/".codex/skills/jlc-pcb-cli/scripts/production-dfm.py")
     parser.add_argument("--out",type=Path,default=HERE)

@@ -66,7 +66,7 @@ C7,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402
 C70,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
 C71,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
 C72,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,首焊电源
-C73,1,顶面,75p C0G,EYANG(宇阳科技),C0402C0G750J500NTB,C115646,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/C0402C0G750J500NTB/116894.html,贴片,75 pF C0G，备选 GRM1555C1H750JA01D / C162121，确认封装与耐压,首焊电源
+C73,1,顶面,75p C0G,EYANG(宇阳科技),C0402C0G750J500NTB,C115646,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/C0402C0G750J500NTB/116894.html,贴片,75 pF C0G，备选 GRM1555C1H750JA01D / C172121，确认封装与耐压,首焊电源
 C74,1,顶面,22u 10V,muRata(村田),GRM21BR61A226ME51L,C77074,已匹配料号,0805,0805,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/GRM21BR61A226ME51L/78201.html,贴片,X7R/X5R ≥10 V，核查直流偏压,首焊电源
 C75,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,电源旁路,后续分区验证，首焊不装
 C76,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,TX 隔直，确认核心板是否已有隔直后决定装 100 nF 或 0 Ω,暂缓，核 TX 耦合

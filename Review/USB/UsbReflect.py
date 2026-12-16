@@ -1,4 +1,4 @@
-"""Compare C13-calibrated, C15/C16 paired routes from frozen inputs using NumPy."""
+"""Compare C13-calibrated, C15/C17 paired routes from frozen inputs using NumPy."""
 import argparse,collections,csv,functools,hashlib,itertools,json,math,sys
 from pathlib import Path
 import numpy as np
@@ -212,7 +212,7 @@ class Net:
     return M
 
 if __name__=='__main__':
- MODELS={(v,n):Net(v,n) for v in ('C15','C16') for n in sorted(NETS)}
+ MODELS={(v,n):Net(v,n) for v in ('C15','C17') for n in sorted(NETS)}
  print('USB nets built',len(MODELS))
 @functools.lru_cache(None)
 def transform(ver,n,orient,test):
@@ -237,13 +237,13 @@ def report(results):
  def peak(title,ver,test,rise=50):
     return max(results[title,ver,test,src,rise][0]for src in ('near','far'))
  def vs(title,rise,case='nominal'):
-    return ' → '.join(f'{peak(title,v,case,rise):.2f}' for v in ('C15','C16'))
+    return ' → '.join(f'{peak(title,v,case,rise):.2f}' for v in ('C15','C17'))
  def branchrow(ver,n,k):
     return next(row for row in ARMS if row[:3]==[ver,n,k])
  def worst(v,g):
     return max((row[13],row[1],row[3],row[4])for row in VIAS if row[0]==v and row[1][:-2]==g)
- rows=['# USB 走线反射敏感性对照','','本页用同一组假设重新计算 C15、C16 的走线。数值用于安排复测次序，不能据此判定 USB 合规、误码率、眼图余量或嘉立创的阻抗验收结果。','',
- '## 端到端比较','','每格按 C15 → C16 排列，单位为 %。数值为两激励端中较大的阶跃峰值 |ρ| × 100。50、100、200、500 ps 均为假设的 10% 至 90% 上升时间。末列另换回流假设，检验排序是否稳定。','',
+ rows=['# USB 走线反射敏感性对照','','本页用同一组假设重新计算 C15、C17 的走线。数值用于安排复测次序，不能据此判定 USB 合规、误码率、眼图余量或嘉立创的阻抗验收结果。','',
+ '## 端到端比较','','每格按 C15 → C17 排列，单位为 %。数值为两激励端中较大的阶跃峰值 |ρ| × 100。50、100、200、500 ps 均为假设的 10% 至 90% 上升时间。末列另换回流假设，检验排序是否稳定。','',
  '| 通道 | 50 ps | 100 ps | 200 ps | 500 ps | 50 ps 成对回流 |',
  '| --- | ---: | ---: | ---: | ---: | ---: |']
  labels={'B HS':'USB-B D±','C A HS':'USB-C A6/A7','C B HS':'USB-C B6/B7','B TX':'USB-B SS TX','B RX':'USB-B SS RX',
@@ -253,23 +253,23 @@ def report(results):
  rows+=['','## USB-C 分叉与回流','','下表只统计 U5 至 J9 的板面铜长。孔内导体单列于 [逐臂清单](UsbBranches.csv)。未被插头选中的另一组 D± 触点按开路处理。若该触点恰在主路上，则保留焊盘负载且不另计分支长度。移除试验只去除分出主路后通往闲置触点的支路，孤立孔尾仍计入模型。','',
  '| 版本与触点 | P / N 平面长度 mm | 长差 mm | P / N 开路平面段 mm | N 主路 L3 mm | 50 ps 原模型 → 假设移除开路支路 % |',
  '| --- | ---: | ---: | ---: | ---: | ---: |']
- for ver in ('C15','C16'):
+ for ver in ('C15','C17'):
     for k in 'AB':
         pp,nn=branchrow(ver,'C_P',k),branchrow(ver,'C_N',k)
         lp,ln=sum(pp[5:8]),sum(nn[5:8])
         q='C '+k+' HS'
         rows.append(f'| {ver} {k} | {lp:.3f} / {ln:.3f} | {abs(lp-ln):.3f} | {pp[11]:.3f} / {nn[11]:.3f} | {nn[6]:.3f} | {peak(q,ver,"nominal"):.2f} → {peak(q,ver,"drop_open_AB"):.2f} |')
  rows+=['','USB 3.x 采用 POL0 = TXA/RXB、POL1 = TXB/RXA 的理想开关组合。以下坐标是每组中距离最近地孔最远的信号孔，便于定位回流敏感处。地孔计入地网络通孔焊盘。','',
- '| 网络组 | C15 最远距离 mm | C16 最远距离 mm | C16 网络 | C16 孔中心 X、Y mm |',
+ '| 网络组 | C15 最远距离 mm | C17 最远距离 mm | C17 网络 | C17 孔中心 X、Y mm |',
  '| --- | ---: | ---: | --- | --- |']
  for g in ['C','TXB','RXB','RXA','SCT','SCR','SBR']:
-    d,n,x,y=worst('C16',g)
+    d,n,x,y=worst('C17',g)
     rows.append(f'| {g} | {worst("C15",g)[0]:.3f} | {d:.3f} | {n} | {x:.3f}、{y:.3f} |')
  rows+=['','## USB-B 通孔端','','将插头接触端设在 J3 顶面。D± 从 L6 进入整根通孔，SS TX 从 L1 进入并留下贯穿板厚的开路孔段，SS RX 从 L3 进入并留下通往 L6 的开路孔段。改变 J3 等效电容时仍保留孔的串联电感。','',
- '| C16 路径 | 50 ps 标称峰值 % | 假设仅移除 J3 电容 % | 假设仅移除贴片焊盘电容 % |',
+ '| C17 路径 | 50 ps 标称峰值 % | 假设仅移除 J3 电容 % | 假设仅移除贴片焊盘电容 % |',
  '| --- | ---: | ---: | ---: |']
  for title in ['B HS','B TX','B RX']:
-    rows.append(f'| {labels[title]} | '+ ' | '.join(f'{peak(title,"C16",q):.2f}'for q in ('nominal','drop_J3_C','drop_SMD_C'))+' |')
+    rows.append(f'| {labels[title]} | '+ ' | '.join(f'{peak(title,"C17",q):.2f}'for q in ('nominal','drop_J3_C','drop_SMD_C'))+' |')
  rows+=['','## 算法和适用范围','',
  '- 从输入抽取 14 组信号的两臂，逐点建立带层号的无环连通图，校验每个焊盘、线段和换层。层号 1、16、2 对应物理 L1、L3、L6。每条线按不超过 0.18 mm 离散，依据同层另一臂最近边距、当前线宽、外层或内层截面查表得到阻抗和传播时间。按相同线宽的局部平行对近似，弯折、非平行、不同宽和跨层耦合只有有限代表性。截面采用连续参考面，未从 CAM 提取实际避空、铺铜与其他邻线。线距超过 3 mm 时按 3 mm 估算。',
  '- 每个孔以 L3 为界拆成两段对称 T 型网络。层中心间距为 0.6897 和 0.8137 mm，按孔高比例分摊电感、电容。标称孔回路电感假设为 0.4 × 长度 × acosh(最近地孔中心距 / 两孔直径几何平均)，单位 nH、mm。未计多点回流。paired_return 假定两臂就近成对且相距不超过 2.5 mm 时各分摊一半差分回路电感，异形 C 分支仍用地孔模型。两种回流假设都不能充分描述真实回路。',
@@ -280,11 +280,11 @@ def report(results):
  '在本目录使用 Python 3 和 NumPy 执行以下命令即可复算全部 CSV。输出放入单独目录，便于逐文件比对。','',
  '    python3 UsbReflect.py --out replay','',
  '- [输入](UsbReflectInput.json) 含信号线段、焊盘、最近地孔、截面查表及来源摘要。',
- '- [对照](UsbCompare.csv) 中的 min/max 取标称、焊盘电容 0.5 和 1.5 倍、过孔电容 0.8 和 1.1 倍、孔电感 0.75 和 1.25 倍的单因素扫描包络，未包含特殊移除试验及成对回流。该包络不代表生产公差。delta_pp 为 C16 减 C15 的百分点差。',
+ '- [对照](UsbCompare.csv) 中的 min/max 取标称、焊盘电容 0.5 和 1.5 倍、过孔电容 0.8 和 1.1 倍、孔电感 0.75 和 1.25 倍的单因素扫描包络，未包含特殊移除试验及成对回流。该包络不代表生产公差。delta_pp 为 C17 减 C15 的百分点差。',
  '- [逐场景结果](UsbReflect.csv) 中的 near 表示表列路径起点，far 表示接口方向。端到端路径以核心板为起点，各独立分段按逐臂清单中的 start、end 确定方向。peak_abs_rho_pct 为反射系数幅值百分数，peak_Z_error_pct 为按 90 Ω 归一化的阻抗峰值偏差。两者定义不同。',
  '- [分层路径](UsbBranches.csv)、[孔模型](UsbHoles.csv)、[贴片焊盘](UsbPads.csv)、[线段](UsbSections.csv) 可追溯模型输入。open_via_mm 汇总非主路孔段，含分支和悬空孔尾。','',
  '本次输入摘要采用 SHA-256。','']
- for ver in ('C15','C16'):
+ for ver in ('C15','C17'):
     rows.append(f'- {ver} raw {DATA[ver]["raw_sha256"]}')
  (OUT/'UsbReflection.md').write_text('\n'.join(rows)+'\n',encoding='utf-8')
 
@@ -295,7 +295,7 @@ def run():
  channels.update({'segment C A':'C','segment C B':'C'})
  for title,series in channels.items():
     orient=title.split()[1]if title in ('C A HS','C B HS')else title[-1]if series=='C'else''
-    for ver in ['C15','C16']:
+    for ver in ['C15','C17']:
         for test in TESTS:
             if test=='drop_open_AB'and not orient:continue
             if test=='drop_J3_C'and not set(series.split())&{'SBR','SBT','B'}:continue
@@ -308,17 +308,17 @@ def run():
         vals=[]
         def worst(test,version):
             return max([(result[title,version,test,src,rise][0],src)for src in ['near','far']])
-        for ver in ['C15','C16']:
+        for ver in ['C15','C17']:
             p,src=worst('nominal',ver)
             sensitivity=[worst(t,ver)[0]for t in TESTS if not t.startswith('drop') and t!='paired_return']
             vals.extend([p,src,min(sensitivity),max(sensitivity)])
         delta=round(vals[4]-vals[0],4)
-        for ver in ['C15','C16']:
+        for ver in ['C15','C17']:
             vals.append(worst('paired_return',ver)[0])
         summary.append([title,rise,*vals,delta])
         if rise==50:print(title,vals[0],vals[4],delta)
  dump_csv(OUT/'UsbReflect.csv','path nets version scenario source rise_ps peak_abs_rho_pct peak_time_ps tdr_min_ohm tdr_max_ohm peak_Z_error_pct',matrix)
- dump_csv(OUT/'UsbCompare.csv','path rise_ps C15_peak_pct C15_end C15_min_pct C15_max_pct C16_peak_pct C16_end C16_min_pct C16_max_pct paired_C15_pct paired_C16_pct delta_pp',summary)
+ dump_csv(OUT/'UsbCompare.csv','path rise_ps C15_peak_pct C15_end C15_min_pct C15_max_pct C17_peak_pct C17_end C17_min_pct C17_max_pct paired_C15_pct paired_C17_pct delta_pp',summary)
  dump_csv(OUT/'UsbBranches.csv','version net contact start end L1_mm L3_mm L6_mm via_barrel_mm PTH_barrel_mm active_vias open_trace_mm open_via_mm open_PTH_mm',ARMS)
  dump_csv(OUT/'UsbHoles.csv','version net label x y drill_mm wired_layers from to span_mm return_x return_y return_drill_mm distance_mm L_nH C_pF paired_L_nH',VIAS)
  dump_csv(OUT/'UsbPads.csv','version net pad layer x y width height trace_overlap_mm2 C_pF',PADS)
@@ -332,5 +332,5 @@ if __name__=='__main__':
  assert all(abs(tdr(S,50)[0])<1e-8 for S in scatter(UNIT))
  run()
  assert len(ARMS)==2*(len(NETS)+2)
- assert len(VIAS)==2*sum(len(n['vias'])+len(n['pth_return'])for v in ('C15','C16')for n in DATA[v]['nets'].values())
+ assert len(VIAS)==2*sum(len(n['vias'])+len(n['pth_return'])for v in ('C15','C17')for n in DATA[v]['nets'].values())
 

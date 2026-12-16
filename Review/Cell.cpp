@@ -11,7 +11,7 @@ extern "C" double solveCell(int n,int nz,double h,const double* z,const double* 
  for(int k=0;k<nz;k++)den[k]=1/(4*gx[k]+gz[k]+(k?gz[k-1]:0));
  for(int i=0;i<N;i++)if(code[i]>0)v[i]=code[i]==1?.5:.5*mode;
  double r=1;int count=0;
- for(;count<700 && r>2e-6;count++){
+ for(;count<1800 && r>2e-6;count++){
    double peak=0;
    for(int k=0;k<nz;k++){
     double g=gx[k],a=k?gz[k-1]:0,b=gz[k],w=1.77*den[k];

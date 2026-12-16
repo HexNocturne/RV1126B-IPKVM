@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""C16 DC positive copper only, linear triangular sheet FEM and plated barrels."""
+"""C17 DC positive copper only, linear triangular sheet FEM and plated barrels."""
 import argparse, json, runpy, hashlib
 from pathlib import Path
 import numpy as np
@@ -157,7 +157,7 @@ for net,(source,loads) in cases.items():
  result['rails'][net]=dict(source=source,loadsA=loads,refinements=rows,
                            maxLastChangeMv=round(diff,7),maxLastChangePctOfPeak=round(100*diff/rows[-1]['maxDropMv'],5))
 args.output.write_text(json.dumps(result,indent=2)+'\n')
-report=['# C16 正端铜箔直流压降','',
+report=['# C17 正端铜箔直流压降','',
         '用最终输入的 Gerber 铜层、钻孔和 IPC-D-356 测试点重新构建网络。下列各行独立施加负载，未列支路电流取零。压降为指定源点至最远负载的电位差。','',
         '|网络|起点|总负载 A|网格 0.20 mm|0.10 mm|0.05 mm|末两档最大差 / 细网格峰值|细网格铜耗 mW|',
         '|---|---|---|---|---|---|---|---|']

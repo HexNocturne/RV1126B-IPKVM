@@ -1,8 +1,8 @@
 {
   "scope": "Nominal J3/J7/J9 target versus trusted raw, selected drill and top-layer flashes in the listed Gerber archive, and GLB against the three PLY models. Raw and Gerber may describe different routing revisions. Board-top keepout evaluated independently. No assembly tolerances or physical signoff.",
-  "raw_sha256": "8353b0a09994b824d35868e9fc9fab7b0860ed4b8e40ea522e9e40b923e1f5e4",
-  "gerber_sha256": "da7fd4a501a1f63fe277a96586cf0087c7a38b5197cf0d8d7f9229785437d6f6",
-  "glb_sha256": "122a77a7d99b69b18c356e28469ac9621bfec6ec0e53bc7aa5101606a73c5b82",
+  "raw_sha256": "05bf73d9eea6a7ec31a87c5f0dd587b98e21bd277ba4a27732375ff48b712ebb",
+  "gerber_sha256": "691db19cd7bc49cf64895a18a4e615cf31a177f19585721f13d03c1e281cd828",
+  "glb_sha256": "a78f179f9cb3bc7f1b256e5355402b4d894ed713dbf8739586b82d9faf669944",
   "totals": {
     "target_contacts_and_locators": 44,
     "top_copper_and_mask_flashes": 42,
