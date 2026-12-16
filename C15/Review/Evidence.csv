@@ -1,0 +1,827 @@
+﻿组,序号,网络,X mm,Y mm,类别,原判原因,层,模式,参考地,筛查目标Ω,折算Ω,筛查,偏差百分比,30μm局部反相pF,同相pF,粗细差pF,原生状态
+AUX,1,AUX_P,74.61869506,57.918977379999994,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2737262,0.2155995,0.0056607,incomplete
+AUX,2,AUX_P,77.91411392,66.07699764,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.161683,0.1521635,0.0072398,incomplete
+AUX,3,AUX_N,75.08344901999999,57.28345414,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2248362,0.1694533,0.0023961,incomplete
+AUX,4,AUX_N,78.67755918,64.7389993,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.1905702,0.1816089,0.0064685,incomplete
+AUX,6,AUX_P,74.001,58.4,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,94.7103,范围内,-5.29,0.1904529,0.1488237,0.0019708,incomplete
+AUX,7,AUX_P,74.79085,58.09099,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,138.716,偏离,38.716,0.2608114,0.2026984,0.0015029,incomplete
+AUX,8,AUX_P,78.46,66.6,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,99.8766,范围内,-0.123,0.1131298,0.104982,0.0033735,incomplete
+AUX,9,AUX_P,74.24052,58.35233,线身,no overlapping parallel partner,L1,双导体,连续,100.0,99.304,范围内,-0.696,0.2295235,0.1689018,0.0012618,incomplete
+AUX,10,AUX_P,74.421,58.175,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,106.6576,范围内,6.658,0.2475911,0.1857236,0.0008671,incomplete
+AUX,11,AUX_P,78.15,64.875,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,101.0342,范围内,1.034,0.1743064,0.1659856,0.0055188,incomplete
+AUX,12,AUX_P,78.15,65.2675,线身,no overlapping parallel partner,L6,单端,连续,100.0,104.223,范围内,4.223,0.206296,0.1892248,0.0053226,incomplete
+AUX,13,AUX_P,78.025,65.8,焊盘或孔区,no overlapping parallel partner,L6,单端,局部避空,100.0,126.8942,偏离,26.894,0.1909047,0.178347,0.0013455,incomplete
+AUX,14,AUX_P,78.15,66.35,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,138.0574,偏离,38.057,0.1468371,0.1385759,0.0052606,incomplete
+AUX,15,AUX_P,75.3065,58.6065,线身,no overlapping parallel partner,L6,双导体,连续,100.0,102.7513,范围内,2.751,0.1403048,0.1347337,0.0003659,incomplete
+AUX,17,AUX_P,74.58583,57.98216,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,86.2511,偏离,-13.749,0.26639,0.2066118,0.0027391,incomplete
+AUX,19,AUX_P,78.15,64.2405,宽度变化,unequal-width pair requires mixed-mode analysis,L6,双导体,连续,100.0,90.1585,范围内,-9.841,0.1538917,0.1453655,0.0036076,incomplete
+AUX,20,AUX_P,78.15,64.4825,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,103.5483,范围内,3.548,0.1627017,0.1543548,0.00456,incomplete
+AUX,21,AUX_P,77.97549,66.15693,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,108.0405,范围内,8.04,0.1596931,0.1505728,0.0024547,incomplete
+AUX,22,AUX_P,78.33157,66.53157,焊盘或孔区,no overlapping parallel partner,L1,单端,局部避空,100.0,109.2124,范围内,9.212,0.1316599,0.1236553,0.0006455,incomplete
+AUX,23,AUX_P,78.12308,65.56462,宽度变化,no overlapping parallel partner,L6,单端,连续,100.0,73.5104,偏离,-26.49,0.2012678,0.1843427,0.0017007,incomplete
+AUX,24,AUX_P,77.93398,66.02388,焊盘或孔区,no overlapping parallel partner,L6,单端,局部避空,100.0,133.267,偏离,33.267,0.1636759,0.1549443,0.0012286,incomplete
+AUX,25,AUX_N,79.13,61.39,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,94.9445,范围内,-5.055,0.0791051,0.0787393,0.0051044,incomplete
+AUX,26,AUX_N,78.90378,64.4945,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,112.1063,偏离,12.106,0.181536,0.1729147,0.0004269,incomplete
+AUX,27,AUX_N,75.775,57.885,线身,no overlapping parallel partner,L6,双导体,连续,100.0,102.9538,范围内,2.954,0.1380232,0.1277665,0.0008179,incomplete
+AUX,28,AUX_N,78.915,61.115,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,95.0278,范围内,-4.972,0.0921103,0.0915557,0.0006359,incomplete
+AUX,29,AUX_N,73.95732,57.88454,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,91.5449,范围内,-8.455,0.2170741,0.1725416,0.0078468,incomplete
+AUX,30,AUX_N,74.22298,57.65851,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,102.8601,范围内,2.86,0.2647813,0.2025228,0.0030612,incomplete
+AUX,31,AUX_N,74.88566,57.32829,焊盘或孔区,no overlapping parallel partner,L1,单端,局部避空,100.0,131.7562,偏离,31.756,0.2339796,0.1786894,0.0020736,incomplete
+AUX,32,AUX_N,75.21672,57.32673,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,91.9053,范围内,-8.095,0.2187176,0.1632857,0.0014902,incomplete
+AUX,33,AUX_N,78.61,65.065,焊盘或孔区,no overlapping parallel partner,L1,单端,局部避空,100.0,108.4168,范围内,8.417,0.2086935,0.1937634,0.0004167,incomplete
+AUX,34,AUX_N,74.44444,57.48205,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,100.6929,范围内,0.693,0.257964,0.1982826,0.0025211,incomplete
+AUX,35,AUX_N,74.61771,57.39464,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,76.8139,偏离,-23.186,0.2473445,0.189777,0.0033908,incomplete
+AUX,36,AUX_N,78.66199,64.8241,焊盘或孔区,no overlapping parallel partner,L1,单端,局部避空,100.0,136.6766,偏离,36.677,0.1905185,0.182186,0.0021823,incomplete
+AUX,37,AUX_N,78.54679,65.3354,焊盘或孔区,no overlapping parallel partner,L1,单端,局部避空,100.0,71.0204,偏离,-28.98,0.1969873,0.1801739,0.0002464,incomplete
+CSI_D0,1,CSI_D0_N,40.838000619999995,80.46944028,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.1933819,0.1880099,0.0022939,incomplete
+CSI_D0,2,CSI_D0_P,40.838000619999995,78.99999947999999,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.1948428,0.1893948,0.0025633,incomplete
+CSI_D0,3,CSI_D0_P,41.068,77.465,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,100.401,范围内,0.401,0.1161887,0.0875898,0.0006272,incomplete
+CSI_D0,5,CSI_D0_P,41.048,78.155,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,82.6159,偏离,-17.384,0.1571925,0.1402567,0.0015276,incomplete
+CSI_D0,6,CSI_D0_P,40.943,78.675,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,104.5939,范围内,4.594,0.195783,0.1868746,0.0011601,incomplete
+CSI_D0,7,CSI_D0_P,40.523,79.315,焊盘或孔区,no overlapping parallel partner,L6,单端,局部避空,100.0,104.907,范围内,4.907,0.2019078,0.1966863,0.0019585,incomplete
+CSI_D0,8,CSI_D0_P,40.608,90.8,焊盘或孔区,no overlapping parallel partner,L6,双导体,连续,100.0,98.8177,范围内,-1.182,0.1394686,0.1277626,0.0030343,incomplete
+CSI_D0,9,CSI_D0_P,40.418,81.28,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,108.77,范围内,8.77,0.1699163,0.1609548,0.002134,incomplete
+CSI_D0,10,CSI_D0_P,40.208,79.87,线身,no overlapping parallel partner,L6,单端,连续,100.0,100.0676,范围内,0.068,0.1923513,0.184969,0.0010282,incomplete
+CSI_D0,11,CSI_D0_P,40.208,80.35,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,107.2094,范围内,7.209,0.1788259,0.1739591,0.0026654,incomplete
+CSI_D0,12,CSI_D0_P,40.208,80.83,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,102.8866,范围内,2.887,0.1772167,0.1695961,0.0027044,incomplete
+CSI_D0,13,CSI_D0_P,40.628,81.665,线身,unequal-width pair requires mixed-mode analysis,L6,双导体,连续,100.0,98.589,范围内,-1.411,0.1379572,0.1300882,0.0008577,incomplete
+CSI_D0,15,CSI_D0_P,39.9405,82.5275,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3996,范围内,-8.6,0.117856,0.1091173,0.0005214,incomplete
+CSI_D0,16,CSI_D0_P,39.878,82.675,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3835,范围内,-8.617,0.1200904,0.1107825,0.00171,incomplete
+CSI_D0,18,CSI_D0_P,39.878,83.255,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3835,范围内,-8.617,0.1207767,0.1113718,0.0011848,incomplete
+CSI_D0,19,CSI_D0_P,39.9405,83.4025,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3996,范围内,-8.6,0.1192946,0.110308,0.0002731,incomplete
+CSI_D0,23,CSI_D0_P,40.6905,86.3875,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3904,范围内,-8.61,0.114238,0.1052699,0.0026571,incomplete
+CSI_D0,24,CSI_D0_P,40.628,86.535,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3786,范围内,-8.621,0.1143378,0.1049581,0.0029375,incomplete
+CSI_D0,26,CSI_D0_N,40.608,77.465,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,100.4043,范围内,0.404,0.1172557,0.088702,0.0011514,incomplete
+CSI_D0,27,CSI_D0_N,40.523,80.14472,焊盘或孔区,no overlapping parallel partner,L1,单端,局部避空,100.0,108.2548,范围内,8.255,0.2044937,0.1992956,0.0037752,incomplete
+CSI_D0,28,CSI_D0_N,40.943,80.78472,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,106.0022,范围内,6.002,0.1924558,0.1851414,0.0010174,incomplete
+CSI_D0,29,CSI_D0_N,41.068,90.8,焊盘或孔区,no overlapping parallel partner,L6,双导体,连续,100.0,98.815,范围内,-1.185,0.1394686,0.1277626,0.0030343,incomplete
+CSI_D0,30,CSI_D0_N,40.418,78.17,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,100.0,107.5016,范围内,7.502,0.1585661,0.1415783,0.0014534,incomplete
+CSI_D0,31,CSI_D0_N,40.208,78.62,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,100.0,100.1703,范围内,0.17,0.174869,0.1653363,0.0024626,incomplete
+CSI_D0,32,CSI_D0_N,40.208,79.1,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,100.0,107.5036,范围内,7.504,0.1780229,0.1730001,0.0031166,incomplete
+CSI_D0,33,CSI_D0_N,40.208,79.58,线身,no overlapping parallel partner,L1,单端,连续,100.0,100.2508,范围内,0.251,0.1938057,0.1864371,0.0036129,incomplete
+CSI_D0,34,CSI_D0_N,41.048,81.295,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,82.6159,偏离,-17.384,0.1673688,0.1578794,0.0027054,incomplete
+CSI_D0,35,CSI_D0_N,41.048,81.925,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,92.255,范围内,-7.745,0.1222709,0.1138823,0.0038811,incomplete
+CSI_D0,36,CSI_D0_N,40.9855,82.0725,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3843,范围内,-8.616,0.1218501,0.1132971,0.0017359,incomplete
+CSI_D0,37,CSI_D0_N,41.7355,84.6075,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3842,范围内,-8.616,0.1156808,0.1064664,0.0018626,incomplete
+CSI_D0,38,CSI_D0_N,41.798,84.755,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3832,范围内,-8.617,0.1151602,0.1056802,0.002316,incomplete
+CSI_D0,39,CSI_D0_N,41.798,85.785,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3832,范围内,-8.617,0.1144726,0.1050889,0.0028417,incomplete
+CSI_D0,40,CSI_D0_N,41.7355,85.9325,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3843,范围内,-8.616,0.1142396,0.105272,0.0026572,incomplete
+CSI_D1,1,CSI_D1_N,42.33800016,80.46944028,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.1933819,0.18801,0.0022939,incomplete
+CSI_D1,2,CSI_D1_P,42.33800016,78.99999947999999,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.1948652,0.1894251,0.0025616,incomplete
+CSI_D1,3,CSI_D1_P,42.568,77.465,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,100.4051,范围内,0.405,0.1161887,0.0875898,0.0006272,incomplete
+CSI_D1,5,CSI_D1_P,42.548,78.155,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,82.6159,偏离,-17.384,0.1571923,0.1402564,0.0015277,incomplete
+CSI_D1,6,CSI_D1_P,42.443,78.675,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,104.5937,范围内,4.594,0.1957828,0.1868745,0.0011601,incomplete
+CSI_D1,7,CSI_D1_P,42.023,79.315,焊盘或孔区,no overlapping parallel partner,L6,单端,局部避空,100.0,104.91,范围内,4.91,0.2019136,0.1966979,0.0019628,incomplete
+CSI_D1,8,CSI_D1_P,42.108,90.8,焊盘或孔区,no overlapping parallel partner,L6,双导体,连续,100.0,98.815,范围内,-1.185,0.1394686,0.1277626,0.0030343,incomplete
+CSI_D1,9,CSI_D1_P,41.918,81.28,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,108.77,范围内,8.77,0.1699185,0.1609567,0.0021349,incomplete
+CSI_D1,10,CSI_D1_P,41.708,79.87,线身,no overlapping parallel partner,L6,单端,连续,100.0,100.086,范围内,0.086,0.1923473,0.1849653,0.0010277,incomplete
+CSI_D1,11,CSI_D1_P,41.708,80.35,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,107.2422,范围内,7.242,0.1788204,0.1739531,0.0026643,incomplete
+CSI_D1,12,CSI_D1_P,41.708,80.83,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,102.8637,范围内,2.864,0.177217,0.1695958,0.0027042,incomplete
+CSI_D1,13,CSI_D1_P,42.128,81.665,线身,unequal-width pair requires mixed-mode analysis,L6,双导体,连续,100.0,98.5816,范围内,-1.418,0.1379571,0.130088,0.0008577,incomplete
+CSI_D1,15,CSI_D1_P,41.4405,82.5275,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3843,范围内,-8.616,0.1178568,0.1091182,0.0005218,incomplete
+CSI_D1,16,CSI_D1_P,41.378,82.675,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3832,范围内,-8.617,0.1200911,0.1107833,0.0017096,incomplete
+CSI_D1,18,CSI_D1_P,41.378,83.255,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3832,范围内,-8.617,0.1207787,0.1113746,0.0011838,incomplete
+CSI_D1,19,CSI_D1_P,41.4405,83.4025,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3842,范围内,-8.616,0.119298,0.1103125,0.0002728,incomplete
+CSI_D1,23,CSI_D1_P,42.1905,86.3875,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3843,范围内,-8.616,0.1142396,0.105272,0.0026572,incomplete
+CSI_D1,24,CSI_D1_P,42.128,86.535,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3832,范围内,-8.617,0.1143391,0.10496,0.0029374,incomplete
+CSI_D1,26,CSI_D1_N,42.108,77.465,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,100.4051,范围内,0.405,0.1172557,0.0887019,0.0011514,incomplete
+CSI_D1,27,CSI_D1_N,42.023,80.14472,焊盘或孔区,no overlapping parallel partner,L1,单端,局部避空,100.0,108.2548,范围内,8.255,0.2044779,0.1992767,0.0037737,incomplete
+CSI_D1,28,CSI_D1_N,42.443,80.78472,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,106.0023,范围内,6.002,0.1924557,0.1851414,0.0010174,incomplete
+CSI_D1,29,CSI_D1_N,42.568,90.8,焊盘或孔区,no overlapping parallel partner,L6,双导体,连续,100.0,98.815,范围内,-1.185,0.1394686,0.1277626,0.0030343,incomplete
+CSI_D1,30,CSI_D1_N,41.918,78.17,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,100.0,107.502,范围内,7.502,0.158584,0.1416058,0.001453,incomplete
+CSI_D1,31,CSI_D1_N,41.708,78.62,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,100.0,100.0461,范围内,0.046,0.1748849,0.1653594,0.0024653,incomplete
+CSI_D1,32,CSI_D1_N,41.708,79.1,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,100.0,107.4428,范围内,7.443,0.178035,0.1730195,0.0031186,incomplete
+CSI_D1,33,CSI_D1_N,41.708,79.58,线身,no overlapping parallel partner,L1,单端,连续,100.0,100.3828,范围内,0.383,0.1938119,0.1864514,0.0036143,incomplete
+CSI_D1,34,CSI_D1_N,42.548,81.295,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,82.6159,偏离,-17.384,0.1673686,0.1578792,0.0027055,incomplete
+CSI_D1,35,CSI_D1_N,42.548,81.925,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,92.255,范围内,-7.745,0.1222709,0.1138823,0.0038811,incomplete
+CSI_D1,36,CSI_D1_N,42.4855,82.0725,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3843,范围内,-8.616,0.1218501,0.1132971,0.0017359,incomplete
+CSI_D1,37,CSI_D1_N,43.2355,84.6075,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3842,范围内,-8.616,0.1156808,0.1064664,0.0018626,incomplete
+CSI_D1,38,CSI_D1_N,43.298,84.755,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3832,范围内,-8.617,0.1151602,0.1056802,0.002316,incomplete
+CSI_D1,39,CSI_D1_N,43.298,85.785,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3832,范围内,-8.617,0.1144726,0.1050889,0.0028417,incomplete
+CSI_D1,40,CSI_D1_N,43.2355,85.9325,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3843,范围内,-8.616,0.1142396,0.105272,0.0026572,incomplete
+CSI_D2,1,CSI_D2_N,45.33799924,87.46818167999999,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.1954367,0.190064,0.0028372,incomplete
+CSI_D2,2,CSI_D2_P,45.350833859999995,86.01399357999999,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.1978728,0.1925781,0.0090318,incomplete
+CSI_D2,3,CSI_D2_P,48.5662,77.465,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,100.4076,范围内,0.408,0.1081951,0.0791247,0.002276,incomplete
+CSI_D2,4,CSI_D2_P,48.54232,79.51749,线身,no overlapping parallel partner,L1,双导体,连续,100.0,98.3928,范围内,-1.607,0.1110415,0.101783,0.0068236,incomplete
+CSI_D2,5,CSI_D2_P,47.04412,82.60499,线身,no overlapping parallel partner,L1,双导体,连续,100.0,98.3552,范围内,-1.645,0.1336795,0.1244771,0.0036066,incomplete
+CSI_D2,6,CSI_D2_P,45.548,84.5325,线身,unequal-width pair requires mixed-mode analysis,L1,双导体,连续,100.0,98.5891,范围内,-1.411,0.1310849,0.1231146,0.0029009,incomplete
+CSI_D2,7,CSI_D2_P,45.548,85.155,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,82.6156,偏离,-17.384,0.1618351,0.1530565,0.0048936,incomplete
+CSI_D2,8,CSI_D2_P,45.44942,85.682,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,104.4703,范围内,4.47,0.1941788,0.1874432,0.002773,incomplete
+CSI_D2,9,CSI_D2_P,45.02942,86.322,焊盘或孔区,no overlapping parallel partner,L6,单端,局部避空,100.0,105.0412,范围内,5.041,0.2052374,0.2004734,0.0054456,incomplete
+CSI_D2,10,CSI_D2_P,45.128,89.295,线身,unequal-width pair requires mixed-mode analysis,L6,双导体,连续,100.0,98.5819,范围内,-1.418,0.119932,0.110313,0.003619,incomplete
+CSI_D2,11,CSI_D2_P,45.108,90.8,焊盘或孔区,no overlapping parallel partner,L6,双导体,连续,100.0,98.815,范围内,-1.185,0.1394686,0.1277626,0.0030343,incomplete
+CSI_D2,12,CSI_D2_P,44.918,88.28,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,108.7251,范围内,8.725,0.1658327,0.1566894,0.0061801,incomplete
+CSI_D2,13,CSI_D2_P,44.708,86.87,线身,no overlapping parallel partner,L6,单端,连续,100.0,100.0806,范围内,0.081,0.1965442,0.1892067,0.0032451,incomplete
+CSI_D2,14,CSI_D2_P,44.708,87.35,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,107.1834,范围内,7.183,0.1815492,0.1766414,0.0042469,incomplete
+CSI_D2,15,CSI_D2_P,44.708,87.83,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,102.9301,范围内,2.93,0.1797298,0.1720683,0.0039546,incomplete
+CSI_D2,16,CSI_D2_N,48.108,77.465,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,100.4051,范围内,0.405,0.1082004,0.0791319,0.0005484,incomplete
+CSI_D2,17,CSI_D2_N,48.128,79.4125,线身,no overlapping parallel partner,L1,双导体,连续,100.0,98.3976,范围内,-1.602,0.1167469,0.1072643,0.0049712,incomplete
+CSI_D2,18,CSI_D2_N,46.628,82.395,线身,no overlapping parallel partner,L1,双导体,连续,100.0,98.3608,范围内,-1.639,0.1333201,0.1241362,0.003803,incomplete
+CSI_D2,19,CSI_D2_N,45.128,84.0,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,91.7865,范围内,-8.213,0.1141176,0.1058278,0.0025198,incomplete
+CSI_D2,20,CSI_D2_N,45.023,87.14409,焊盘或孔区,no overlapping parallel partner,L1,单端,局部避空,100.0,104.1756,范围内,4.176,0.2069693,0.2017518,0.0033519,incomplete
+CSI_D2,21,CSI_D2_N,45.443,87.78409,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,106.1902,范围内,6.19,0.1945576,0.1872138,0.0002531,incomplete
+CSI_D2,22,CSI_D2_N,45.548,88.295,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,82.6107,偏离,-17.389,0.1626044,0.1533314,0.0040437,incomplete
+CSI_D2,23,CSI_D2_N,45.568,90.8,焊盘或孔区,no overlapping parallel partner,L6,双导体,连续,100.0,98.815,范围内,-1.185,0.1394686,0.1277626,0.0030343,incomplete
+CSI_D2,24,CSI_D2_N,44.918,85.17,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,100.0,107.0598,范围内,7.06,0.1651498,0.156571,0.006214,incomplete
+CSI_D2,25,CSI_D2_N,44.708,85.62,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,100.0,98.9183,范围内,-1.082,0.176362,0.1689833,0.004823,incomplete
+CSI_D2,26,CSI_D2_N,44.708,86.1,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,100.0,107.9107,范围内,7.911,0.1782815,0.1736906,0.0051202,incomplete
+CSI_D2,27,CSI_D2_N,44.708,86.58,线身,no overlapping parallel partner,L1,单端,连续,100.0,100.3828,范围内,0.383,0.1948847,0.1879346,0.0050411,incomplete
+CSI_D3,1,CSI_D3_N,46.81835696,80.46421296,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.1993255,0.192944,0.0046013,incomplete
+CSI_D3,2,CSI_D3_P,46.818603339999996,78.99999186,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.1989079,0.1926716,0.0046848,incomplete
+CSI_D3,3,CSI_D3_P,47.068,77.465,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,100.401,范围内,0.401,0.1161876,0.0875883,0.0006271,incomplete
+CSI_D3,5,CSI_D3_P,47.048,78.155,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,82.6104,偏离,-17.39,0.1585229,0.1411614,0.0012334,incomplete
+CSI_D3,6,CSI_D3_P,46.9333,78.675,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,105.1245,范围内,5.124,0.199238,0.1898214,0.0037144,incomplete
+CSI_D3,7,CSI_D3_P,46.5133,79.315,焊盘或孔区,no overlapping parallel partner,L6,单端,局部避空,100.0,105.127,范围内,5.127,0.2068135,0.2013349,0.0013767,incomplete
+CSI_D3,8,CSI_D3_P,46.608,90.8,焊盘或孔区,no overlapping parallel partner,L6,双导体,连续,100.0,98.815,范围内,-1.185,0.1394686,0.1277626,0.0030343,incomplete
+CSI_D3,9,CSI_D3_P,46.418,81.28,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,107.8644,范围内,7.864,0.1728236,0.1633932,0.0026201,incomplete
+CSI_D3,10,CSI_D3_P,46.208,79.87,线身,no overlapping parallel partner,L6,单端,连续,100.0,100.1018,范围内,0.102,0.1986568,0.1901676,0.0035258,incomplete
+CSI_D3,11,CSI_D3_P,46.208,80.35,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,106.3439,范围内,6.344,0.1828869,0.1773954,0.0028033,incomplete
+CSI_D3,12,CSI_D3_P,46.208,80.83,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,101.3951,范围内,1.395,0.1806161,0.172368,0.0035271,incomplete
+CSI_D3,13,CSI_D3_P,46.628,81.665,线身,unequal-width pair requires mixed-mode analysis,L6,双导体,连续,100.0,98.589,范围内,-1.411,0.1379331,0.1300498,0.0012208,incomplete
+CSI_D3,15,CSI_D3_P,45.9405,82.5275,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3904,范围内,-8.61,0.1178549,0.1091157,0.0005217,incomplete
+CSI_D3,16,CSI_D3_P,45.878,82.675,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3786,范围内,-8.621,0.1200892,0.1107807,0.0017095,incomplete
+CSI_D3,18,CSI_D3_P,45.878,83.255,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3786,范围内,-8.621,0.1207754,0.11137,0.0011843,incomplete
+CSI_D3,19,CSI_D3_P,45.9405,83.4025,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3904,范围内,-8.61,0.1192934,0.1103064,0.0002728,incomplete
+CSI_D3,23,CSI_D3_P,46.6905,86.3875,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3904,范围内,-8.61,0.1142387,0.1052708,0.0026571,incomplete
+CSI_D3,24,CSI_D3_P,46.628,86.535,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3786,范围内,-8.621,0.1143383,0.1049589,0.0029375,incomplete
+CSI_D3,26,CSI_D3_N,46.608,77.465,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,100.4043,范围内,0.404,0.1172558,0.0887021,0.0013169,incomplete
+CSI_D3,27,CSI_D3_N,46.51318,80.14211,焊盘或孔区,no overlapping parallel partner,L1,单端,局部避空,100.0,104.684,范围内,4.684,0.2089725,0.2034392,0.0015534,incomplete
+CSI_D3,28,CSI_D3_N,46.93318,80.78211,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,105.1227,范围内,5.123,0.195588,0.1877608,0.0028861,incomplete
+CSI_D3,29,CSI_D3_N,47.068,90.8,焊盘或孔区,no overlapping parallel partner,L6,双导体,连续,100.0,98.8177,范围内,-1.182,0.1394686,0.1277626,0.0030343,incomplete
+CSI_D3,30,CSI_D3_N,46.418,78.17,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,100.0,107.0352,范围内,7.035,0.1611797,0.143693,0.0007593,incomplete
+CSI_D3,31,CSI_D3_N,46.208,78.62,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,100.0,100.3931,范围内,0.393,0.177356,0.167296,0.0016003,incomplete
+CSI_D3,32,CSI_D3_N,46.208,79.1,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,100.0,106.4391,范围内,6.439,0.182387,0.1768244,0.0030316,incomplete
+CSI_D3,33,CSI_D3_N,46.208,79.58,线身,no overlapping parallel partner,L1,单端,连续,100.0,100.2512,范围内,0.251,0.1994266,0.191086,0.0036175,incomplete
+CSI_D3,34,CSI_D3_N,47.048,81.295,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,82.6156,偏离,-17.384,0.1688518,0.1588627,0.0025857,incomplete
+CSI_D3,35,CSI_D3_N,47.048,81.925,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,92.2505,范围内,-7.749,0.1222682,0.1138786,0.0038811,incomplete
+CSI_D3,36,CSI_D3_N,46.9855,82.0725,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3904,范围内,-8.61,0.1218477,0.113294,0.0017358,incomplete
+CSI_D3,37,CSI_D3_N,47.7355,84.6075,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3904,范围内,-8.61,0.1156765,0.1064606,0.0018626,incomplete
+CSI_D3,38,CSI_D3_N,47.798,84.755,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3786,范围内,-8.621,0.1151575,0.1056764,0.0023167,incomplete
+CSI_D3,39,CSI_D3_N,47.798,85.785,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3786,范围内,-8.621,0.1144713,0.105087,0.0028418,incomplete
+CSI_D3,40,CSI_D3_N,47.7355,85.9325,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3904,范围内,-8.61,0.114238,0.1052699,0.0026571,incomplete
+CSI_CK,1,CSI_CK_N,43.81835534,80.46421296,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.1993255,0.192944,0.004613,incomplete
+CSI_CK,2,CSI_CK_P,43.81856108,78.99999947999999,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.1989073,0.192671,0.0046625,incomplete
+CSI_CK,3,CSI_CK_P,44.068,77.465,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,100.4043,范围内,0.404,0.1161877,0.0875885,0.0006271,incomplete
+CSI_CK,5,CSI_CK_P,44.048,78.155,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,82.6156,偏离,-17.384,0.1585224,0.141161,0.0012334,incomplete
+CSI_CK,6,CSI_CK_P,43.93328,78.675,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,105.123,范围内,5.123,0.199238,0.1898214,0.0037143,incomplete
+CSI_CK,7,CSI_CK_P,43.51328,79.315,焊盘或孔区,no overlapping parallel partner,L6,单端,局部避空,100.0,105.1426,范围内,5.143,0.2068077,0.201324,0.0013776,incomplete
+CSI_CK,8,CSI_CK_P,43.608,90.8,焊盘或孔区,no overlapping parallel partner,L6,双导体,连续,100.0,98.815,范围内,-1.185,0.1394686,0.1277626,0.0030343,incomplete
+CSI_CK,9,CSI_CK_P,43.418,81.28,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,107.8644,范围内,7.864,0.1728258,0.163395,0.0026211,incomplete
+CSI_CK,10,CSI_CK_P,43.208,79.87,线身,no overlapping parallel partner,L6,单端,连续,100.0,100.0476,范围内,0.048,0.1985716,0.1900704,0.0034412,incomplete
+CSI_CK,11,CSI_CK_P,43.208,80.35,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,106.3705,范围内,6.371,0.1828888,0.1773969,0.0028033,incomplete
+CSI_CK,12,CSI_CK_P,43.208,80.83,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,101.3665,范围内,1.367,0.1806171,0.1723685,0.003527,incomplete
+CSI_CK,13,CSI_CK_P,43.628,81.665,线身,unequal-width pair requires mixed-mode analysis,L6,双导体,连续,100.0,98.5816,范围内,-1.418,0.1379329,0.1300497,0.0012208,incomplete
+CSI_CK,15,CSI_CK_P,42.9405,82.5275,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3843,范围内,-8.616,0.1178568,0.1091182,0.0005218,incomplete
+CSI_CK,16,CSI_CK_P,42.878,82.675,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3832,范围内,-8.617,0.1200911,0.1107833,0.0017096,incomplete
+CSI_CK,18,CSI_CK_P,42.878,83.255,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3832,范围内,-8.617,0.1207787,0.1113746,0.0011838,incomplete
+CSI_CK,19,CSI_CK_P,42.9405,83.4025,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3842,范围内,-8.616,0.119298,0.1103125,0.0002728,incomplete
+CSI_CK,21,CSI_CK_P,44.378,85.27,线身,no overlapping parallel partner,L6,双导体,连续,100.0,97.2101,范围内,-2.79,0.131998,0.1218248,0.0014641,incomplete
+CSI_CK,22,CSI_CK_P,44.003,86.075,线身,no overlapping parallel partner,L6,双导体,连续,100.0,97.2301,范围内,-2.77,0.1277548,0.1173923,0.004091,incomplete
+CSI_CK,23,CSI_CK_P,43.628,86.535,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.6956,范围内,-8.304,0.1143391,0.10496,0.0013078,incomplete
+CSI_CK,25,CSI_CK_N,43.608,77.465,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,100.401,范围内,0.401,0.1172557,0.0887019,0.0013169,incomplete
+CSI_CK,26,CSI_CK_N,43.51318,80.14211,焊盘或孔区,no overlapping parallel partner,L1,单端,局部避空,100.0,104.684,范围内,4.684,0.2089422,0.2034061,0.0015782,incomplete
+CSI_CK,27,CSI_CK_N,43.93318,80.78211,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,105.1227,范围内,5.123,0.1955879,0.1877608,0.0028861,incomplete
+CSI_CK,28,CSI_CK_N,44.068,90.8,焊盘或孔区,no overlapping parallel partner,L6,双导体,连续,100.0,98.815,范围内,-1.185,0.1394686,0.1277626,0.0030343,incomplete
+CSI_CK,29,CSI_CK_N,43.418,78.17,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,100.0,107.0337,范围内,7.034,0.1611809,0.1436929,0.0007585,incomplete
+CSI_CK,30,CSI_CK_N,43.208,78.62,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,100.0,100.3794,范围内,0.379,0.1773563,0.167295,0.0016001,incomplete
+CSI_CK,31,CSI_CK_N,43.208,79.1,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,100.0,106.4645,范围内,6.465,0.1823889,0.1768253,0.0030314,incomplete
+CSI_CK,32,CSI_CK_N,43.208,79.58,线身,no overlapping parallel partner,L1,单端,连续,100.0,100.2618,范围内,0.262,0.1994259,0.1910828,0.003617,incomplete
+CSI_CK,33,CSI_CK_N,44.048,81.295,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,82.6156,偏离,-17.384,0.1688518,0.1588626,0.0025857,incomplete
+CSI_CK,34,CSI_CK_N,44.048,81.925,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,92.2505,范围内,-7.749,0.1222682,0.1138786,0.0038811,incomplete
+CSI_CK,35,CSI_CK_N,43.9855,82.0725,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3904,范围内,-8.61,0.1218477,0.113294,0.0017358,incomplete
+CSI_CK,36,CSI_CK_N,44.7355,84.6075,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3904,范围内,-8.61,0.1148488,0.1056643,0.0020438,incomplete
+CSI_CK,37,CSI_CK_N,44.78894,85.26764,线身,no overlapping parallel partner,L6,双导体,连续,100.0,97.2185,范围内,-2.781,0.1268103,0.1170608,0.0035259,incomplete
+CSI_CK,38,CSI_CK_N,44.41394,86.24264,线身,no overlapping parallel partner,L6,双导体,连续,100.0,97.0565,范围内,-2.943,0.1291509,0.1186049,0.0035878,incomplete
+MDI0,3,MDI0_P,72.1025,13.2475,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,94.8732,范围内,-5.127,0.1057709,0.1039916,0.0015723,incomplete
+MDI0,4,MDI0_P,73.1225,12.685,线身,pair separation outside CAM-verified coupling corridor,L1,单端,连续,100.0,104.223,范围内,4.223,0.0648976,0.0648976,0.004648,incomplete
+MDI0,5,MDI0_P,73.9,12.365,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0608151,0.0608151,0.0005675,incomplete
+MDI0,6,MDI0_P,74.22,11.76519,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0751257,0.0751257,0.0005134,incomplete
+MDI0,7,MDI0_P,74.54,11.16538,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0608151,0.0608151,0.0005675,incomplete
+MDI0,8,MDI0_P,75.83,10.84538,线身,pair separation outside CAM-verified coupling corridor,L1,单端,连续,100.0,104.223,范围内,4.223,0.0559494,0.0559494,0.0055037,incomplete
+MDI0,9,MDI0_P,77.12,11.16538,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0608151,0.0608151,0.0005675,incomplete
+MDI0,10,MDI0_P,77.44,11.76519,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0761349,0.0761349,0.0001933,incomplete
+MDI0,11,MDI0_P,77.655,12.26,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0635043,0.0635043,0.0006311,incomplete
+MDI0,12,MDI0_P,78.12349,12.58,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0638852,0.0638852,0.0007556,incomplete
+MDI0,13,MDI0_P,79.52849,12.685,线身,pair separation outside CAM-verified coupling corridor,L1,单端,连续,100.0,104.223,范围内,4.223,0.1341242,0.1341242,0.0033786,incomplete
+MDI0,14,MDI0_N,67.005,18.9,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,92.0598,范围内,-7.94,0.1181928,0.1087093,0.0009573,incomplete
+MDI0,15,MDI0_N,67.1825,18.8775,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,92.501,范围内,-7.499,0.1106518,0.1032911,0.0039455,incomplete
+MDI0,16,MDI0_N,72.14849,14.06,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,100.0285,范围内,0.028,0.1057507,0.1029065,0.0005953,incomplete
+MDI0,17,MDI0_N,72.53349,13.955,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,95.0834,范围内,-4.917,0.0928645,0.0914068,0.0064899,incomplete
+MDI0,18,MDI0_N,74.22,13.955,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.2168,范围内,4.217,0.0559494,0.0559494,0.0059631,incomplete
+MDI0,19,MDI0_N,77.58849,13.955,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.2068,范围内,4.207,0.0559494,0.0559494,0.0059631,incomplete
+MDI0,20,MDI0_N,81.95,13.955,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.1479798,0.1477331,0.0040144,incomplete
+MDI1,2,MDI1_P,74.63375,15.225,线身,pair separation outside CAM-verified coupling corridor,L1,单端,连续,100.0,104.2168,范围内,4.217,0.0559494,0.0559494,0.0059631,incomplete
+MDI1,3,MDI1_P,76.315,15.3475,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0787129,0.0787129,0.0036028,incomplete
+MDI1,4,MDI1_P,76.4375,15.78337,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0896362,0.0896362,6.75e-05,incomplete
+MDI1,5,MDI1_P,76.5075,16.16673,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0831328,0.0831328,0.0003348,incomplete
+MDI1,6,MDI1_P,76.8775,16.23673,线身,pair separation outside CAM-verified coupling corridor,L1,单端,连续,100.0,104.223,范围内,4.223,0.0802905,0.0802905,0.0029704,incomplete
+MDI1,7,MDI1_P,77.2475,16.16673,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0837682,0.0837682,0.0007197,incomplete
+MDI1,8,MDI1_P,77.3175,15.78337,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0894275,0.0894275,0.0003768,incomplete
+MDI1,10,MDI1_P,70.38637,17.77363,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.6306,范围内,4.631,0.1040027,0.1024946,0.0043842,incomplete
+MDI1,11,MDI1_P,70.6975,17.3225,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.285,范围内,4.285,0.0813767,0.0809249,0.0026608,incomplete
+MDI1,12,MDI1_P,71.14863,17.01137,线身,pair separation outside CAM-verified coupling corridor,L1,单端,连续,100.0,104.223,范围内,4.223,0.0721268,0.0721268,0.0037071,incomplete
+MDI1,13,MDI1_P,72.18181,16.11819,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0751074,0.0751074,0.0015205,incomplete
+MDI1,14,MDI1_P,77.3812,15.4063,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0842772,0.0842772,0.0027014,incomplete
+MDI1,15,MDI1_P,77.58686,15.2838,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0677413,0.0677413,0.0019061,incomplete
+MDI1,16,MDI1_P,78.11506,15.225,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.2168,范围内,4.217,0.0703993,0.0703993,0.0038023,incomplete
+MDI1,17,MDI1_P,79.59066,15.225,线身,pair separation outside CAM-verified coupling corridor,L1,单端,连续,100.0,104.2168,范围内,4.217,0.1398763,0.1398763,0.0065226,incomplete
+MDI1,18,MDI1_N,68.8,20.1,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,92.5959,范围内,-7.404,0.1095165,0.103292,0.0029479,incomplete
+MDI1,19,MDI1_N,70.79319,18.30681,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,93.0264,范围内,-6.974,0.1070509,0.1049852,0.0029564,incomplete
+MDI1,20,MDI1_N,70.90431,18.3,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,95.1766,范围内,-4.823,0.1012273,0.0994593,0.0075736,incomplete
+MDI1,21,MDI1_N,72.18181,18.3,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0559494,0.0559494,0.0059631,incomplete
+MDI1,22,MDI1_N,76.385,18.3,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0559508,0.0559508,0.0059635,incomplete
+MDI1,23,MDI1_N,77.38875,18.3,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.063497,0.063497,0.0042331,incomplete
+MDI1,24,MDI1_N,77.9087,18.6087,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.062167,0.062167,0.0003683,incomplete
+MDI1,25,MDI1_N,78.35936,18.9762,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.0868,范围内,4.087,0.0615639,0.0615639,0.0016728,incomplete
+MDI1,26,MDI1_N,81.95,19.035,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.1241585,0.1241585,0.0046724,incomplete
+MDI2,2,MDI2_P,70.0975,20.4025,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,93.7709,范围内,-6.229,0.1067466,0.1007625,0.0141039,incomplete
+MDI2,3,MDI2_P,74.875,20.1825,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.1093939,0.1076597,0.0075535,incomplete
+MDI2,4,MDI2_P,74.9975,19.59324,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.104511,0.104511,0.0029302,incomplete
+MDI2,5,MDI2_P,75.0675,19.05648,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.2098,范围内,4.21,0.0732818,0.0732818,0.002588,incomplete
+MDI2,6,MDI2_P,75.4375,18.98648,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.167,范围内,4.167,0.0707571,0.0707571,0.0031604,incomplete
+MDI2,7,MDI2_P,75.8075,19.05648,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.2098,范围内,4.21,0.0732818,0.0732818,0.002588,incomplete
+MDI2,8,MDI2_P,75.8775,19.59324,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.104511,0.104511,0.0029302,incomplete
+MDI2,9,MDI2_P,76.0,20.1825,线身,pair separation outside CAM-verified coupling corridor,L1,双导体,连续,100.0,103.5873,范围内,3.587,0.0761493,0.0761041,0.0034552,incomplete
+MDI2,11,MDI2_P,71.91125,20.1825,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,94.9008,范围内,-5.099,0.1186938,0.1167163,0.0080946,incomplete
+MDI2,12,MDI2_P,72.03375,20.01627,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.1020934,0.1004601,0.0007147,incomplete
+MDI2,13,MDI2_P,72.07748,19.9288,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0877277,0.0862961,0.0054492,incomplete
+MDI2,15,MDI2_P,72.87002,19.9288,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0877277,0.0862961,0.0054492,incomplete
+MDI2,16,MDI2_P,72.91375,20.01627,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.1020934,0.1004601,0.0007147,incomplete
+MDI2,17,MDI2_P,73.03625,20.1825,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,94.9008,范围内,-5.099,0.1186938,0.1167163,0.0080946,incomplete
+MDI2,19,MDI2_P,76.98002,20.305,线身,pair separation outside CAM-verified coupling corridor,L1,单端,连续,100.0,104.223,范围内,4.223,0.0575489,0.0575489,0.0057146,incomplete
+MDI2,20,MDI2_P,77.8994,20.24315,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0573806,0.0573806,0.0014338,incomplete
+MDI2,21,MDI2_P,78.40125,20.1813,线身,pair separation outside CAM-verified coupling corridor,L1,单端,连续,100.0,104.2324,范围内,4.232,0.0599692,0.0599692,0.0039919,incomplete
+MDI2,22,MDI2_P,78.87341,20.21346,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0622547,0.0622547,0.0036307,incomplete
+MDI2,23,MDI2_P,78.97725,20.27531,宽度变化,no overlapping parallel partner,L1,单端,连续,100.0,99.9438,范围内,-0.056,0.0619927,0.0619927,0.0003567,incomplete
+MDI2,24,MDI2_P,79.86446,20.305,线身,unequal-width pair requires mixed-mode analysis,L1,单端,连续,100.0,83.2924,偏离,-16.708,0.164422,0.164422,0.0036306,incomplete
+MDI2,25,MDI2_N,70.0975,20.9,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,91.3942,范围内,-8.606,0.1141779,0.1078215,0.0095531,incomplete
+MDI2,26,MDI2_N,71.95498,20.9,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,94.0823,范围内,-5.918,0.1022154,0.1003833,0.0073765,incomplete
+MDI2,27,MDI2_N,72.99252,20.9,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,94.0823,范围内,-5.918,0.1022154,0.1003833,0.0073765,incomplete
+MDI2,28,MDI2_N,74.87625,20.9,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,93.8498,范围内,-6.15,0.1043917,0.1027109,0.0068066,incomplete
+MDI2,29,MDI2_N,75.00938,20.90938,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,95.3812,范围内,-4.619,0.1016924,0.1002685,0.0033718,incomplete
+MDI2,30,MDI2_N,75.43969,21.33969,线身,no overlapping parallel partner,L1,单端,连续,100.0,103.0588,范围内,3.059,0.0620827,0.0620827,0.002541,incomplete
+MDI2,31,MDI2_N,75.6873,21.54531,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.2166,范围内,4.217,0.0611515,0.0611515,0.0018527,incomplete
+MDI2,32,MDI2_N,75.94074,21.575,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.2168,范围内,4.217,0.0633889,0.0633889,0.0041434,incomplete
+MDI2,33,MDI2_N,77.8994,21.575,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.21,范围内,4.21,0.0559506,0.0559506,0.0059634,incomplete
+MDI2,34,MDI2_N,78.94509,21.575,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.2234,范围内,4.223,0.0559502,0.0559502,0.0059633,incomplete
+MDI2,35,MDI2_N,81.95,21.575,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.1479798,0.1477331,0.0040144,incomplete
+MDI3,2,MDI3_P,69.35,21.7,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,91.9866,范围内,-8.013,0.1119769,0.104816,0.0035395,incomplete
+MDI3,3,MDI3_P,69.525,21.725,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,91.7719,范围内,-8.228,0.1083546,0.101934,0.001804,incomplete
+MDI3,5,MDI3_P,74.26,22.7225,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.067982,0.067982,0.00439,incomplete
+MDI3,6,MDI3_P,74.3825,22.13324,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.1045646,0.1045646,0.0029264,incomplete
+MDI3,7,MDI3_P,74.4525,21.59648,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.2258,范围内,4.226,0.0733274,0.0733274,0.0025832,incomplete
+MDI3,8,MDI3_P,74.8225,21.52648,线身,pair separation outside CAM-verified coupling corridor,L1,单端,连续,100.0,104.1556,范围内,4.156,0.0708147,0.0708147,0.0031696,incomplete
+MDI3,9,MDI3_P,75.1925,21.59648,线身,no overlapping parallel partner,L1,单端,连续,100.0,103.0588,范围内,3.059,0.0733387,0.0733387,0.0025979,incomplete
+MDI3,10,MDI3_P,75.2625,22.13324,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.1045656,0.1045656,0.002914,incomplete
+MDI3,11,MDI3_P,75.385,22.7225,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.067982,0.067982,0.00439,incomplete
+MDI3,12,MDI3_P,76.45812,22.845,线身,pair separation outside CAM-verified coupling corridor,L1,单端,连续,100.0,104.2168,范围内,4.217,0.0562128,0.0562128,0.0057671,incomplete
+MDI3,13,MDI3_P,77.53125,22.7225,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0633691,0.0633691,0.0004471,incomplete
+MDI3,14,MDI3_P,77.65375,22.53607,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0641089,0.0641089,0.0026251,incomplete
+MDI3,15,MDI3_P,77.71768,22.40822,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.2372,范围内,4.237,0.0668247,0.0668247,0.0003227,incomplete
+MDI3,16,MDI3_P,78.09375,22.34429,线身,pair separation outside CAM-verified coupling corridor,L1,单端,连续,100.0,104.21,范围内,4.21,0.0695414,0.0695414,0.0015607,incomplete
+MDI3,17,MDI3_P,78.46982,22.40822,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.2372,范围内,4.237,0.073132,0.073132,0.0019149,incomplete
+MDI3,18,MDI3_P,78.53375,22.53607,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.2366,范围内,4.237,0.0687734,0.0687734,0.0024269,incomplete
+MDI3,19,MDI3_P,71.01316,22.845,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,94.9876,范围内,-5.012,0.0970633,0.0949805,0.0004564,incomplete
+MDI3,20,MDI3_P,71.57587,22.845,线身,pair separation outside CAM-verified coupling corridor,L1,单端,连续,100.0,104.223,范围内,4.223,0.0694482,0.0691639,0.0018028,incomplete
+MDI3,21,MDI3_P,71.86084,22.75459,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.058706,0.058688,0.005661,incomplete
+MDI3,22,MDI3_P,72.39125,22.66419,线身,pair separation outside CAM-verified coupling corridor,L1,单端,连续,100.0,104.223,范围内,4.223,0.0589889,0.0589889,0.0014106,incomplete
+MDI3,23,MDI3_P,72.92166,22.75459,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0579831,0.0579831,0.0058631,incomplete
+MDI3,24,MDI3_P,73.57478,22.845,线身,pair separation outside CAM-verified coupling corridor,L1,单端,连续,100.0,104.223,范围内,4.223,0.073845,0.073845,0.0041285,incomplete
+MDI3,25,MDI3_P,78.59745,22.6637,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0679751,0.0679751,0.0019121,incomplete
+MDI3,26,MDI3_P,78.80311,22.7862,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.21,范围内,4.21,0.0655675,0.0655675,0.002236,incomplete
+MDI3,27,MDI3_P,79.81253,22.845,线身,unequal-width pair requires mixed-mode analysis,L1,单端,连续,100.0,83.2924,偏离,-16.708,0.1595225,0.1595225,0.0004326,incomplete
+MDI3,28,MDI3_N,70.6962,23.5962,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,94.9788,范围内,-5.021,0.1077804,0.1056794,0.0047438,incomplete
+MDI3,29,MDI3_N,71.23936,24.0562,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0634071,0.0634071,0.0019933,incomplete
+MDI3,30,MDI3_N,71.86084,24.115,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0579763,0.0579763,0.0039651,incomplete
+MDI3,31,MDI3_N,72.92166,24.115,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0559494,0.0559494,0.0059631,incomplete
+MDI3,32,MDI3_N,74.33,24.115,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0559494,0.0559494,0.0059631,incomplete
+MDI3,33,MDI3_N,75.315,24.115,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0559494,0.0559494,0.0059631,incomplete
+MDI3,34,MDI3_N,77.59518,24.115,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0559494,0.0559494,0.0059631,incomplete
+MDI3,35,MDI3_N,78.67548,24.115,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.0559494,0.0559494,0.0059631,incomplete
+MDI3,36,MDI3_N,81.95,24.115,线身,no overlapping parallel partner,L1,单端,连续,100.0,104.223,范围内,4.223,0.1479796,0.1477329,0.0040144,incomplete
+USB,1,USB_P,70.68255103999999,80.09983471999999,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2064933,0.1903061,0.0035481,incomplete
+USB,2,USB_N,71.54671491999999,80.63989459999999,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2213431,0.2013491,0.0024371,incomplete
+USB,3,USB_P,71.67277,80.12492,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,90.0,116.2293,偏离,29.144,0.2396932,0.2199694,0.002985,incomplete
+USB,4,USB_P,64.038,79.09,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,85.9923,范围内,-4.453,0.1194898,0.1121306,0.0076872,incomplete
+USB,6,USB_P,66.79501,79.189,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,84.5625,范围内,-6.042,0.1309343,0.1230883,0.0085612,incomplete
+USB,8,USB_P,67.43299,79.189,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,84.5625,范围内,-6.042,0.1309343,0.1230883,0.0085612,incomplete
+USB,11,USB_P,63.088,77.98,焊盘或孔区,no overlapping parallel partner,L1,双导体,连续,90.0,88.8778,范围内,-1.247,0.1402057,0.1303074,0.0005868,incomplete
+USB,12,USB_P,63.179,78.285,线身,no overlapping parallel partner,L1,双导体,连续,90.0,90.2831,范围内,0.315,0.133834,0.1250893,0.002594,incomplete
+USB,13,USB_P,63.505,78.765,线身,no overlapping parallel partner,L1,双导体,连续,90.0,89.5048,范围内,-0.55,0.1136143,0.106947,0.0003181,incomplete
+USB,14,USB_P,63.834,79.045,线身,no overlapping parallel partner,L1,双导体,连续,90.0,89.5828,范围内,-0.464,0.1190266,0.1113703,0.0039651,incomplete
+USB,15,USB_P,70.3965,79.32,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,92.0498,范围内,2.278,0.1830954,0.1763652,0.0008203,incomplete
+USB,16,USB_P,70.51969,79.62689,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,88.9769,范围内,-1.137,0.2068248,0.1908929,0.0035114,incomplete
+USB,17,USB_P,70.59841,79.85507,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,90.0,110.2076,偏离,22.453,0.2065579,0.1926369,0.0041814,incomplete
+USB,18,USB_P,70.6665,80.05309,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,90.0,105.676,偏离,17.418,0.2062247,0.1910968,0.0028358,incomplete
+USB,19,USB_N,66.79501,78.64,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,82.4356,范围内,-8.405,0.1217776,0.1153494,0.0096823,incomplete
+USB,20,USB_N,67.43299,78.64,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,82.4356,范围内,-8.405,0.1217776,0.1153494,0.0096823,incomplete
+USB,21,USB_N,70.725,78.64,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,90.0,122.4805,偏离,36.089,0.1079674,0.1048591,0.0063827,incomplete
+USB,22,USB_N,71.35,78.84,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,90.0,94.5478,范围内,5.053,0.0819517,0.081307,0.0026917,incomplete
+USB,23,USB_N,72.10486,80.64495,线身,no overlapping parallel partner,L6,双导体,连续,90.0,90.1196,范围内,0.133,0.192998,0.1802887,0.0011674,incomplete
+USB,24,USB_N,63.669,78.13,线身,no overlapping parallel partner,L1,双导体,连续,90.0,90.2786,范围内,0.31,0.1612387,0.150347,0.0037314,incomplete
+USB,25,USB_N,63.89,78.47,线身,no overlapping parallel partner,L1,双导体,连续,90.0,89.5622,范围内,-0.486,0.1645153,0.152967,0.0054586,incomplete
+USB,26,USB_N,64.089,78.62,线身,no overlapping parallel partner,L1,双导体,连续,90.0,89.1957,范围内,-0.894,0.153197,0.1423609,0.0032389,incomplete
+USB,27,USB_N,71.55,79.6125,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,88.8344,范围内,-1.295,0.2129201,0.1935076,0.0040644,incomplete
+USB,28,USB_N,71.54836,80.41245,焊盘或孔区,no overlapping parallel partner,L1,单端,局部避空,90.0,125.2164,偏离,39.129,0.2384879,0.2187642,0.0005493,incomplete
+CAM_D0,1,CAM_D0_P,49.53481583999999,74.15678844,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.1906404,0.1799585,0.0036592,incomplete
+CAM_D0,2,CAM_D0_N,49.563002219999994,75.38703998,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.1838978,0.1751247,0.0041233,incomplete
+CAM_D0,3,CAM_D0_P,50.1166,75.88496,线身,no overlapping parallel partner,L1,双导体,连续,100.0,100.0173,范围内,0.017,0.1666128,0.1471083,0.0031733,incomplete
+CAM_D0,4,CAM_D0_P,49.84,74.46336,焊盘或孔区,no overlapping parallel partner,L1,单端,局部避空,100.0,108.5882,范围内,8.588,0.2290298,0.2155973,0.0015878,incomplete
+CAM_D0,6,CAM_D0_P,49.528,73.59,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,88.2517,偏离,-11.748,0.1780212,0.1640979,0.00414,incomplete
+CAM_D0,7,CAM_D0_P,49.528,73.83,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,101.7902,范围内,1.79,0.1933391,0.1808067,0.0044384,incomplete
+CAM_D0,8,CAM_D0_P,49.53141,74.07339,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,85.7775,偏离,-14.222,0.1943134,0.1827949,0.0051717,incomplete
+CAM_D0,12,CAM_D0_P,49.345,63.572,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.2964,范围内,-8.704,0.1169426,0.103149,0.0060452,incomplete
+CAM_D0,13,CAM_D0_P,49.235,63.665,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.5276,范围内,-8.472,0.1231194,0.1064703,0.0027528,incomplete
+CAM_D0,15,CAM_D0_P,45.93,66.97,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3599,范围内,-8.64,0.12252,0.1064689,0.002472,incomplete
+CAM_D0,17,CAM_D0_P,45.82,68.0375,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.7134,范围内,-8.287,0.1107986,0.1030349,0.0003923,incomplete
+CAM_D0,18,CAM_D0_P,45.88875,68.18875,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.754,范围内,-8.246,0.108908,0.101984,0.0011782,incomplete
+CAM_D0,20,CAM_D0_N,49.948,71.7355,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,92.3911,范围内,-7.609,0.1184778,0.1089174,0.0042755,incomplete
+CAM_D0,21,CAM_D0_N,49.9055,75.00352,线身,no overlapping parallel partner,L6,单端,连续,100.0,104.2428,范围内,4.243,0.2281968,0.2174607,0.000134,incomplete
+CAM_D0,22,CAM_D0_N,49.5755,76.19352,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,100.3992,范围内,0.399,0.1498338,0.124624,0.0030884,incomplete
+CAM_D0,23,CAM_D0_N,50.00213,73.71027,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,104.8555,范围内,4.856,0.1827911,0.1702119,0.0017755,incomplete
+CAM_D0,24,CAM_D0_N,50.098,74.065,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,102.0317,范围内,2.032,0.1850403,0.1733537,0.0030888,incomplete
+CAM_D0,25,CAM_D0_N,50.19387,74.41973,线身,no overlapping parallel partner,L6,单端,连续,100.0,104.2796,范围内,4.28,0.207224,0.1937793,0.0005035,incomplete
+CAM_D0,26,CAM_D0_N,52.4,62.12,焊盘或孔区,no overlapping parallel partner,L6,双导体,连续,100.0,91.8877,范围内,-8.112,0.1198003,0.1059622,0.0054057,incomplete
+CAM_D0,27,CAM_D0_N,52.324,62.244,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,78.5146,偏离,-21.485,0.1284062,0.1134284,0.0011949,incomplete
+CAM_D0,28,CAM_D0_N,50.669,63.899,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3058,范围内,-8.694,0.1196047,0.1068965,0.0056795,incomplete
+CAM_D0,29,CAM_D0_N,50.545,63.978,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3451,范围内,-8.655,0.1154046,0.1043344,0.0025703,incomplete
+CAM_D0,30,CAM_D0_N,49.88925,71.58425,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,92.688,范围内,-7.312,0.1142422,0.1058688,0.0004279,incomplete
+CAM_D1,1,CAM_D1_P,51.064789919999996,74.17681126,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.1967546,0.1853328,0.0048696,incomplete
+CAM_D1,2,CAM_D1_N,51.07728925999999,75.37190666,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.1895509,0.1797621,0.00522,incomplete
+CAM_D1,3,CAM_D1_P,51.61661,75.88496,线身,no overlapping parallel partner,L1,双导体,连续,100.0,99.8404,范围内,-0.16,0.1668712,0.1468056,0.0031704,incomplete
+CAM_D1,4,CAM_D1_P,51.355,74.47337,焊盘或孔区,no overlapping parallel partner,L1,单端,局部避空,100.0,100.1606,范围内,0.161,0.2350812,0.2196158,0.0017275,incomplete
+CAM_D1,5,CAM_D1_P,51.028,72.519,线身,unequal-width pair requires mixed-mode analysis,L6,双导体,连续,100.0,98.5814,范围内,-1.419,0.1168569,0.1073766,0.0049451,incomplete
+CAM_D1,6,CAM_D1_P,51.028,73.59,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,89.8956,偏离,-10.104,0.1769339,0.1619547,0.0038332,incomplete
+CAM_D1,7,CAM_D1_P,51.028,73.83,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,103.6177,范围内,3.618,0.1955332,0.181967,0.0028059,incomplete
+CAM_D1,8,CAM_D1_P,51.04639,74.08341,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,87.3073,偏离,-12.693,0.1954594,0.183627,0.0029477,incomplete
+CAM_D1,12,CAM_D1_P,49.525,64.272,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,90.4949,范围内,-9.505,0.1177052,0.1040259,0.0062046,incomplete
+CAM_D1,13,CAM_D1_P,49.415,64.365,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,90.9381,范围内,-9.062,0.12403,0.1075136,0.0030225,incomplete
+CAM_D1,15,CAM_D1_P,47.03,66.75,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.9801,范围内,-8.02,0.1313046,0.1149532,0.0031133,incomplete
+CAM_D1,17,CAM_D1_P,46.92,67.3375,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,92.5755,范围内,-7.424,0.1225137,0.1099303,0.0027967,incomplete
+CAM_D1,18,CAM_D1_P,46.98875,67.48875,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,92.948,范围内,-7.052,0.118176,0.1087463,7.44e-05,incomplete
+CAM_D1,20,CAM_D1_N,51.448,71.4355,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.5212,范围内,-8.479,0.1184778,0.1089174,0.0042755,incomplete
+CAM_D1,21,CAM_D1_N,51.41264,74.99595,线身,no overlapping parallel partner,L6,单端,连续,100.0,104.2684,范围内,4.268,0.2354231,0.2221362,0.0005487,incomplete
+CAM_D1,22,CAM_D1_N,51.08264,76.18595,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,100.3971,范围内,0.397,0.1503529,0.1245482,0.0025654,incomplete
+CAM_D1,23,CAM_D1_N,51.50215,73.71027,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,108.9134,范围内,8.913,0.1879159,0.173743,0.0005228,incomplete
+CAM_D1,24,CAM_D1_N,51.59802,74.06499,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,102.4263,范围内,2.426,0.1928189,0.1801604,0.0049983,incomplete
+CAM_D1,25,CAM_D1_N,51.69387,74.41973,线身,no overlapping parallel partner,L6,单端,连续,100.0,104.4048,范围内,4.405,0.2134968,0.198017,0.0009268,incomplete
+CAM_D1,26,CAM_D1_N,53.2,62.2,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.4004,范围内,-8.6,0.1248434,0.1105154,0.0045917,incomplete
+CAM_D1,27,CAM_D1_N,53.124,62.324,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,84.941,偏离,-15.059,0.1292478,0.1143949,0.0019973,incomplete
+CAM_D1,28,CAM_D1_N,50.849,64.599,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,90.9886,范围内,-9.011,0.1203599,0.1077848,0.0057242,incomplete
+CAM_D1,29,CAM_D1_N,50.725,64.678,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,90.8392,范围内,-9.161,0.1161366,0.1052005,0.0026087,incomplete
+CAM_D1,30,CAM_D1_N,51.38925,71.28425,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,92.6877,范围内,-7.312,0.1142422,0.1058688,0.0004279,incomplete
+CAM_D2,1,CAM_D2_P,57.12487686,74.47419699999999,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.211923,0.1991454,0.0041075,incomplete
+CAM_D2,2,CAM_D2_N,57.05463824,75.69408026,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.1861789,0.1701621,0.0040177,incomplete
+CAM_D2,3,CAM_D2_P,57.618,76.02,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,123.2935,偏离,23.293,0.1678913,0.1451524,0.0048234,incomplete
+CAM_D2,4,CAM_D2_P,57.38644,74.7571,焊盘或孔区,no overlapping parallel partner,L1,单端,局部避空,100.0,102.8788,范围内,2.879,0.2401424,0.226075,0.0020863,incomplete
+CAM_D2,5,CAM_D2_P,57.07644,74.2011,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,104.9232,范围内,4.923,0.2167928,0.2014588,0.0006917,incomplete
+CAM_D2,8,CAM_D2_P,50.28,66.46,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,92.9477,范围内,-7.052,0.1319558,0.1160011,0.0011384,incomplete
+CAM_D2,10,CAM_D2_P,50.16,66.9875,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,94.0158,范围内,-5.984,0.1209668,0.1093097,0.0038092,incomplete
+CAM_D2,11,CAM_D2_P,53.594,70.494,线身,no overlapping parallel partner,L6,双导体,连续,100.0,98.2852,范围内,-1.715,0.1326161,0.1219662,5.86e-05,incomplete
+CAM_D2,12,CAM_D2_N,57.36482,75.34204,焊盘或孔区,no overlapping parallel partner,L6,单端,连续,100.0,103.847,范围内,3.847,0.2322594,0.2176668,0.0007988,incomplete
+CAM_D2,13,CAM_D2_N,57.07132,76.34704,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,100.3963,范围内,0.396,0.1504077,0.1235339,0.0041953,incomplete
+CAM_D2,14,CAM_D2_N,57.63976,74.12617,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,103.7987,范围内,3.799,0.1954249,0.1806151,0.0021587,incomplete
+CAM_D2,15,CAM_D2_N,57.6615,74.4665,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,102.4628,范围内,2.463,0.1995357,0.1870057,0.0013809,incomplete
+CAM_D2,16,CAM_D2_N,57.67031,74.80822,线身,no overlapping parallel partner,L6,单端,连续,100.0,105.0274,范围内,5.027,0.2248724,0.2101654,0.0026485,incomplete
+CAM_D2,17,CAM_D2_N,54.8,62.36,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.0978,范围内,-8.902,0.1295133,0.1116595,0.0060146,incomplete
+CAM_D2,18,CAM_D2_N,54.71,62.47,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.0249,范围内,-8.975,0.1310491,0.1127382,6.82e-05,incomplete
+CAM_D2,19,CAM_D2_N,50.62,66.57,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,92.1572,范围内,-7.843,0.149821,0.1312102,0.0006084,incomplete
+CAM_D2,20,CAM_D2_N,54.12107,70.4304,线身,no overlapping parallel partner,L6,双导体,连续,100.0,98.2586,范围内,-1.741,0.1280702,0.1181583,0.0049179,incomplete
+CAM_D3,1,CAM_D3_P,58.1788778,73.97980378,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2467751,0.193514,0.0078641,incomplete
+CAM_D3,2,CAM_D3_N,58.702994100000005,73.45535728,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2159874,0.1640353,0.0063268,incomplete
+CAM_D3,3,CAM_D3_P,57.29845,73.93213,线身,no overlapping parallel partner,L1,双导体,局部避空,100.0,99.5228,范围内,-0.477,0.179127,0.1678669,0.000453,incomplete
+CAM_D3,4,CAM_D3_P,56.24384,74.06729,线身,no overlapping parallel partner,L1,双导体,连续,100.0,100.3716,范围内,0.372,0.1406769,0.1329479,0.0026118,incomplete
+CAM_D3,5,CAM_D3_P,56.07884,75.62506,线身,no overlapping parallel partner,L1,双导体,连续,100.0,98.9303,范围内,-1.07,0.1205526,0.1140865,0.0047241,incomplete
+CAM_D3,6,CAM_D3_P,55.2,62.05,焊盘或孔区,no overlapping parallel partner,L6,双导体,连续,100.0,98.5306,范围内,-1.469,0.1277057,0.1115932,0.0009902,incomplete
+CAM_D3,7,CAM_D3_P,53.85,63.77,线身,no overlapping parallel partner,L6,双导体,连续,100.0,92.5927,范围内,-7.407,0.1339828,0.1179592,0.0001575,incomplete
+CAM_D3,8,CAM_D3_P,52.5,66.685,线身,no overlapping parallel partner,L6,单端,连续,100.0,106.2658,范围内,6.266,0.0559494,0.0559494,0.0059631,incomplete
+CAM_D3,9,CAM_D3_P,55.33944,71.1149,线身,no overlapping parallel partner,L6,双导体,连续,100.0,101.7639,范围内,1.764,0.1114723,0.1099041,0.0009725,incomplete
+CAM_D3,10,CAM_D3_N,57.38649,73.47243,线身,no overlapping parallel partner,L1,双导体,连续,100.0,99.358,范围内,-0.642,0.2151279,0.2015828,0.0029063,incomplete
+CAM_D3,11,CAM_D3_N,55.829,73.73075,线身,no overlapping parallel partner,L1,双导体,连续,100.0,100.356,范围内,0.356,0.1014447,0.0959105,0.0062656,incomplete
+CAM_D3,12,CAM_D3_N,55.588,75.486,线身,no overlapping parallel partner,L1,双导体,连续,100.0,99.3418,范围内,-0.658,0.1205629,0.1136747,0.0061703,incomplete
+CAM_D3,13,CAM_D3_N,55.59529,62.06535,焊盘或孔区,no overlapping parallel partner,L6,双导体,连续,100.0,98.5388,范围内,-1.461,0.1296301,0.1117014,0.0059744,incomplete
+CAM_D3,14,CAM_D3_N,54.80482,63.24489,线身,no overlapping parallel partner,L6,双导体,连续,100.0,92.2803,范围内,-7.72,0.1384648,0.1161726,0.0059904,incomplete
+CAM_D3,15,CAM_D3_N,54.01953,66.43954,线身,no overlapping parallel partner,L6,单端,连续,100.0,106.262,范围内,6.262,0.0560633,0.0560633,0.00601,incomplete
+CAM_D3,16,CAM_D3_N,56.3615,71.14768,线身,no overlapping parallel partner,L6,双导体,连续,100.0,101.8123,范围内,1.812,0.1104089,0.1089389,0.0018214,incomplete
+CAM_CK,1,CAM_CK_P,52.550738179999996,74.15472088,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.1969525,0.1843583,0.0014862,incomplete
+CAM_CK,2,CAM_CK_N,52.58814475999999,75.38781467999999,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.1886467,0.1780963,0.0035939,incomplete
+CAM_CK,3,CAM_CK_P,53.118,75.885,线身,no overlapping parallel partner,L1,双导体,连续,100.0,100.2203,范围内,0.22,0.1673369,0.1470024,0.0027001,incomplete
+CAM_CK,4,CAM_CK_P,52.84937,74.46236,焊盘或孔区,no overlapping parallel partner,L1,单端,局部避空,100.0,98.011,范围内,-1.989,0.2343875,0.2191276,0.0021071,incomplete
+CAM_CK,5,CAM_CK_P,52.528,72.449,线身,no overlapping parallel partner,L6,双导体,连续,100.0,97.2698,范围内,-2.73,0.113601,0.1042422,0.0060299,incomplete
+CAM_CK,6,CAM_CK_P,52.528,73.83,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,100.0247,范围内,0.025,0.1954242,0.181544,0.0042485,incomplete
+CAM_CK,7,CAM_CK_P,52.53937,74.07236,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,86.2728,偏离,-13.727,0.1970599,0.1843312,0.0023537,incomplete
+CAM_CK,11,CAM_CK_P,49.705,64.972,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,90.7141,范围内,-9.286,0.1172348,0.1034422,0.0061886,incomplete
+CAM_CK,12,CAM_CK_P,49.595,65.065,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.2507,范围内,-8.749,0.1236341,0.1070108,0.0031771,incomplete
+CAM_CK,14,CAM_CK_P,48.23,66.43,线身,no overlapping parallel partner,L6,单端,连续,100.0,104.2766,范围内,4.277,0.1321295,0.1157503,0.0030566,incomplete
+CAM_CK,16,CAM_CK_P,48.1,66.7375,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,94.151,范围内,-5.849,0.1196213,0.1055533,0.007233,incomplete
+CAM_CK,17,CAM_CK_P,50.314,69.014,线身,no overlapping parallel partner,L6,双导体,连续,100.0,99.9545,范围内,-0.046,0.1304241,0.1213552,0.0023414,incomplete
+CAM_CK,18,CAM_CK_N,52.94118,72.27647,线身,no overlapping parallel partner,L6,双导体,连续,100.0,97.3049,范围内,-2.695,0.1167998,0.1073162,0.004927,incomplete
+CAM_CK,19,CAM_CK_N,52.91807,75.00391,线身,no overlapping parallel partner,L6,单端,连续,100.0,104.122,范围内,4.122,0.2319166,0.2192883,0.0028668,incomplete
+CAM_CK,20,CAM_CK_N,52.58807,76.19391,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,100.3942,范围内,0.394,0.1509097,0.1241671,0.0030834,incomplete
+CAM_CK,21,CAM_CK_N,52.99489,73.71055,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,103.7637,范围内,3.764,0.1905639,0.1762146,0.0024517,incomplete
+CAM_CK,22,CAM_CK_N,53.09596,74.06555,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,102.3976,范围内,2.398,0.192587,0.179556,0.0024945,incomplete
+CAM_CK,23,CAM_CK_N,53.19297,74.41997,线身,no overlapping parallel partner,L6,单端,连续,100.0,104.486,范围内,4.486,0.2125808,0.1967787,0.0019931,incomplete
+CAM_CK,24,CAM_CK_N,54.0,62.28,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.4004,范围内,-8.6,0.1269519,0.1122195,0.003472,incomplete
+CAM_CK,25,CAM_CK_N,53.924,62.404,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,85.2148,偏离,-14.785,0.1279243,0.1132476,0.0024102,incomplete
+CAM_CK,26,CAM_CK_N,51.029,65.299,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.3055,范围内,-8.695,0.1197772,0.1071426,0.0057693,incomplete
+CAM_CK,27,CAM_CK_N,50.905,65.378,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.5345,范围内,-8.466,0.1154833,0.1044814,0.002584,incomplete
+CAM_CK,28,CAM_CK_N,48.58,66.54,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,92.5988,范围内,-7.401,0.1514029,0.1349489,0.0088072,incomplete
+CAM_CK,29,CAM_CK_N,50.76328,68.859,线身,no overlapping parallel partner,L6,双导体,连续,100.0,99.9531,范围内,-0.047,0.1304242,0.1213552,0.0023414,incomplete
+TXA,1,TXA_P,85.74052,58.28285,线身,no overlapping parallel partner,L1,双导体,局部避空,100.0,99.3867,范围内,-0.613,0.1304266,0.1200359,0.0012417,incomplete
+TXA,2,TXA_P,87.20236,57.58782,线身,no overlapping parallel partner,L1,双导体,局部避空,100.0,92.1876,范围内,-7.812,0.1428659,0.1196034,0.0021791,incomplete
+TXA,3,TXA_P,88.28184,56.80497,焊盘或孔区,no overlapping parallel partner,L1,双导体,连续,100.0,62.0266,偏离,-37.973,0.1378924,0.118095,0.0004139,incomplete
+TXA,4,TXA_N,85.78539,58.7354,线身,no overlapping parallel partner,L1,双导体,局部避空,100.0,100.2387,范围内,0.239,0.1295916,0.1194593,0.0013572,incomplete
+TXA,5,TXA_N,87.27035,57.97136,线身,no overlapping parallel partner,L1,双导体,连续,100.0,90.7226,范围内,-9.277,0.1432186,0.1204197,0.0015088,incomplete
+TXA,6,TXA_N,88.30495,57.23596,焊盘或孔区,no overlapping parallel partner,L1,双导体,连续,100.0,62.1642,偏离,-37.836,0.143286,0.1256184,0.0072358,incomplete
+TXB,1,TXB_P,85.96747856,59.23917286,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2874137,0.2058541,0.0065698,incomplete
+TXB,2,TXB_P,89.49137549999999,61.25563313999999,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2694848,0.1949887,0.0056731,incomplete
+TXB,3,TXB_N,86.62148791999999,59.23762092,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2634645,0.1850575,0.0051767,incomplete
+TXB,4,TXB_N,89.33707557999999,60.62008449999999,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2801688,0.2046013,0.0068471,incomplete
+TXB,5,TXB_P,85.50874,59.24459,焊盘或孔区,no overlapping parallel partner,L1,双导体,连续,100.0,93.1854,范围内,-6.815,0.2371981,0.1739878,0.0012007,incomplete
+TXB,6,TXB_P,89.89069,61.12782,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,128.5505,偏离,28.55,0.2673139,0.1911126,0.0045052,incomplete
+TXB,7,TXB_P,86.34142,59.76082,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,107.7429,范围内,7.743,0.3021876,0.2114083,0.0051298,incomplete
+TXB,8,TXB_P,87.54838,60.35548,线身,no overlapping parallel partner,L6,双导体,局部避空,100.0,85.1178,偏离,-14.882,0.1483325,0.124852,0.0003433,incomplete
+TXB,9,TXB_P,88.69919,60.81222,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,113.9311,偏离,13.931,0.2518457,0.1660579,0.0004679,incomplete
+TXB,10,TXB_P,89.25418,61.22578,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,152.8284,偏离,52.828,0.2638689,0.1901669,0.0061308,incomplete
+TXB,11,TXB_N,85.31873,59.77541,焊盘或孔区,no overlapping parallel partner,L1,双导体,连续,100.0,80.4257,偏离,-19.574,0.1533654,0.1407028,0.0013058,incomplete
+TXB,12,TXB_N,85.70814,59.82358,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,100.0,121.6336,偏离,21.634,0.2636914,0.1713412,0.003031,incomplete
+TXB,13,TXB_N,85.97838,59.83612,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,100.0,126.9198,偏离,26.92,0.2787248,0.183382,0.006002,incomplete
+TXB,14,TXB_N,86.37471,59.53176,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,136.836,偏离,36.836,0.3095213,0.2240473,0.0040729,incomplete
+TXB,15,TXB_N,89.81354,60.56004,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,100.0,103.9934,范围内,3.993,0.2660609,0.1911534,0.0018199,incomplete
+TXB,16,TXB_N,86.75787,59.60675,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,100.3827,范围内,0.383,0.2917111,0.201966,0.0004356,incomplete
+TXB,17,TXB_N,87.69755,60.05003,线身,no overlapping parallel partner,L6,双导体,局部避空,100.0,86.8443,偏离,-13.156,0.1592762,0.1367329,0.0001296,incomplete
+TXB,18,TXB_N,88.79257,60.28645,线身,no overlapping parallel partner,L6,双导体,连续,100.0,86.4762,偏离,-13.524,0.2314963,0.1422036,0.0010167,incomplete
+TXB,19,TXB_N,89.21068,60.5344,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,111.617,偏离,11.617,0.2712481,0.1939788,0.0060904,incomplete
+RXA,1,RXA_P,86.68248856,61.38234866,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.3058772,0.2174314,0.0074409,incomplete
+RXA,2,RXA_P,87.47352837999999,61.46273966,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2886112,0.2061343,0.0055693,incomplete
+RXA,3,RXA_N,85.8710627,61.3954449,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2574441,0.2045237,0.0070597,incomplete
+RXA,4,RXA_N,87.7628547,60.87620794,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2778155,0.1979614,0.005638,incomplete
+RXA,5,RXA_P,85.61963,60.80323,线身,no overlapping parallel partner,L1,双导体,局部避空,100.0,105.0493,范围内,5.049,0.2292802,0.1733209,0.0031212,incomplete
+RXA,6,RXA_P,86.43587,61.1194,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,144.1949,偏离,44.195,0.2691523,0.2159377,0.0037398,incomplete
+RXA,7,RXA_P,88.03176,61.35637,线身,no overlapping parallel partner,L1,双导体,局部避空,100.0,104.5648,范围内,4.565,0.2801721,0.2006672,0.0059477,incomplete
+RXA,8,RXA_P,87.07801,61.42254,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,104.7332,范围内,4.733,0.2970897,0.2060186,0.0054242,incomplete
+RXA,9,RXA_N,85.46053,61.32272,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,97.5917,范围内,-2.408,0.1860375,0.170592,0.0050272,incomplete
+RXA,10,RXA_N,88.17643,60.8131,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,96.0412,范围内,-3.959,0.248112,0.1673353,0.0015591,incomplete
+RXA,11,RXA_N,86.22751,61.08604,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,110.8916,偏离,10.892,0.2649165,0.2127222,0.0015554,incomplete
+RXA,12,RXA_N,87.17341,60.82642,线身,no overlapping parallel partner,L6,双导体,局部避空,100.0,105.0609,范围内,5.061,0.2773347,0.1873663,0.0003466,incomplete
+RXB,1,RXB_P,85.79127622,56.58933818,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2719812,0.2017276,0.0062999,incomplete
+RXB,2,RXB_P,89.29300912,56.24391596,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2571355,0.1837209,0.0043596,incomplete
+RXB,3,RXB_N,86.12317802,57.15287274,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2520858,0.1829054,0.0075649,incomplete
+RXB,4,RXB_N,89.58798948,56.85863914,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2720999,0.1957206,0.0065216,incomplete
+RXB,5,RXB_P,85.42064,56.66967,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,111.2546,偏离,11.255,0.2452597,0.1742982,0.0009552,incomplete
+RXB,6,RXB_P,89.7915,56.37196,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,100.0,110.4562,偏离,10.456,0.2745588,0.195846,0.0063912,incomplete
+RXB,7,RXB_P,86.04885,56.3624,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,113.3021,偏离,13.302,0.2535194,0.1827734,0.003679,incomplete
+RXB,8,RXB_P,87.68736,56.14656,线身,no overlapping parallel partner,L6,双导体,连续,100.0,86.2247,偏离,-13.775,0.1277619,0.1194499,0.0046373,incomplete
+RXB,9,RXB_P,89.18066,56.20078,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,99.6241,范围内,-0.376,0.2511914,0.1778963,0.0009746,incomplete
+RXB,10,RXB_N,85.58659,57.20144,线身,no overlapping parallel partner,L1,双导体,局部避空,100.0,117.0869,偏离,17.087,0.2474897,0.1761056,0.0052509,incomplete
+RXB,11,RXB_N,89.939,56.92932,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,78.286,偏离,-21.714,0.240617,0.1627812,0.003137,incomplete
+RXB,12,RXB_N,86.52142,56.8575,线身,no overlapping parallel partner,L6,双导体,局部避空,100.0,103.893,范围内,3.893,0.2604681,0.1870926,0.0011081,incomplete
+RXB,13,RXB_N,87.92463,56.63146,线身,no overlapping parallel partner,L6,双导体,连续,100.0,86.6796,偏离,-13.32,0.1260284,0.1182422,0.0031643,incomplete
+RXB,14,RXB_N,89.25879,56.77972,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,139.2069,偏离,39.207,0.2668844,0.1940824,0.0053089,incomplete
+DP0,2,DP0_P,74.425,59.3135,线身,no overlapping parallel partner,L1,双导体,连续,100.0,97.3427,范围内,-2.657,0.1261743,0.1141588,0.0004189,incomplete
+DP0,3,DP0_P,75.035,59.027,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,94.4526,范围内,-5.547,0.1204031,0.1079957,0.0001668,incomplete
+DP0,5,DP0_P,78.24,58.9385,线身,no overlapping parallel partner,L1,双导体,连续,100.0,97.2794,范围内,-2.721,0.114007,0.1060449,0.0048161,incomplete
+DP0,6,DP0_P,78.93,58.85,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,98.5532,范围内,-1.447,0.109322,0.1055036,0.0050867,incomplete
+DP0,8,DP0_P,80.955,59.05,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,100.106,范围内,0.106,0.1170828,0.1131933,0.0067591,incomplete
+DP0,10,DP0_N,74.005,60.0,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,94.0098,范围内,-5.99,0.1260684,0.1139947,0.0007717,incomplete
+DP0,11,DP0_N,74.615,59.683,线身,no overlapping parallel partner,L1,双导体,连续,100.0,97.317,范围内,-2.683,0.1247212,0.1128467,0.0008966,incomplete
+DP0,12,DP0_N,78.165,59.366,线身,no overlapping parallel partner,L1,双导体,连续,100.0,96.2502,范围内,-3.75,0.1170176,0.1078719,0.0035956,incomplete
+DP0,13,DP0_N,78.855,59.558,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,98.9327,范围内,-1.067,0.10821,0.1043757,0.0006399,incomplete
+DP0,14,DP0_N,80.955,59.75,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,99.5912,范围内,-0.409,0.1207092,0.1159977,0.004077,incomplete
+DP1,2,DP1_P,76.925,60.8,线身,no overlapping parallel partner,L1,双导体,连续,100.0,95.5076,范围内,-4.492,0.1159108,0.1060602,0.0038347,incomplete
+DP1,3,DP1_P,77.705,61.07,线身,no overlapping parallel partner,L1,双导体,连续,100.0,97.0588,范围内,-2.941,0.1192077,0.1091397,0.0024396,incomplete
+DP1,5,DP1_P,80.955,61.045,线身,no overlapping parallel partner,L1,双导体,连续,100.0,97.4448,范围内,-2.555,0.1349735,0.124298,0.0023396,incomplete
+DP1,6,DP1_P,81.34,60.75,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,94.0557,范围内,-5.944,0.1167447,0.1076875,0.0005514,incomplete
+DP1,8,DP1_N,77.64,61.48,线身,no overlapping parallel partner,L1,双导体,连续,100.0,97.0902,范围内,-2.91,0.1169951,0.1072305,0.0006737,incomplete
+DP1,9,DP1_N,78.42,61.76,线身,no overlapping parallel partner,L1,双导体,连续,100.0,96.5514,范围内,-3.449,0.1180948,0.1084044,0.002382,incomplete
+DP1,10,DP1_N,80.67,61.76,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,93.4112,范围内,-6.589,0.1209324,0.1107629,0.0034589,incomplete
+DP1,11,DP1_N,81.055,61.505,线身,no overlapping parallel partner,L1,双导体,连续,100.0,97.5874,范围内,-2.413,0.1312636,0.1217497,0.0041153,incomplete
+TMC,1,TMC_N,62.00240076,61.069842300000005,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.1957399,0.1863055,0.004201,incomplete
+TMC,2,TMC_P,61.00780533999999,60.39333616,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2177935,0.2059095,0.0063971,incomplete
+TMC,4,TMC_P,59.94,60.2,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.7734,范围内,-8.227,0.1440299,0.1355933,0.0015027,incomplete
+TMC,5,TMC_P,60.075,60.265,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.5357,范围内,-8.464,0.1606363,0.1511188,0.0004369,incomplete
+TMC,7,TMC_P,61.58238,60.63896,线身,no overlapping parallel partner,L1,单端,连续,100.0,103.479,范围内,3.479,0.2376431,0.2264829,0.0044728,incomplete
+TMC,8,TMC_P,62.09,60.3525,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,95.2027,范围内,-4.797,0.1830795,0.1738954,0.0035279,incomplete
+TMC,9,TMC_P,62.98,60.11,线身,no overlapping parallel partner,L1,双导体,连续,100.0,103.0494,范围内,3.049,0.1086118,0.106999,0.0007985,incomplete
+TMC,11,TMC_P,63.93125,60.0,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,92.8237,范围内,-7.176,0.1003823,0.0953347,0.0057105,incomplete
+TMC,13,TMC_P,60.37,60.39,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,74.5328,偏离,-25.467,0.178247,0.1703694,0.004272,incomplete
+TMC,14,TMC_P,60.7,60.39,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,102.5457,范围内,2.546,0.1958699,0.189594,0.0036736,incomplete
+TMC,15,TMC_P,60.9339,60.39167,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,102.7905,范围内,2.79,0.21501,0.2044737,0.0036233,incomplete
+TMC,16,TMC_P,61.19628,60.51812,焊盘或孔区,no overlapping parallel partner,L1,单端,局部避空,100.0,125.3712,偏离,25.371,0.224135,0.2116822,0.002108,incomplete
+TMC,17,TMC_N,61.1962,61.09492,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,112.0091,偏离,12.009,0.214171,0.2023838,0.0015203,incomplete
+TMC,18,TMC_N,62.71745,61.09492,线身,no overlapping parallel partner,L1,双导体,连续,100.0,103.2152,范围内,3.215,0.138865,0.1332122,0.0001887,incomplete
+TMC,19,TMC_N,63.70687,60.84563,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,92.8747,范围内,-7.125,0.1187221,0.1134065,0.0042006,incomplete
+TMC,20,TMC_N,64.14188,60.41063,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,92.6411,范围内,-7.359,0.1173372,0.1113275,0.0012811,incomplete
+TMC,21,TMC_N,59.97959,60.70959,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,92.1615,范围内,-7.838,0.156851,0.1484349,0.0044628,incomplete
+TMC,22,TMC_N,60.16,60.89,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,91.2381,范围内,-8.762,0.1637153,0.1554059,0.0038874,incomplete
+TMC,23,TMC_N,60.34041,61.07041,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,102.0563,范围内,2.056,0.1532482,0.1449303,0.0026456,incomplete
+TM0,1,TM0_N,62.02223308,59.640299819999996,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2436445,0.1915884,0.0073713,incomplete
+TM0,2,TM0_P,61.57000132,58.99999884,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2431279,0.1909487,0.0069931,incomplete
+TM0,4,TM0_P,63.9375,59.1,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,94.1367,范围内,-5.863,0.1098146,0.1041166,0.0083761,incomplete
+TM0,6,TM0_P,61.725,59.0,焊盘或孔区,no overlapping parallel partner,L1,单端,局部避空,100.0,123.1284,偏离,23.128,0.2470346,0.1942012,0.006814,incomplete
+TM0,7,TM0_P,61.43,59.0,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,103.1943,范围内,3.194,0.2318443,0.1778693,0.0047563,incomplete
+TM0,8,TM0_P,61.125,59.0,焊盘或孔区,unequal-width pair requires mixed-mode analysis,L6,双导体,局部避空,100.0,102.0289,范围内,2.029,0.225134,0.1700371,0.0074515,incomplete
+TM0,9,TM0_P,62.01875,59.0,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,91.1413,范围内,-8.859,0.2439381,0.1918169,0.0086614,incomplete
+TM0,10,TM0_P,60.8775,59.0,线身,unequal-width pair requires mixed-mode analysis,L6,双导体,连续,100.0,96.9349,范围内,-3.065,0.177052,0.1528852,0.0057608,incomplete
+TM0,11,TM0_P,60.715,59.0,宽度变化,unequal-width pair requires mixed-mode analysis,L6,双导体,连续,100.0,99.5954,范围内,-0.405,0.1565266,0.1456229,0.0044903,incomplete
+TM0,13,TM0_P,60.285,59.0,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.6869,范围内,-8.313,0.1129633,0.1070726,0.0066465,incomplete
+TM0,14,TM0_P,62.32,59.0,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,100.0,112.1429,偏离,12.143,0.2268997,0.1723459,0.0055608,incomplete
+TM0,15,TM0_P,62.53125,59.0,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,86.9533,偏离,-13.047,0.2075183,0.1543753,0.0085051,incomplete
+TM0,17,TM0_P,63.7725,59.0,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,93.3796,范围内,-6.62,0.1118532,0.1066665,0.006755,incomplete
+TM0,19,TM0_N,63.7725,59.635,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,94.5247,范围内,-5.475,0.1148962,0.1095499,0.0096574,incomplete
+TM0,20,TM0_N,63.9375,59.6,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,91.0549,范围内,-8.945,0.1124521,0.1066447,0.0068168,incomplete
+TM0,21,TM0_N,60.285,59.535,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,91.0791,范围内,-8.921,0.115163,0.1092463,0.0052055,incomplete
+TM0,22,TM0_N,61.4775,59.625,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,111.2784,偏离,11.278,0.2398598,0.1874774,0.0003756,incomplete
+TM0,23,TM0_N,61.84362,59.61015,焊盘或孔区,no overlapping parallel partner,L6,单端,局部避空,100.0,130.7152,偏离,30.715,0.2486224,0.1969284,0.0013174,incomplete
+TM0,24,TM0_N,62.30112,59.65515,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,113.0725,偏离,13.072,0.2267846,0.1723645,0.0003116,incomplete
+TM1,1,TM1_N,61.98437946,57.80110868,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2197252,0.189554,0.0043464,incomplete
+TM1,2,TM1_P,61.44999901999999,57.080000139999996,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.221251,0.1893576,0.0048996,incomplete
+TM1,3,TM1_P,63.39,57.2925,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,93.7778,范围内,-6.222,0.1142107,0.1095221,0.002632,incomplete
+TM1,7,TM1_P,60.145,57.44,线身,no overlapping parallel partner,L6,双导体,连续,100.0,97.5802,范围内,-2.42,0.1275558,0.1181997,0.0030053,incomplete
+TM1,8,TM1_P,61.6675,57.08,焊盘或孔区,no overlapping parallel partner,L1,单端,局部避空,100.0,161.8234,偏离,61.823,0.2297682,0.1986519,0.0031393,incomplete
+TM1,9,TM1_P,61.296,57.08,焊盘或孔区,unequal-width pair requires mixed-mode analysis,L6,双导体,局部避空,100.0,109.5233,范围内,9.523,0.216906,0.1835121,0.0051327,incomplete
+TM1,10,TM1_P,60.82375,57.08,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,88.9162,偏离,-11.084,0.1673061,0.1539491,0.0031256,incomplete
+TM1,11,TM1_P,61.111,57.08,焊盘或孔区,unequal-width pair requires mixed-mode analysis,L6,双导体,局部避空,100.0,100.6827,范围内,0.683,0.2164676,0.1819499,0.0042924,incomplete
+TM1,12,TM1_P,60.99375,57.08,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,90.3609,范围内,-9.639,0.2110582,0.1775529,0.0042353,incomplete
+TM1,13,TM1_P,62.2075,57.08,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,100.0,109.6088,范围内,9.609,0.2050869,0.1735627,0.0013734,incomplete
+TM1,14,TM1_P,62.555,57.08,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,81.3055,偏离,-18.695,0.1676912,0.1431108,0.0004918,incomplete
+TM1,15,TM1_P,62.87875,57.08,线身,unequal-width pair requires mixed-mode analysis,L1,双导体,连续,100.0,103.346,范围内,3.346,0.1376457,0.1323219,0.0014189,incomplete
+TM1,16,TM1_N,64.225,58.7575,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,91.2199,范围内,-8.78,0.1129478,0.1046441,0.0044417,incomplete
+TM1,17,TM1_N,64.3825,58.8,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,91.3457,范围内,-8.654,0.1135072,0.1049667,0.0003038,incomplete
+TM1,18,TM1_N,59.615,58.2,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,94.3188,范围内,-5.681,0.1226734,0.1115203,0.0016677,incomplete
+TM1,19,TM1_N,60.21,57.885,线身,no overlapping parallel partner,L6,双导体,连续,100.0,97.4619,范围内,-2.538,0.1255538,0.1164195,0.0012497,incomplete
+TM1,20,TM1_N,60.91,57.695,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,118.8935,偏离,18.894,0.1862125,0.1540381,0.0002433,incomplete
+TM1,21,TM1_N,61.5075,57.82,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,87.9145,偏离,-12.085,0.2281248,0.1971443,0.000871,incomplete
+TM1,22,TM1_N,61.77469,57.81055,焊盘或孔区,no overlapping parallel partner,L6,单端,局部避空,100.0,140.5632,偏离,40.563,0.2309401,0.200767,0.0020086,incomplete
+TM1,23,TM1_N,62.28219,57.81055,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,106.6364,范围内,6.636,0.2089927,0.1781789,0.0012862,incomplete
+TM1,24,TM1_N,63.2325,57.82,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,93.601,范围内,-6.399,0.1331693,0.1279029,0.0004547,incomplete
+TM2,1,TM2_N,62.04067348,56.350753440000005,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2291933,0.1912932,0.0034326,incomplete
+TM2,2,TM2_P,61.58384178,55.63384351999999,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2301621,0.1912548,0.0036384,incomplete
+TM2,6,TM2_P,60.42,55.77,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,92.3539,范围内,-7.646,0.1180007,0.1083032,0.0040746,incomplete
+TM2,8,TM2_P,60.852,55.62,线身,no overlapping parallel partner,L6,双导体,连续,100.0,99.3273,范围内,-0.673,0.1629465,0.147928,0.0009906,incomplete
+TM2,9,TM2_P,61.35892,55.62692,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,100.0,112.8368,偏离,12.837,0.2187717,0.1783354,0.004064,incomplete
+TM2,10,TM2_P,61.78942,55.62692,焊盘或孔区,no overlapping parallel partner,L1,单端,局部避空,100.0,156.4704,偏离,56.47,0.2330825,0.1949808,0.0030531,incomplete
+TM2,11,TM2_P,63.14447,55.78697,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,100.0,81.9281,偏离,-18.072,0.1316894,0.1272421,0.001246,incomplete
+TM2,12,TM2_P,63.34759,55.99009,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,91.3542,范围内,-8.646,0.1174289,0.1124498,0.0004459,incomplete
+TM2,14,TM2_P,62.3325,55.62,宽度变化,no overlapping parallel partner,L1,双导体,局部避空,100.0,108.2738,范围内,8.274,0.2151646,0.1758936,0.0005451,incomplete
+TM2,15,TM2_P,62.675,55.62,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,82.5243,偏离,-17.476,0.1701049,0.1421259,0.0045543,incomplete
+TM2,16,TM2_P,62.82875,55.62,线身,unequal-width pair requires mixed-mode analysis,L1,双导体,连续,100.0,103.2683,范围内,3.268,0.1398586,0.1319359,0.0031309,incomplete
+TM2,17,TM2_N,59.66,57.0,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,90.5628,范围内,-9.437,0.1187778,0.1073677,0.0004939,incomplete
+TM2,18,TM2_N,59.795,56.935,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,90.6535,范围内,-9.347,0.1232807,0.1100793,0.0037681,incomplete
+TM2,19,TM2_N,60.6375,56.15,宽度变化,no overlapping parallel partner,L6,双导体,连续,100.0,96.9084,范围内,-3.092,0.1713458,0.1590126,0.0054432,incomplete
+TM2,20,TM2_N,60.95151,56.10998,线身,no overlapping parallel partner,L6,双导体,连续,100.0,98.6234,范围内,-1.377,0.2032132,0.1680255,0.0049293,incomplete
+TM2,21,TM2_N,61.30403,56.22997,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,123.0601,偏离,23.06,0.2276435,0.1866924,0.0035724,incomplete
+TM2,22,TM2_N,64.67188,57.96188,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,91.3994,范围内,-8.601,0.1185189,0.1084804,0.0018799,incomplete
+TM2,23,TM2_N,64.83375,58.0,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,91.5084,范围内,-8.492,0.1217483,0.1116936,0.0002235,incomplete
+TM2,24,TM2_N,61.55751,56.34998,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,100.0,83.9862,偏离,-16.014,0.2281272,0.1889485,0.0039697,incomplete
+TM2,25,TM2_N,62.36034,56.35038,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,100.0,107.2082,范围内,7.208,0.2191901,0.1792798,0.0043379,incomplete
+TM2,26,TM2_N,63.01875,56.35,宽度变化,no overlapping parallel partner,L1,双导体,连续,100.0,94.8358,范围内,-5.164,0.1669413,0.1607328,0.0016299,incomplete
+TM2,27,TM2_N,61.85784,56.35038,焊盘或孔区,no overlapping parallel partner,L6,单端,局部避空,100.0,153.722,偏离,53.722,0.2316256,0.1933004,0.0031122,incomplete
+B,1,B_P,76.55562,80.64785,线身,no overlapping parallel partner,L6,单端,连续,90.0,94.6162,范围内,5.129,0.0894851,0.087379,0.0084648,incomplete
+B,2,B_P,79.515,80.235,宽度变化,no overlapping parallel partner,L6,双导体,连续,90.0,63.1504,偏离,-29.833,0.0846386,0.0844959,4.65e-05,incomplete
+B,3,B_P,81.61985,79.82445,线身,no overlapping parallel partner,L6,单端,连续,90.0,97.211,范围内,8.012,0.0559477,0.0559477,0.0059628,incomplete
+B,4,B_P,83.745,80.316,线身,no overlapping parallel partner,L6,单端,连续,90.0,97.1208,范围内,7.912,0.069844,0.069844,0.0011131,incomplete
+B,5,B_P,85.5,80.80741,线身,no overlapping parallel partner,L6,双导体,连续,90.0,95.6455,范围内,6.273,0.1153642,0.1138367,0.0094209,incomplete
+B,6,B_P,87.255,80.31598,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,90.0,115.7284,偏离,28.587,0.1374585,0.1341465,0.0008085,incomplete
+B,7,B_P,88.03103,79.82227,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,90.0,81.2006,范围内,-9.777,0.1396811,0.1365501,0.002209,incomplete
+B,8,B_P,88.87911,79.82215,线身,no overlapping parallel partner,L6,单端,连续,90.0,97.1664,范围内,7.963,0.1354719,0.128256,0.0002524,incomplete
+B,9,B_P,89.79411,80.22715,线身,no overlapping parallel partner,L6,单端,连续,90.0,97.1458,范围内,7.94,0.1184385,0.1033397,0.0019801,incomplete
+B,10,B_P,90.2,80.89,焊盘或孔区,no overlapping parallel partner,L6,单端,局部避空,90.0,75.0836,偏离,-16.574,0.1151145,0.1151145,0.0008911,incomplete
+B,11,B_N,78.21001,81.3602,宽度变化,no overlapping parallel partner,L6,双导体,连续,90.0,84.9182,范围内,-5.646,0.125398,0.1223083,0.0024203,incomplete
+B,12,B_N,79.96072,81.45076,线身,no overlapping parallel partner,L6,双导体,连续,90.0,93.9497,范围内,4.389,0.0933861,0.0932804,4.87e-05,incomplete
+B,13,B_N,80.08,81.23491,线身,no overlapping parallel partner,L6,单端,连续,90.0,94.6162,范围内,5.129,0.1003502,0.1002159,0.000223,incomplete
+B,14,B_N,80.13837,81.08015,线身,no overlapping parallel partner,L6,双导体,连续,90.0,93.7211,范围内,4.135,0.1018091,0.1016771,0.0004139,incomplete
+B,15,B_N,80.3,81.01728,线身,no overlapping parallel partner,L6,双导体,连续,90.0,95.2004,范围内,5.778,0.0989126,0.0988042,0.000584,incomplete
+B,16,B_N,80.46163,81.08015,线身,no overlapping parallel partner,L6,单端,连续,90.0,94.6162,范围内,5.129,0.0887089,0.0886437,0.0013418,incomplete
+B,17,B_N,80.52,81.23491,线身,no overlapping parallel partner,L6,单端,连续,90.0,94.6404,范围内,5.156,0.083198,0.0831754,0.0009526,incomplete
+B,18,B_N,80.63927,81.45058,线身,no overlapping parallel partner,L6,单端,连续,90.0,94.6162,范围内,5.129,0.0771795,0.0771795,0.0028526,incomplete
+B,19,B_N,81.4716,81.57218,线身,no overlapping parallel partner,L6,单端,连续,90.0,94.6162,范围内,5.129,0.0683868,0.0683868,0.0033907,incomplete
+B,20,B_N,82.61386,81.57227,焊盘或孔区,no overlapping parallel partner,L6,单端,连续,90.0,94.6162,范围内,5.129,0.0676469,0.0676469,0.0030043,incomplete
+B,21,B_N,83.13288,81.4829,线身,no overlapping parallel partner,L6,单端,连续,90.0,94.6162,范围内,5.129,0.0744495,0.074256,0.0008999,incomplete
+B,22,B_N,83.44,81.39127,线身,no overlapping parallel partner,L6,单端,连续,90.0,94.6162,范围内,5.129,0.0869074,0.0864285,0.0031217,incomplete
+B,23,B_N,83.74712,81.4829,宽度变化,no overlapping parallel partner,L6,双导体,连续,90.0,85.7339,范围内,-4.74,0.0897304,0.0890367,0.0011163,incomplete
+B,24,B_N,84.26614,81.57224,线身,no overlapping parallel partner,L6,双导体,连续,90.0,94.1094,范围内,4.566,0.0990127,0.097922,0.0023566,incomplete
+B,25,B_N,74.5374,81.14782,线身,no overlapping parallel partner,L6,双导体,连续,90.0,89.879,范围内,-0.134,0.1318844,0.1255958,0.0018045,incomplete
+B,26,B_N,75.2931,81.37692,宽度变化,no overlapping parallel partner,L6,双导体,连续,90.0,85.3207,范围内,-5.199,0.1270244,0.1235029,0.0076794,incomplete
+B,27,B_N,75.52,82.07026,线身,no overlapping parallel partner,L6,单端,连续,90.0,94.604,范围内,5.116,0.0876133,0.0876133,0.0041685,incomplete
+B,28,B_N,75.6569,82.67359,线身,no overlapping parallel partner,L6,单端,连续,90.0,94.6162,范围内,5.129,0.0731951,0.0731951,0.002368,incomplete
+B,29,B_N,76.1,82.81486,线身,no overlapping parallel partner,L6,单端,连续,90.0,94.6162,范围内,5.129,0.0833977,0.0833977,0.0013411,incomplete
+B,30,B_N,76.5431,82.67359,线身,no overlapping parallel partner,L6,单端,连续,90.0,94.6162,范围内,5.129,0.0731951,0.0731951,0.002368,incomplete
+B,31,B_N,76.68,82.07026,线身,no overlapping parallel partner,L6,单端,连续,90.0,94.6162,范围内,5.129,0.0872328,0.0872328,0.0040297,incomplete
+B,32,B_N,76.9069,81.37693,宽度变化,no overlapping parallel partner,L6,双导体,连续,90.0,85.3742,范围内,-5.14,0.1270234,0.1235017,0.0076794,incomplete
+B,33,B_N,77.57003,81.14562,线身,no overlapping parallel partner,L6,双导体,连续,90.0,89.9891,范围内,-0.012,0.1415782,0.1369123,0.000862,incomplete
+B,34,B_N,85.75093,81.57219,线身,no overlapping parallel partner,L6,双导体,连续,90.0,95.6023,范围内,6.225,0.1154728,0.1139504,0.0077125,incomplete
+B,35,B_N,87.01,81.35999,宽度变化,no overlapping parallel partner,L6,双导体,连续,90.0,86.8764,范围内,-3.471,0.1455626,0.142999,0.0017652,incomplete
+B,36,B_N,87.70907,81.14778,焊盘或孔区,no overlapping parallel partner,L6,单端,局部避空,90.0,88.9112,范围内,-1.21,0.138,0.1355492,0.0011847,incomplete
+B,37,B_N,78.49268,81.57,线身,no overlapping parallel partner,L6,双导体,连续,90.0,93.421,范围内,3.801,0.1045606,0.1022921,0.0003485,incomplete
+B,38,B_N,78.75142,81.75588,线身,no overlapping parallel partner,L6,单端,连续,90.0,94.6162,范围内,5.129,0.0745067,0.0745067,0.001235,incomplete
+B,39,B_N,79.1275,81.94657,线身,no overlapping parallel partner,L6,单端,连续,90.0,94.6162,范围内,5.129,0.0776124,0.0776124,0.0016148,incomplete
+B,40,B_N,79.50358,81.75588,线身,no overlapping parallel partner,L6,单端,连续,90.0,94.6162,范围内,5.129,0.0809477,0.0809477,0.0018766,incomplete
+B,41,B_N,79.76229,81.56996,线身,no overlapping parallel partner,L6,单端,连续,90.0,94.6162,范围内,5.129,0.0944878,0.0943912,0.0006152,incomplete
+C,1,C_P,90.99600038,59.01500008,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2450346,0.2304619,0.0040146,incomplete
+C,2,C_N,89.29399972,59.74792977999999,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2786744,0.1963543,0.0023429,incomplete
+C,3,C_N,89.33829224,58.06837255999999,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2292825,0.2157069,0.0045789,incomplete
+C,4,C_P,89.48354976,59.122000119999996,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.4063404,0.3113129,0.0070815,incomplete
+C,5,C_P,74.19104,79.6498,焊盘或孔区,no overlapping parallel partner,L6,双导体,连续,90.0,75.9872,偏离,-15.57,0.1124663,0.1083302,0.0015188,incomplete
+C,6,C_P,77.90398,76.10372,线身,no overlapping parallel partner,L6,双导体,连续,90.0,95.0789,范围内,5.643,0.1168694,0.1152118,0.0048015,incomplete
+C,7,C_P,81.45225,71.922,线身,no overlapping parallel partner,L6,单端,连续,90.0,93.2986,范围内,3.665,0.0800209,0.0797488,0.0029323,incomplete
+C,8,C_P,81.8959,70.85586,线身,no overlapping parallel partner,L6,单端,连续,90.0,93.2986,范围内,3.665,0.0743715,0.0743715,0.0012996,incomplete
+C,9,C_P,82.95975,70.41,线身,no overlapping parallel partner,L6,单端,连续,90.0,93.2986,范围内,3.665,0.0813106,0.0810359,0.0013393,incomplete
+C,10,C_P,84.33872,69.64889,宽度变化,no overlapping parallel partner,L6,双导体,连续,90.0,93.1083,范围内,3.454,0.1225433,0.120673,0.0001012,incomplete
+C,11,C_P,85.1,67.065,线身,no overlapping parallel partner,L6,单端,连续,90.0,93.2986,范围内,3.665,0.0586114,0.0586114,0.0037328,incomplete
+C,12,C_P,85.45128,64.89138,线身,no overlapping parallel partner,L6,单端,连续,90.0,93.309,范围内,3.677,0.0716263,0.0716263,0.0019004,incomplete
+C,13,C_P,86.32944,64.55661,线身,no overlapping parallel partner,L6,单端,连续,90.0,93.3158,范围内,3.684,0.0695152,0.0695152,0.0054518,incomplete
+C,14,C_P,87.57,65.35499,线身,no overlapping parallel partner,L6,单端,连续,90.0,93.2986,范围内,3.665,0.0811813,0.0811813,5.39e-05,incomplete
+C,15,C_P,89.69056,66.15339,线身,no overlapping parallel partner,L6,单端,连续,90.0,106.2658,偏离,18.073,0.0559494,0.0559494,0.0059631,incomplete
+C,16,C_P,91.43382,65.83362,宽度变化,no overlapping parallel partner,L6,双导体,连续,90.0,93.9041,范围内,4.338,0.1154237,0.1132113,3.5e-05,incomplete
+C,17,C_P,91.76215,65.06667,宽度变化,no overlapping parallel partner,L6,双导体,连续,90.0,101.4529,偏离,12.725,0.1271574,0.1203328,0.0013182,incomplete
+C,18,C_P,91.81065,62.025,线身,no overlapping parallel partner,L6,双导体,连续,90.0,104.8217,偏离,16.469,0.0987023,0.0978152,0.0028683,incomplete
+C,19,C_P,91.42365,59.2225,焊盘或孔区,no overlapping parallel partner,L6,双导体,连续,90.0,102.4368,偏离,13.819,0.201141,0.1895029,8.69e-05,incomplete
+C,20,C_P,88.82495,58.70559,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,90.0,65.2123,偏离,-27.542,0.3262697,0.230248,0.0041706,incomplete
+C,21,C_P,89.27172,58.89159,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,90.0,93.3004,范围内,3.667,0.3998379,0.3018822,0.0022519,incomplete
+C,22,C_P,90.51938,59.0625,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,90.0,89.9769,范围内,-0.026,0.27563,0.2578368,0.0030946,incomplete
+C,23,C_P,90.87238,59.07,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,90.0,98.9188,范围内,9.91,0.2526705,0.2369682,0.0039597,incomplete
+C,24,C_P,89.91177,59.136,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,90.0,102.012,偏离,13.347,0.3986762,0.2990053,0.0024233,incomplete
+C,25,C_P,90.485,59.16,宽度变化,no overlapping parallel partner,L6,双导体,连续,90.0,101.5643,偏离,12.849,0.2688452,0.2526176,0.005254,incomplete
+C,26,C_P,90.813,59.0925,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,90.0,123.0359,偏离,36.707,0.2502279,0.2327202,0.0053691,incomplete
+C,27,C_N,74.43484,80.15827,宽度变化,no overlapping parallel partner,L6,双导体,连续,90.0,84.889,范围内,-5.679,0.1092891,0.104925,0.0011423,incomplete
+C,28,C_N,88.80618,59.27415,焊盘或孔区,no overlapping parallel partner,L1,双导体,连续,90.0,62.029,偏离,-31.079,0.3038032,0.2118726,0.0011132,incomplete
+C,29,C_N,89.15818,59.52312,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,90.0,135.2913,偏离,50.324,0.3243287,0.2377114,0.0056263,incomplete
+C,30,C_N,89.10117,59.40312,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,90.0,122.7768,偏离,36.419,0.3356375,0.2477511,0.0034732,incomplete
+C,31,C_N,88.9179,58.92544,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,90.0,110.0549,偏离,22.283,0.3468369,0.249332,0.0041156,incomplete
+C,32,C_N,89.13288,58.43047,焊盘或孔区,no overlapping parallel partner,L6,单端,局部避空,90.0,151.6186,偏离,68.465,0.3117256,0.2756494,0.0040243,incomplete
+C,33,C_N,81.005,73.9951,线身,no overlapping parallel partner,L6,双导体,连续,90.0,95.0704,范围内,5.634,0.1168694,0.1152118,0.0048015,incomplete
+C,34,C_N,88.73499,67.83999,线身,no overlapping parallel partner,L6,单端,连续,90.0,93.2986,范围内,3.665,0.0591235,0.0591235,0.0026158,incomplete
+C,35,C_N,91.48157,66.69148,线身,no overlapping parallel partner,L6,双导体,连续,90.0,87.7543,范围内,-2.495,0.1188805,0.1174168,0.0020307,incomplete
+C,36,C_N,92.63824,65.07333,宽度变化,no overlapping parallel partner,L6,双导体,连续,90.0,101.4552,偏离,12.728,0.1128957,0.1062162,0.0031035,incomplete
+C,37,C_N,92.63875,62.08594,线身,no overlapping parallel partner,L6,双导体,连续,90.0,104.8239,偏离,16.471,0.1036658,0.1026988,0.005706,incomplete
+C,38,C_N,91.99819,59.00765,线身,no overlapping parallel partner,L6,双导体,连续,90.0,100.2332,偏离,11.37,0.1363071,0.1301584,0.0024428,incomplete
+C,39,C_N,90.06168,58.48299,焊盘或孔区,no overlapping parallel partner,L1,双导体,连续,90.0,62.122,偏离,-30.976,0.3146831,0.2725968,0.0008378,incomplete
+C,40,C_N,89.58582,58.26718,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,90.0,128.0955,偏离,42.328,0.3078724,0.2808177,0.0009789,incomplete
+C,41,C_N,90.78944,58.46671,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,90.0,126.4914,偏离,40.546,0.2404871,0.2226144,0.0057676,incomplete
+C,42,C_N,89.78415,58.26919,宽度变化,no overlapping parallel partner,L6,双导体,局部避空,90.0,129.3515,偏离,43.724,0.3079728,0.2817919,0.0002021,incomplete
+SOT,3,SOT_P,67.89,75.43,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,64.5294,偏离,-28.301,0.1550721,0.1475319,0.0022113,incomplete
+SOT,5,SOT_P,63.25877,75.23226,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,86.6766,范围内,-3.693,0.1216929,0.1134561,0.0031895,incomplete
+SOT,7,SOT_P,63.82329,75.23226,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,86.4922,范围内,-3.898,0.1211098,0.1121815,0.0035853,incomplete
+SOT,8,SOT_P,64.11555,75.1235,线身,no overlapping parallel partner,L1,双导体,连续,90.0,88.9285,范围内,-1.191,0.1249444,0.1139425,0.0008215,incomplete
+SOT,9,SOT_P,65.55684,75.21576,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,84.5802,范围内,-6.022,0.1248813,0.1134953,0.00026,incomplete
+SOT,11,SOT_P,66.12136,75.23226,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,86.6807,范围内,-3.688,0.121228,0.1126667,0.0044176,incomplete
+SOT,13,SOT_P,61.7425,75.2325,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,86.6904,范围内,-3.677,0.1343789,0.1236794,0.004109,incomplete
+SOT,15,SOT_P,62.3075,75.2325,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,86.3962,范围内,-4.004,0.1213301,0.1133843,0.0038029,incomplete
+SOT,19,SOT_N,60.213,75.775,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,77.9838,偏离,-13.351,0.137524,0.1228108,0.0020539,incomplete
+SOT,20,SOT_N,61.178,74.81,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,83.1014,范围内,-7.665,0.1273637,0.1136086,0.003764,incomplete
+SOT,21,SOT_N,61.303,74.73,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,82.7757,范围内,-8.027,0.1273076,0.1144192,0.004553,incomplete
+SOT,22,SOT_N,61.7425,74.73,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,83.8508,范围内,-6.832,0.133951,0.122089,0.0045797,incomplete
+SOT,23,SOT_N,62.3075,74.73,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,84.0441,范围内,-6.618,0.1218591,0.1138098,0.0049338,incomplete
+SOT,24,SOT_N,63.25877,74.73,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,83.8466,范围内,-6.837,0.1223499,0.1139109,0.0054988,incomplete
+SOT,25,SOT_N,64.02329,74.73,线身,no overlapping parallel partner,L1,双导体,连续,90.0,89.2145,范围内,-0.873,0.1240666,0.1135157,0.0076704,incomplete
+SOT,26,SOT_N,65.55684,74.73,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,81.2338,范围内,-9.74,0.1257989,0.1148633,0.0090935,incomplete
+SOT,27,SOT_N,66.12136,74.73,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,83.8458,范围内,-6.838,0.1227221,0.1134878,0.0065898,incomplete
+SOT,28,SOT_N,67.72,74.73,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,89.6243,范围内,-0.417,0.1253672,0.1188769,0.0001188,incomplete
+SOT,29,SOT_N,67.875,74.765,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,85.2713,范围内,-5.254,0.1403695,0.1326318,0.0003343,incomplete
+SOT,30,SOT_N,68.045,74.8,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,92.8416,范围内,3.157,0.1469358,0.1399302,0.0007135,incomplete
+SIT,1,SIT_P,70.695,75.735,宽度变化,unequal-width pair requires mixed-mode analysis,L1,双导体,连续,90.0,94.4042,范围内,4.894,0.1447895,0.1382447,0.0011299,incomplete
+SIT,4,SIT_P,70.05625,75.91125,焊盘或孔区,no overlapping parallel partner,L1,双导体,连续,90.0,88.9543,范围内,-1.162,0.1176175,0.1137282,0.0008899,incomplete
+SIT,5,SIT_P,70.1525,75.93,线身,numerical margin crosses tolerance boundary,L1,双导体,连续,90.0,97.8043,范围内,8.671,0.1249366,0.1200227,0.0011865,incomplete
+SIT,6,SIT_P,70.2825,75.93,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,89.3543,范围内,-0.717,0.1330366,0.1270499,0.0004748,incomplete
+SIT,7,SIT_P,70.44,75.825,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,77.1756,偏离,-14.249,0.150898,0.1438576,0.0033547,incomplete
+SIT,8,SIT_P,70.6125,75.72,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,86.2251,范围内,-4.194,0.1483729,0.1418663,0.001311,incomplete
+SIT,10,SIT_P,70.935,75.765,宽度变化,unequal-width pair requires mixed-mode analysis,L1,双导体,连续,90.0,85.2539,范围内,-5.273,0.1343759,0.1276566,0.0002892,incomplete
+SIT,11,SIT_P,71.0725,75.9025,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,84.776,范围内,-5.804,0.1285268,0.1205036,0.0019135,incomplete
+SIT,12,SIT_P,71.2,76.025,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,86.6003,范围内,-3.777,0.1258271,0.1178857,0.0003433,incomplete
+SIT,14,SIT_P,71.7675,76.025,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,84.4136,范围内,-6.207,0.1312705,0.1219983,0.0004173,incomplete
+SIT,15,SIT_P,71.89875,75.90625,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,84.853,范围内,-5.719,0.1367074,0.1269823,0.0015043,incomplete
+SIT,18,SIT_N,69.97,74.8,焊盘或孔区,no overlapping parallel partner,L1,双导体,连续,90.0,41.5349,偏离,-53.85,0.1131209,0.109736,0.0037043,incomplete
+SIT,19,SIT_N,70.36875,74.93875,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,58.8684,偏离,-34.591,0.1546481,0.1477785,0.0013658,incomplete
+SIT,20,SIT_N,70.695,75.25,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,86.7815,范围内,-3.576,0.1553153,0.1490191,0.0016466,incomplete
+SIT,21,SIT_N,70.925,75.25,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,86.8494,范围内,-3.501,0.1399238,0.1335408,0.0001878,incomplete
+SIT,22,SIT_N,70.985,75.305,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,64.7043,偏离,-28.106,0.1337887,0.1271323,0.0001855,incomplete
+SIT,23,SIT_N,71.1225,75.4425,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,85.9821,范围内,-4.464,0.1401122,0.1316809,0.0029384,incomplete
+SIT,24,SIT_N,71.91125,75.36875,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,84.8942,范围内,-5.673,0.1358863,0.1265111,0.0001511,incomplete
+SIT,25,SIT_N,72.0425,75.25,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,84.3346,范围内,-6.295,0.1348546,0.1254949,0.0004257,incomplete
+SIR,3,SIR_P,67.695,74.285,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,87.3755,范围内,-2.916,0.1198403,0.116214,0.0023874,incomplete
+SIR,5,SIR_P,69.015,74.24,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,85.5506,范围内,-4.944,0.1168807,0.1105048,0.0081273,incomplete
+SIR,6,SIR_P,69.355,73.96,线身,no overlapping parallel partner,L1,双导体,连续,90.0,92.515,范围内,2.794,0.1292746,0.1222851,0.00524,incomplete
+SIR,8,SIR_P,72.255,73.68,宽度变化,unequal-width pair requires mixed-mode analysis,L1,双导体,连续,90.0,95.0119,范围内,5.569,0.125089,0.1160462,0.0023518,incomplete
+SIR,9,SIR_P,72.59,73.715,焊盘或孔区,no overlapping parallel partner,L1,双导体,连续,90.0,70.6842,偏离,-21.462,0.1079748,0.1007758,0.002705,incomplete
+SIR,10,SIR_P,60.633,74.33,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,85.3838,范围内,-5.129,0.1435612,0.1309973,0.0032305,incomplete
+SIR,12,SIR_P,62.21715,74.19763,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,86.8046,范围内,-3.55,0.1259612,0.118071,1.53e-05,incomplete
+SIR,14,SIR_P,63.03189,74.19763,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,86.805,范围内,-3.55,0.1292766,0.1193607,0.0017988,incomplete
+SIR,16,SIR_P,63.69663,74.19763,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,86.8045,范围内,-3.551,0.1292766,0.1193608,0.0017988,incomplete
+SIR,18,SIR_P,64.51137,74.19763,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,86.805,范围内,-3.55,0.1292768,0.1193609,0.0017988,incomplete
+SIR,20,SIR_P,65.17611,74.19763,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,86.8047,范围内,-3.55,0.1292768,0.1193609,0.0017988,incomplete
+SIR,22,SIR_P,65.99085,74.19763,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,86.8045,范围内,-3.551,0.1259613,0.1180711,1.53e-05,incomplete
+SIR,24,SIR_N,58.713,75.675,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,78.1049,偏离,-13.217,0.1356511,0.1211894,0.0015192,incomplete
+SIR,25,SIR_N,60.508,73.88,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,86.072,范围内,-4.364,0.123335,0.1125325,0.0033361,incomplete
+SIR,26,SIR_N,62.21715,73.68,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,84.3083,范围内,-6.324,0.1211546,0.1144702,0.0043562,incomplete
+SIR,27,SIR_N,63.03189,73.68,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,84.3056,范围内,-6.327,0.1259975,0.1175118,0.0043483,incomplete
+SIR,28,SIR_N,63.69663,73.68,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,84.3043,范围内,-6.329,0.1259975,0.1175118,0.0043483,incomplete
+SIR,29,SIR_N,64.51137,73.68,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,84.3018,范围内,-6.331,0.1259975,0.1175118,0.0043483,incomplete
+SIR,30,SIR_N,65.17611,73.68,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,84.3031,范围内,-6.33,0.1259973,0.1175116,0.0043483,incomplete
+SIR,31,SIR_N,65.99085,73.68,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,84.3083,范围内,-6.324,0.1211542,0.1144697,0.0043561,incomplete
+SIR,32,SIR_N,67.695,73.68,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,85.9154,范围内,-4.538,0.1140148,0.1110002,0.0082863,incomplete
+SIR,33,SIR_N,69.145,73.465,线身,no overlapping parallel partner,L1,双导体,连续,90.0,92.3038,范围内,2.56,0.1263954,0.1197828,0.0021377,incomplete
+SIR,34,SIR_N,69.485,73.25,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,83.933,范围内,-6.741,0.1168996,0.1092445,0.0020539,incomplete
+SIR,35,SIR_N,72.59,73.25,焊盘或孔区,no overlapping parallel partner,L1,双导体,连续,90.0,70.8714,偏离,-21.254,0.1095875,0.1014026,0.0041773,incomplete
+SBT,2,SBT_P,85.5,79.935,线身,no overlapping parallel partner,L1,单端,连续,90.0,104.223,偏离,15.803,0.104747,0.104747,0.0003396,incomplete
+SBT,3,SBT_P,77.34139,76.86662,线身,no overlapping parallel partner,L1,双导体,连续,90.0,92.4126,范围内,2.681,0.1326187,0.1255911,0.002446,incomplete
+SBT,4,SBT_P,77.79105,77.89833,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,88.1131,范围内,-2.097,0.103485,0.1017968,0.0014939,incomplete
+SBT,5,SBT_P,77.96818,78.64137,线身,no overlapping parallel partner,L1,单端,连续,90.0,97.1208,范围内,7.912,0.0672448,0.0671448,0.0007294,incomplete
+SBT,6,SBT_P,78.70213,78.85304,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,88.1627,范围内,-2.041,0.1067031,0.1049871,0.0006165,incomplete
+SBT,7,SBT_P,79.77311,79.41788,线身,no overlapping parallel partner,L1,双导体,连续,90.0,92.6138,范围内,2.904,0.126432,0.1198569,0.0018161,incomplete
+SBT,8,SBT_P,80.435,79.97,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,84.9103,范围内,-5.655,0.1165319,0.1097119,0.0063602,incomplete
+SBT,10,SBT_P,83.635,79.97,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,88.8553,范围内,-1.272,0.1026751,0.0982936,0.0089489,incomplete
+SBT,11,SBT_P,84.245,79.97,线身,no overlapping parallel partner,L1,单端,连续,90.0,97.9876,范围内,8.875,0.0829295,0.0809928,0.0047212,incomplete
+SBT,12,SBT_P,84.77,79.97,线身,unequal-width pair requires mixed-mode analysis,L1,单端,连续,90.0,97.9876,范围内,8.875,0.0796597,0.0794906,0.0020687,incomplete
+SBT,13,SBT_P,75.6445,76.3145,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,85.8902,范围内,-4.566,0.1284674,0.120008,0.0017902,incomplete
+SBT,15,SBT_N,78.824,77.704,线身,no overlapping parallel partner,L1,单端,连续,90.0,97.1208,范围内,7.912,0.0929696,0.0920778,0.0016866,incomplete
+SBT,16,SBT_N,85.5,78.15,线身,no overlapping parallel partner,L1,单端,连续,90.0,104.223,偏离,15.803,0.0808496,0.0808496,0.0019174,incomplete
+SBT,17,SBT_N,83.70412,79.32173,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,90.0755,范围内,0.084,0.1281602,0.1230713,0.0008672,incomplete
+SBT,18,SBT_N,84.13,78.84,线身,no overlapping parallel partner,L1,单端,连续,90.0,96.8276,范围内,7.586,0.07273,0.07273,0.000738,incomplete
+SBT,19,SBT_N,84.55588,78.35827,线身,no overlapping parallel partner,L1,单端,连续,90.0,106.2658,偏离,18.073,0.0669966,0.0669966,0.0026152,incomplete
+SBT,20,SBT_N,75.644,75.814,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,72.8609,偏离,-19.043,0.1259376,0.1180369,0.0003756,incomplete
+SBT,21,SBT_N,75.7085,75.878,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,84.0258,范围内,-6.638,0.1267571,0.1194227,0.0030028,incomplete
+SBT,22,SBT_N,76.9785,75.878,宽度变化,no overlapping parallel partner,L1,双导体,连续,90.0,85.0573,范围内,-5.492,0.1139423,0.1083601,0.0020501,incomplete
+SBR,1,SBR_P,76.01614718,75.23780228,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2823112,0.2135584,0.004878,incomplete
+SBR,2,SBR_N,76.5136773,74.7702467,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2473147,0.1800187,0.0060486,incomplete
+SBR,3,SBR_P,75.58307,75.2439,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,90.0,102.3169,偏离,13.685,0.2381833,0.1692191,0.0018165,incomplete
+SBR,4,SBR_P,77.26962,76.5453,线身,no overlapping parallel partner,L3,双导体,连续,90.0,89.9953,范围内,-0.005,0.1407671,0.1380242,0.0011654,incomplete
+SBR,5,SBR_P,78.53006,79.03494,线身,no overlapping parallel partner,L3,双导体,连续,90.0,85.2529,范围内,-5.275,0.1494734,0.1360519,0.0001453,incomplete
+SBR,6,SBR_P,80.84009,82.53,线身,no overlapping parallel partner,L3,双导体,连续,90.0,90.4961,范围内,0.551,0.1264861,0.1254258,0.0016592,incomplete
+SBR,7,SBR_P,83.15001,85.12499,线身,no overlapping parallel partner,L3,单端,连续,90.0,91.0838,范围内,1.204,0.0890212,0.0890212,0.0023742,incomplete
+SBR,8,SBR_P,83.7749,86.025,线身,no overlapping parallel partner,L3,单端,连续,90.0,94.8308,范围内,5.368,0.0861236,0.0861236,0.0001984,incomplete
+SBR,9,SBR_P,85.29647,86.64647,线身,no overlapping parallel partner,L3,单端,连续,90.0,99.9486,偏离,11.054,0.108176,0.108176,0.002196,incomplete
+SBR,10,SBR_N,75.83184,74.76012,线身,no overlapping parallel partner,L1,双导体,局部避空,90.0,113.251,偏离,25.834,0.2516773,0.1819,0.0014513,incomplete
+SBR,11,SBR_N,77.74046,75.96861,线身,no overlapping parallel partner,L3,双导体,连续,90.0,89.9811,范围内,-0.021,0.1427835,0.139967,0.0009083,incomplete
+SBR,12,SBR_N,78.96004,78.29496,线身,no overlapping parallel partner,L3,双导体,连续,90.0,85.5512,范围内,-4.943,0.1540796,0.1401209,0.001494,incomplete
+SBR,13,SBR_N,85.31853,84.90356,线身,no overlapping parallel partner,L3,单端,连续,90.0,99.9486,偏离,11.054,0.1124721,0.1124721,0.0032745,incomplete
+SBR,14,SBR_N,80.25306,80.72319,线身,no overlapping parallel partner,L3,双导体,连续,90.0,90.4866,范围内,0.541,0.1314207,0.1300574,0.002168,incomplete
+SBR,15,SBR_N,82.06834,82.01621,线身,no overlapping parallel partner,L3,单端,连续,90.0,91.0838,范围内,1.204,0.1052598,0.1050104,0.0012227,incomplete
+SBR,16,SBR_N,82.78,82.20559,线身,no overlapping parallel partner,L3,单端,连续,90.0,91.0838,范围内,1.204,0.0772105,0.0772105,0.0021042,incomplete
+SBR,17,SBR_N,82.96937,82.91725,线身,no overlapping parallel partner,L3,单端,连续,90.0,91.0838,范围内,1.204,0.1191535,0.1189058,0.0002075,incomplete
+SBR,18,SBR_N,83.08148,83.55169,线身,no overlapping parallel partner,L3,双导体,连续,90.0,90.5086,范围内,0.565,0.1120627,0.1114244,0.0024353,incomplete
+SBR,19,SBR_N,83.51023,83.66375,线身,no overlapping parallel partner,L3,单端,连续,90.0,91.0838,范围内,1.204,0.1214083,0.1209226,0.0006588,incomplete
+SBR,20,SBR_N,84.01629,83.85308,线身,no overlapping parallel partner,L3,单端,连续,90.0,91.0838,范围内,1.204,0.0821579,0.0820391,0.0007028,incomplete
+SBR,21,SBR_N,84.20562,84.35914,线身,no overlapping parallel partner,L3,单端,连续,90.0,99.9486,偏离,11.054,0.0968033,0.0968033,0.002339,incomplete
+SBR,22,SBR_N,84.31768,84.78784,线身,no overlapping parallel partner,L3,单端,连续,90.0,99.9486,偏离,11.054,0.0825083,0.0824596,0.0038244,incomplete
+SCT,1,SCT_N,82.45526054,55.54415612,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.268279,0.1975123,0.006333,incomplete
+SCT,2,SCT_P,83.11779668,55.54498923999999,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2675601,0.1964723,0.0070824,incomplete
+SCT,3,SCT_N,81.66188646,67.68984938,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.272304,0.2044104,0.0057953,incomplete
+SCT,4,SCT_P,82.32721659999999,67.75013374,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2321963,0.1654319,0.0069105,incomplete
+SCT,5,SCT_P,83.15099,56.2025,焊盘或孔区,no overlapping parallel partner,L1,双导体,连续,90.0,71.0396,偏离,-21.067,0.2838225,0.1918801,0.0011774,incomplete
+SCT,6,SCT_P,83.13489,55.79999,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,90.0,138.5956,偏离,53.995,0.2997527,0.223394,0.001,incomplete
+SCT,7,SCT_P,75.47906,74.24773,焊盘或孔区,no overlapping parallel partner,L1,双导体,连续,90.0,92.2882,范围内,2.542,0.1162792,0.1087696,0.0011214,incomplete
+SCT,8,SCT_P,79.06767,70.9978,线身,no overlapping parallel partner,L1,双导体,连续,90.0,92.3909,范围内,2.657,0.1328562,0.1260656,0.0011406,incomplete
+SCT,9,SCT_P,82.33803,66.18322,宽度变化,no overlapping parallel partner,L3,双导体,连续,90.0,86.7006,范围内,-3.666,0.1134428,0.1116265,0.0047945,incomplete
+SCT,10,SCT_P,81.79503,64.075,宽度变化,no overlapping parallel partner,L3,双导体,连续,90.0,84.272,范围内,-6.364,0.1466619,0.1385513,0.0011251,incomplete
+SCT,11,SCT_P,81.24122,60.77502,线身,no overlapping parallel partner,L3,双导体,局部避空,90.0,86.7244,范围内,-3.64,0.1471789,0.1346669,0.0062284,incomplete
+SCT,12,SCT_P,82.1851,57.085,线身,no overlapping parallel partner,L3,双导体,连续,90.0,85.5212,范围内,-4.976,0.2080154,0.1843732,0.0007619,incomplete
+SCT,13,SCT_P,83.12337,55.84932,焊盘或孔区,no overlapping parallel partner,L3,双导体,局部避空,90.0,139.9563,偏离,55.507,0.3032253,0.2269932,0.0033089,incomplete
+SCT,14,SCT_N,82.65,56.2025,焊盘或孔区,no overlapping parallel partner,L1,双导体,连续,90.0,71.0496,偏离,-21.056,0.3298399,0.2353756,0.0049486,incomplete
+SCT,15,SCT_N,82.55263,55.79958,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,90.0,153.1519,偏离,70.169,0.3172092,0.2417139,0.0015467,incomplete
+SCT,16,SCT_N,75.38595,73.75231,焊盘或孔区,no overlapping parallel partner,L1,双导体,连续,90.0,70.8689,偏离,-21.257,0.1250193,0.1174164,0.0023355,incomplete
+SCT,17,SCT_N,78.64189,70.72223,线身,no overlapping parallel partner,L1,双导体,连续,90.0,92.3767,范围内,2.641,0.1328703,0.1260819,0.0011476,incomplete
+SCT,18,SCT_N,81.65248,67.56618,焊盘或孔区,no overlapping parallel partner,L3,双导体,局部避空,90.0,120.2333,偏离,33.593,0.2732376,0.2066089,0.0020251,incomplete
+SCT,19,SCT_N,81.39408,67.11506,宽度变化,no overlapping parallel partner,L3,双导体,局部避空,90.0,87.0338,范围内,-3.296,0.222263,0.1442435,0.0028946,incomplete
+SCT,20,SCT_N,81.14757,66.66521,线身,no overlapping parallel partner,L3,双导体,局部避空,90.0,92.0015,范围内,2.224,0.10168,0.10168,0.002394,incomplete
+SCT,21,SCT_N,81.3963,66.21516,宽度变化,no overlapping parallel partner,L3,双导体,连续,90.0,87.218,范围内,-3.091,0.1287094,0.1267223,0.0025702,incomplete
+SCT,22,SCT_N,81.642,65.75049,线身,no overlapping parallel partner,L3,双导体,连续,90.0,90.8872,范围内,0.986,0.1539927,0.1521045,0.0007471,incomplete
+SCT,23,SCT_N,81.32487,65.285,线身,no overlapping parallel partner,L3,双导体,连续,90.0,92.0815,范围内,2.313,0.1151551,0.1136859,0.0005018,incomplete
+SCT,24,SCT_N,81.00109,64.70416,线身,no overlapping parallel partner,L3,单端,连续,90.0,91.3604,范围内,1.512,0.1073511,0.105486,0.0004239,incomplete
+SCT,25,SCT_N,80.97854,64.42501,线身,no overlapping parallel partner,L3,双导体,连续,90.0,90.7648,范围内,0.85,0.117161,0.1123342,0.000867,incomplete
+SCT,26,SCT_N,80.95795,64.07578,宽度变化,no overlapping parallel partner,L3,双导体,局部避空,90.0,84.8208,范围内,-5.755,0.1261185,0.1176007,0.0072378,incomplete
+SCT,27,SCT_N,80.90041,63.69502,宽度变化,no overlapping parallel partner,L3,双导体,局部避空,90.0,83.4922,范围内,-7.231,0.1371748,0.1249079,0.0021537,incomplete
+SCT,28,SCT_N,82.46317,55.88529,焊盘或孔区,no overlapping parallel partner,L3,双导体,局部避空,90.0,139.2035,偏离,54.671,0.3194877,0.2428793,0.0046621,incomplete
+SCT,29,SCT_N,80.41058,60.08022,宽度变化,no overlapping parallel partner,L3,双导体,局部避空,90.0,85.2244,范围内,-5.306,0.1457084,0.1381406,0.0042197,incomplete
+SCT,30,SCT_N,79.98974,59.37578,线身,no overlapping parallel partner,L3,单端,连续,90.0,93.0594,范围内,3.399,0.0881682,0.0881682,0.0033207,incomplete
+SCT,31,SCT_N,80.41079,58.67135,宽度变化,no overlapping parallel partner,L3,双导体,连续,90.0,85.1823,范围内,-5.353,0.1444422,0.1364879,0.0037049,incomplete
+SCT,32,SCT_N,80.84417,63.49836,宽度变化,no overlapping parallel partner,L3,双导体,局部避空,90.0,87.7965,范围内,-2.448,0.1422894,0.1279946,0.0083782,incomplete
+SCT,33,SCT_N,80.83584,61.93658,线身,no overlapping parallel partner,L3,双导体,连续,90.0,86.5947,范围内,-3.784,0.1464217,0.1303642,0.0067572,incomplete
+SCT,34,SCT_N,80.83592,58.14671,宽度变化,no overlapping parallel partner,L3,双导体,连续,90.0,88.397,范围内,-1.781,0.1652576,0.1502979,0.0020233,incomplete
+SCT,35,SCT_N,80.84402,57.9642,宽度变化,no overlapping parallel partner,L3,双导体,连续,90.0,81.9449,范围内,-8.95,0.1618589,0.1453784,0.0045548,incomplete
+SCT,36,SCT_N,80.94452,57.77138,宽度变化,no overlapping parallel partner,L3,双导体,连续,90.0,81.8412,范围内,-9.065,0.1578592,0.1406113,0.0004642,incomplete
+SCT,37,SCT_N,81.75603,56.94789,线身,no overlapping parallel partner,L3,双导体,连续,90.0,85.4281,范围内,-5.08,0.1922667,0.1708864,0.0051253,incomplete
+SCR,1,SCR_N,83.77203718,55.53778833999999,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2657251,0.19578,0.0070615,incomplete
+SCR,2,SCR_P,84.42610495999999,55.54258386,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2661486,0.1960308,0.0037987,incomplete
+SCR,3,SCR_N,80.2059991,67.67399978,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2474646,0.1901751,0.0048996,incomplete
+SCR,4,SCR_P,80.93902532,67.72302432,过孔,transition or unsupported primitive lacks a 3-D cross section,换层,,,,,,,0.2452836,0.1875649,0.0046584,incomplete
+SCR,5,SCR_P,84.15042,56.2025,焊盘或孔区,no overlapping parallel partner,L1,双导体,连续,90.0,71.04,偏离,-21.067,0.3221326,0.2342575,0.002004,incomplete
+SCR,6,SCR_P,84.28847,55.79879,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,90.0,142.774,偏离,58.638,0.3108581,0.2381962,0.000644,incomplete
+SCR,7,SCR_P,75.185,73.25,焊盘或孔区,unequal-width pair requires mixed-mode analysis,L1,双导体,连续,90.0,71.0411,偏离,-21.065,0.1016762,0.0943457,0.0002122,incomplete
+SCR,8,SCR_P,75.325,73.25,焊盘或孔区,no overlapping parallel partner,L1,双导体,连续,90.0,64.1143,偏离,-28.762,0.1064444,0.0987472,0.0001842,incomplete
+SCR,9,SCR_P,78.18451,70.48651,线身,no overlapping parallel partner,L1,单端,连续,90.0,92.9812,范围内,3.312,0.0835456,0.0835349,0.0004759,incomplete
+SCR,10,SCR_P,83.06068,65.60637,线身,no overlapping parallel partner,L6,双导体,连续,90.0,88.9347,范围内,-1.184,0.1394652,0.1324169,0.0014275,incomplete
+SCR,11,SCR_P,85.18233,63.355,宽度变化,no overlapping parallel partner,L6,双导体,连续,90.0,80.7357,偏离,-10.294,0.1235601,0.1139735,0.0039428,incomplete
+SCR,13,SCR_P,85.18233,57.195,宽度变化,no overlapping parallel partner,L6,双导体,连续,90.0,81.7599,范围内,-9.156,0.1265516,0.118752,0.0052652,incomplete
+SCR,14,SCR_P,84.79152,56.61,线身,no overlapping parallel partner,L6,双导体,连续,90.0,89.8968,范围内,-0.115,0.1968643,0.1750119,0.0014255,incomplete
+SCR,15,SCR_P,84.4134,55.88615,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,90.0,141.0788,偏离,56.754,0.3111679,0.2385939,0.0018995,incomplete
+SCR,16,SCR_N,83.64986,56.2025,焊盘或孔区,no overlapping parallel partner,L1,双导体,连续,90.0,71.0509,偏离,-21.055,0.2739066,0.1864299,0.0005461,incomplete
+SCR,17,SCR_N,83.71088,55.79639,焊盘或孔区,no overlapping parallel partner,L1,双导体,局部避空,90.0,125.4243,偏离,39.36,0.2897337,0.2172108,0.0025581,incomplete
+SCR,18,SCR_N,82.48983,65.44714,线身,no overlapping parallel partner,L6,双导体,连续,90.0,89.0006,范围内,-1.11,0.1363889,0.1299998,8.49e-05,incomplete
+SCR,19,SCR_N,84.26649,56.905,线身,no overlapping parallel partner,L6,双导体,连续,90.0,89.9869,范围内,-0.015,0.2023153,0.1903557,0.0023685,incomplete
+SCR,20,SCR_N,83.76568,55.97403,焊盘或孔区,no overlapping parallel partner,L6,双导体,局部避空,90.0,98.6877,范围内,9.653,0.3038604,0.2296992,0.0034988,incomplete
+SCR,21,SCR_N,76.06333,71.90715,线身,no overlapping parallel partner,L1,双导体,连续,90.0,88.5767,范围内,-1.581,0.1453293,0.1370475,0.0025312,incomplete
+SCR,22,SCR_N,76.90599,70.42945,线身,no overlapping parallel partner,L1,单端,连续,90.0,93.2986,范围内,3.665,0.0969394,0.0955153,0.0067937,incomplete
+SCR,23,SCR_N,77.09997,69.59997,线身,no overlapping parallel partner,L1,单端,连续,90.0,93.2986,范围内,3.665,0.0689023,0.0688745,0.0017586,incomplete
+SCR,24,SCR_N,77.92945,69.40599,线身,no overlapping parallel partner,L1,单端,连续,90.0,93.2986,范围内,3.665,0.0977608,0.0963484,0.0059871,incomplete
+SCR,25,SCR_N,79.38515,68.54033,线身,no overlapping parallel partner,L1,双导体,连续,90.0,89.0498,范围内,-1.056,0.1532316,0.1459612,0.000198,incomplete

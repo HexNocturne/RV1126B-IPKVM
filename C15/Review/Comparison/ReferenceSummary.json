@@ -1,0 +1,83 @@
+{
+  "pcbUuid": "a0202e605fe59c4d",
+  "originThresholdMm": 0.05,
+  "drillToForeignCopperMm": 0.3,
+  "innerClearanceShortfallRows": 0,
+  "pourApiArgMm": 0.255,
+  "viaRuleMm": 0.254,
+  "pthRuleMm": 0.132,
+  "connected": {
+    "groups": 209,
+    "overThreshold": 0,
+    "maximumMm": 0.04298091
+  },
+  "inputSha256": {
+    "Continuous.csv": "b6e11ce9f84178d50b1f79de27506f01ed5d92060f7c2308830be8240f53fc5c",
+    "planes.p": "fbf062942f4091510f09071a7a916a648f4d1abb16e6c242ef804b6cb9314d47",
+    "raw": "975e6bdffb7472f94698a476f854245be23e973144357daca655511ac50f4206",
+    "Cfit-routes.json": "80b26d34a473f9296d65f9cc3dce31f8caacef827db05b568c196707dfe3603f",
+    "TF-routes.json": "c48034cb944649f6b35da76a0ff1651019c8c08186a7ff6398ecec2d71209642",
+    "relief.json": "fe436df098c8002217dc01663fe041246042ca4422b90889a2691121e4f9abad",
+    "copper.js": "ce9793c87fc4bc338ff4c0cdc261a67051bd6a75d7f288c9c750ecaaccdb6bbc",
+    "cam.json": "625bf55aff4af21e15cf9f04acfa29187130d9288ee7a28a197568de11aa9886",
+    "inner-clearance.csv": "da83d403da17ec17e354b868180dfac0795079d76d1c9da5a7d8e7f1c43c3126",
+    "make.py": "70d0753f7664a7ae13c525613789b0c16b65c30ec3d20d2d471d938fb923899e",
+    "Cfit10-production/C15-Gerber.zip": "7294b43390c04aad65cf0e581600b1e1fff5b17ad54c17e7a7248d1523601eae",
+    "Cfit-rel/board.356": "35fd2d470d86f6281083ab9ad1f54aa5da0bcc8e0eba89fad86739aad2d0fd77"
+  },
+  "all": {
+    "rows": 1180,
+    "segments": 1099,
+    "nets": 98,
+    "maxResidualMm": 0.042981,
+    "totalMm": {
+      "原始投影缺地mm": 132.492099,
+      "C14扣邻域后mm": 2.043557,
+      "本孔必需范围mm": 111.7218972,
+      "只扣本孔后的额外缺地mm": 20.7702021,
+      "原余量内本孔必需mm": 0.1673041,
+      "原余量扣本孔后mm": 1.8762537,
+      "其中相邻孔必需mm": 0.0,
+      "再扣相邻孔后mm": 1.8762537,
+      "本孔焊环与铺铜mm": 1.1330488,
+      "邻孔焊环与铺铜mm": 0.0,
+      "手工避空mm": 0.0221676,
+      "剩余铜形mm": 0.7210374,
+      "复算原始投影缺地mm": 132.4920993,
+      "复算扣邻域后mm": 2.0435578,
+      "本孔必需范围内地铜投影mm": 0
+    },
+    "originalCount": 0,
+    "afterOwnCount": 0,
+    "afterAllHolesCount": 0,
+    "classification": {}
+  },
+  "flagged": {
+    "rows": 0,
+    "segments": 0,
+    "nets": 0,
+    "maxResidualMm": 0,
+    "totalMm": {
+      "原始投影缺地mm": 0,
+      "C14扣邻域后mm": 0,
+      "本孔必需范围mm": 0,
+      "只扣本孔后的额外缺地mm": 0,
+      "原余量内本孔必需mm": 0,
+      "原余量扣本孔后mm": 0,
+      "其中相邻孔必需mm": 0,
+      "再扣相邻孔后mm": 0,
+      "本孔焊环与铺铜mm": 0,
+      "邻孔焊环与铺铜mm": 0,
+      "手工避空mm": 0,
+      "剩余铜形mm": 0,
+      "复算原始投影缺地mm": 0,
+      "复算扣邻域后mm": 0,
+      "本孔必需范围内地铜投影mm": 0
+    },
+    "originalCount": 0,
+    "afterOwnCount": 0,
+    "afterAllHolesCount": 0,
+    "classification": {}
+  },
+  "baselineSha256": "692cfd166a65adfa59599519c4389e28080fafc7e19d77e345d49c08525d047b"
+}

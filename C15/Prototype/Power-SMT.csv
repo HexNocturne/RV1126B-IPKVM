@@ -1,0 +1,13 @@
+﻿Designator,Device,Footprint,Mid X,Mid Y,Ref X,Ref Y,Pad X,Pad Y,Pins,Layer,Rotation,SMD,Comment,Value,Type,Supplier,Datasheet
+C25,C25 100n,C25 100n,10.78mm,53.73mm,10.78mm,53.73mm,10.3mm,53.73mm,2,T,0,Yes,100n,100n,,LCSC,https://item.szlcsc.com/datasheet/CL05B104KB54PNC/291005.html
+C26,C26 10u 25V,C26 10u 25V,11.3mm,55.64mm,11.3mm,55.64mm,10.3mm,55.64mm,2,T,0,Yes,10u 25V,10u 25V,,LCSC,https://item.szlcsc.com/datasheet/CL21A106KAYNNNE/16532.html
+D4,D4 SS34,D4 SS34,76.2mm,33mm,76.2mm,33mm,74.05mm,33mm,2,T,0,Yes,SS34,SS34,,LCSC,https://item.szlcsc.com/datasheet/SS34/9178.html
+C27,C27 10u 25V,C27 10u 25V,11.3mm,57.5mm,11.3mm,57.5mm,10.3mm,57.5mm,2,T,0,Yes,10u 25V,10u 25V,,LCSC,https://item.szlcsc.com/datasheet/CL21A106KAYNNNE/16532.html
+C28,C28 22u 10V,C28 22u 10V,21.64mm,53.81mm,21.64mm,53.81mm,20.64mm,53.81mm,2,T,0,Yes,22u 10V,22u 10V,,LCSC,https://item.szlcsc.com/datasheet/GRM21BR61A226ME51L/78201.html
+R56,R56 102k 0.1%,R56 102k 0.1%,5.69mm,52.45mm,5.69mm,52.45mm,5.21mm,52.45mm,2,T,0,Yes,102k 0.1%,102k 0.1%,,LCSC,https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C852473
+U14,U14 TPS54302DDCR,U14 TPS54302DDCR,9mm,51.5mm,9mm,51.5mm,10.3mm,50.55mm,6,T,0,Yes,TPS54302DDCR,TPS54302DDCR,,LCSC,https://www.ti.com/cn/lit/ds/symlink/tps54302.pdf
+L5,L5 10uH MWSA0603S,L5 10uH MWSA0603S,15.75mm,51.5mm,15.75mm,51.5mm,12.725mm,51.5mm,2,T,0,Yes,10uH MWSA0603S,10uH MWSA0603S,,LCSC,https://item.szlcsc.com/datasheet/MWSA0603S-100MT/143440.html
+C72,C72 100n,C72 100n,8.32mm,49.26mm,8.32mm,49.26mm,7.84mm,49.26mm,2,T,0,Yes,100n,100n,,LCSC,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html
+R57,R57 13.7k 0.1%,R57 13.7k 0.1%,5.69mm,50.91mm,5.69mm,50.91mm,5.21mm,50.91mm,2,T,0,Yes,13.7k 0.1%,13.7k 0.1%,,LCSC,https://datasheet.lcsc.com/datasheet/pdf/ec3e308e963624b453a77b63220f4bbf.pdf?productCode=C1509606
+C73,C73 75p C0G,C73 75p C0G,5.69mm,53.99mm,5.69mm,53.99mm,5.21mm,53.99mm,2,T,0,Yes,75p C0G,75p C0G,,LCSC,https://item.szlcsc.com/datasheet/C0402C0G750J500NTB/116894.html
+C74,C74 22u 10V,C74 22u 10V,21.64mm,50.1mm,21.64mm,50.1mm,20.64mm,50.1mm,2,T,0,Yes,22u 10V,22u 10V,,LCSC,https://item.szlcsc.com/datasheet/GRM21BR61A226ME51L/78201.html

@@ -1,6 +1,6 @@
 # C13 离线复核
 
-仓库根目录保留 [C13 原始交付 ZIP](../RV1126B-IPKVM-C13.zip) 和解压后的全部文件。本目录仅为复核配置，未修改 ZIP 或 SHA256SUMS。ZIP 的 SHA-256 为 `f4636980e173bbe27e627e7e1268a2e12016f6d0a38512a2fd4a93bb10f84c1f`。使用 [jlc-pcb-cli](https://github.com/HexNocturne/jlc-pcb-cli) 中的三个只读检查，从仓库根目录运行。
+C13 目录保留 [C13 原始交付 ZIP](../RV1126B-IPKVM-C13.zip) 和解压后的全部文件。本目录仅为复核配置，未修改 ZIP 或 SHA256SUMS。ZIP 的 SHA-256 为 `f4636980e173bbe27e627e7e1268a2e12016f6d0a38512a2fd4a93bb10f84c1f`。使用 [jlc-pcb-cli](https://github.com/HexNocturne/jlc-pcb-cli) 中的三个只读检查，从C13 目录运行。
 
 ~~~sh
 scripts="${JLC_PCB_SKILL:-$HOME/.codex/skills/jlc-pcb-cli}/scripts"

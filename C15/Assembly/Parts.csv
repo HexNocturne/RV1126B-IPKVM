@@ -1,0 +1,191 @@
+﻿位号,数量,面别,器件值,厂家,厂家型号,立创料号,状态,自定义封装,库封装,模型来源,资料,工序,备注,阶段
+C1,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C10,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C11,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C12,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C13,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C14,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C15,1,顶面,10u,SAMSUNG(三星),CL10A106KP8NNNC,C19702,已匹配料号,0603,0603,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL10A106KP8NNNC/20411.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C16,1,顶面,4.7u,SAMSUNG(三星),CL10A475KP8NNNC,C1705,已匹配料号,0603,0603,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL10A475KP8NNNC/2057.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C17,1,顶面,4.7u,SAMSUNG(三星),CL10A475KP8NNNC,C1705,已匹配料号,0603,0603,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL10A475KP8NNNC/2057.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C18,1,顶面,22u 10V,muRata(村田),GRM21BR61A226ME51L,C77074,已匹配料号,0805,0805,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/GRM21BR61A226ME51L/78201.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C19,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C2,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C20,1,底面,10u,SAMSUNG(三星),CL10A106KP8NNNC,C19702,已匹配料号,0603,0603,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL10A106KP8NNNC/20411.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C21,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C25,1,顶面,100n,SAMSUNG(三星),CL05B104KB54PNC,C307331,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KB54PNC/291005.html,贴片,25 V 或更高，核查有效容量,首焊电源
+C26,1,顶面,10u 25V,SAMSUNG(三星),CL21A106KAYNNNE,C15850,已匹配料号,0805,0805,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL21A106KAYNNNE/16532.html,贴片,25 V 或更高，核查有效容量,首焊电源
+C27,1,顶面,10u 25V,SAMSUNG(三星),CL21A106KAYNNNE,C15850,已匹配料号,0805,0805,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL21A106KAYNNNE/16532.html,贴片,25 V 或更高，核查有效容量,首焊电源
+C28,1,顶面,22u 10V,muRata(村田),GRM21BR61A226ME51L,C77074,已匹配料号,0805,0805,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/GRM21BR61A226ME51L/78201.html,贴片,X7R/X5R ≥10 V，核查直流偏压,首焊电源
+C29,1,底面,4.7u,SAMSUNG(三星),CL10A475KP8NNNC,C1705,已匹配料号,0603,0603,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL10A475KP8NNNC/2057.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C3,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C30,1,底面,10u,SAMSUNG(三星),CL10A106KP8NNNC,C19702,已匹配料号,0603,0603,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL10A106KP8NNNC/20411.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C31,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C32,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C33,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C34,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C35,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C36,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C37,1,底面,4.7u,SAMSUNG(三星),CL10A475KP8NNNC,C1705,已匹配料号,0603,0603,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL10A475KP8NNNC/2057.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C38,1,底面,4.7u,SAMSUNG(三星),CL10A475KP8NNNC,C1705,已匹配料号,0603,0603,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL10A475KP8NNNC/2057.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C39,1,底面,10u,SAMSUNG(三星),CL10A106KP8NNNC,C19702,已匹配料号,0603,0603,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL10A106KP8NNNC/20411.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C4,1,顶面,15p C0G,FH(风华),0402CG150J500NT,C1548,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402CG150J500NT/1900.html,贴片,C0G，按晶体 CL 校正,后续分区验证，首焊不装
+C40,1,底面,10u,SAMSUNG(三星),CL10A106KP8NNNC,C19702,已匹配料号,0603,0603,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL10A106KP8NNNC/20411.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C41,1,底面,10u,SAMSUNG(三星),CL10A106KP8NNNC,C19702,已匹配料号,0603,0603,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL10A106KP8NNNC/20411.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C42,1,底面,22u 10V,muRata(村田),GRM21BR61A226ME51L,C77074,已匹配料号,0805,0805,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/GRM21BR61A226ME51L/78201.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C43,1,底面,22u 10V,muRata(村田),GRM21BR61A226ME51L,C77074,已匹配料号,0805,0805,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/GRM21BR61A226ME51L/78201.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C44,1,底面,22u 10V,muRata(村田),GRM21BR61A226ME51L,C77074,已匹配料号,0805,0805,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/GRM21BR61A226ME51L/78201.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C45,1,底面,15p C0G,FH(风华),0402CG150J500NT,C1548,已匹配料号,0402,0402,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/0402CG150J500NT/1900.html,贴片,C0G，按晶体 CL 校正,后续分区验证，首焊不装
+C46,1,底面,15p C0G,FH(风华),0402CG150J500NT,C1548,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402CG150J500NT/1900.html,贴片,C0G，按晶体 CL 校正,后续分区验证，首焊不装
+C47,1,底面,1u,SAMSUNG(三星),CL05A105KA5NQNC,C52923,已匹配料号,0402,0402,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/CL05A105KA5NQNC/53938.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C48,1,顶面,4.7u,SAMSUNG(三星),CL10A475KP8NNNC,C1705,已匹配料号,0603,0603,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL10A475KP8NNNC/2057.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C49,1,顶面,4.7u,SAMSUNG(三星),CL10A475KP8NNNC,C1705,已匹配料号,0603,0603,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL10A475KP8NNNC/2057.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C5,1,底面,15p C0G,FH(风华),0402CG150J500NT,C1548,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402CG150J500NT/1900.html,贴片,C0G，按晶体 CL 校正,后续分区验证，首焊不装
+C50,1,顶面,4.7u,SAMSUNG(三星),CL10A475KP8NNNC,C1705,已匹配料号,0603,0603,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL10A475KP8NNNC/2057.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C51,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C52,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C53,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C54,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C55,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C56,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C57,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C58,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C59,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C6,1,底面,10u,SAMSUNG(三星),CL10A106KP8NNNC,C19702,已匹配料号,0603,0603,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL10A106KP8NNNC/20411.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C60,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C61,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C62,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C63,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C64,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C65,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C66,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C67,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C68,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C69,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C7,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C70,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C71,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C72,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,首焊电源
+C73,1,顶面,75p C0G,EYANG(宇阳科技),C0402C0G750J500NTB,C115646,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/C0402C0G750J500NTB/116894.html,贴片,75 pF C0G，备选 GRM1555C1H750JA01D / C162121，确认封装与耐压,首焊电源
+C74,1,顶面,22u 10V,muRata(村田),GRM21BR61A226ME51L,C77074,已匹配料号,0805,0805,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/GRM21BR61A226ME51L/78201.html,贴片,X7R/X5R ≥10 V，核查直流偏压,首焊电源
+C75,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,电源旁路,后续分区验证，首焊不装
+C76,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,TX 隔直，确认核心板是否已有隔直后决定装 100 nF 或 0 Ω,暂缓，核 TX 耦合
+C77,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,TX 隔直，确认核心板是否已有隔直后决定装 100 nF 或 0 Ω,暂缓，核 TX 耦合
+C78,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,首焊不装，待核核心板 B62 内部分压及反向电流,暂缓，核 B62
+C8,1,底面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+C9,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压,后续分区验证，首焊不装
+D4,1,顶面,SS34,MDD(辰达半导体),SS34,C8678,已匹配料号,SMA,SMA(DO-214AC),LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/SS34/9178.html,贴片,1 脚阴极,首焊电源
+D5,1,底面,1N4148WS,CJ(江苏长电/长晶),1N4148WS,C2128,已匹配料号,SOD-323,SOD-323,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/1N4148WS/2485.html,贴片,1 脚阴极,后续分区验证，首焊不装
+D6,1,底面,1N4148WS,CJ(江苏长电/长晶),1N4148WS,C2128,已匹配料号,SOD-323,SOD-323,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/1N4148WS/2485.html,贴片,1 脚阴极,后续分区验证，首焊不装
+J1,2,顶面,ATK-CLRV1126B / 2x AXK5A2137YG,PANASONIC(松下),AXK5A2137YG,C2936851,已匹配料号,120P 0.5 mm,"SMD,P=0.5mm",参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/AXK5A2137YG/3289847.html,双座单独对位,A、B 各 1 只，合用 J1 位号，另备 ATK 核心板及支撑柱,后续双座独立装配
+J10,1,顶面,ATX 2x4 2.54,Ckmtw(灿科盟),B-2100S08P-B110,C124386,已匹配料号,2×4 2.54,"插件,P=2.54mm",LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/B-2100S08P-B110/125661.html,通孔,主板侧分组，LED 有极性,后续分区验证，首焊不装
+J11,1,顶面,VIDEO SEL 1x3,BOOMELE(博穆精密),2.54-1*3P针,C49257,已匹配料号,1×3 2.54,"插件,P=2.54mm",参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/2.54-1*3P%25E9%2592%2588/50265.html,通孔,另配一个短路帽,后续分区验证，首焊不装
+J12,1,顶面,PORT 2x3 PAIR SHUNTS,XFCN(兴飞),PZ254V-12-06P-RD,C41355731,已匹配料号,2×3 2.54,"插件,P=2.54mm",LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/PZ254V-12-06P-RD/43092917.html,通孔,先留空，数据联调先仅装 4–6 同排，绝不可跨排,后续分区验证，首焊不装
+J13,1,顶面,CS I2C 3V3,BOOMELE(博穆精密),2.54-1*3P针,C49257,已匹配料号,1×3 2.54,"插件,P=2.54mm",参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/2.54-1*3P%25E9%2592%2588/50265.html,通孔,CS 配置口，SCL SDA GND,后续分区验证，首焊不装
+J2,1,底面,FH12-30S-0.5SH,HRS(广濑),FH12-30S-0.5SH(55),C506793,已匹配料号,30P 0.5 mm,"SMD,P=0.5mm,卧贴",参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://atta.szlcsc.com/upload/public/pdf/source/20200402/C506791_7CB403EBF87F84682F415173294C9BF9.pdf,贴片,底面下接触，尾端厚度 0.30 mm，核对锁扣,后续分区验证，首焊不装
+J3,1,顶面,KUSBX-BS1N9-1-BL30,Kycon,KUSBX-BS1N9-1-BL30,C5780394,已匹配料号,9P+2 屏蔽脚,USB3.0-B TH,按原厂尺寸重建 / 外形和插脚,https://www.kycon.com/Pub_Eng_Draw/KUSBX-BS1N9-x-BL30.pdf,通孔,USB3-B，屏蔽孔距 12.04，实物核插合,先试装，后续分段焊接
+J4,1,顶面,LINK-PP LPJG0926HENL,LINK-PP,LPJG0926HENL,,按厂家型号复核,千兆 MagJack,,参数化外形 / PCB 焊盘对齐 / 非原厂实体,,通孔,11–14 均悬空，核对外壳定位柱和一次侧净距,后续分区验证，首焊不装
+J5,0,顶面,SYS_5V TEST / DNP,,,,不装,测试孔 2P,,不装,,不装,不装，禁止输入 12 V,永久不装，仅测量
+J6,1,顶面,UART0 3V3 1x3 P2.54,BOOMELE(博穆精密),2.54-1*3P针,C49257,已匹配料号,1×3 2.54 mm,"插件,P=2.54mm",LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/2.54-1*3P%25E9%2592%2588/50265.html,通孔,直排针，TX / RX / GND,后续分区验证，首焊不装
+J7,1,顶面,FOXCONN JPD1030-N521-4F,FOXCONN(富士康),JPD1030-N521-4F,C426213,已匹配料号,DC 5.5×2.1,插件,按原厂尺寸重建 / 外形和插脚,https://item.szlcsc.com/datasheet/JPD1030-N521-4F/419795.html,通孔,中心正极，3 条镀铜圆头槽，核实成品尺寸及插合,首焊电源
+J8,1,顶面,TF C111196,SOFNG(硕方),TF-15x15,C111196,已匹配料号,microSD,SMD,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/TF-15x15/112422.html,贴片,按 C111196 复核开口、检测触点与定位柱,后续分区验证，首焊不装
+J9,1,顶面,12401610E4#2A,Amphenol,12401610E4#2A,C5119948,已匹配料号,卧式 24P SMT + 4 壳脚,USB-C 0.50 mm,KiCad STEP / Rev C 尺寸核对,https://cdn.amphenol-cs.com/media/wysiwyg/files/drawing/c12401610_c.pdf,混装,卧式 24P，4 个镀铜槽。先试装 N2 和 S3，混装，核实吸取点,先试装，后续分段焊接
+L1,1,底面,2.2uH SWPA3012S2R2NT,Sunlord(顺络),SWPA3012S2R2NT,C182126,已匹配料号,3012,"SMD,3x3mm",LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/SWPA3012S2R2NT/193525.html,贴片,2.2 µH，PHY 内置开关稳压器,后续分区验证，首焊不装
+L2,1,底面,2.2uH SWPA3012S2R2NT,Sunlord(顺络),SWPA3012S2R2NT,C182126,已匹配料号,3012,"SMD,3x3mm",LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/SWPA3012S2R2NT/193525.html,贴片,核实饱和电流及温升,后续分区验证，首焊不装
+L3,1,底面,2.2uH SWPA3012S2R2NT,Sunlord(顺络),SWPA3012S2R2NT,C182126,已匹配料号,3012,"SMD,3x3mm",LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/SWPA3012S2R2NT/193525.html,贴片,核实饱和电流及温升,后续分区验证，首焊不装
+L4,1,底面,2.2uH SWPA3012S2R2NT,Sunlord(顺络),SWPA3012S2R2NT,C182126,已匹配料号,3012,"SMD,3x3mm",LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/SWPA3012S2R2NT/193525.html,贴片,核实饱和电流及温升,后续分区验证，首焊不装
+L5,1,顶面,10uH MWSA0603S,Sunlord(顺络),MWSA0603S-100MT,C132141,已匹配料号,MWSA0603S,"SMD,7x6.6mm",LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/MWSA0603S-100MT/143440.html,贴片,10uH，2脚为5V输出，复核饱和电流及温升,首焊电源
+LD1,1,顶面,LED 0603 K1,KENTO,KT-0603R,C2286,已匹配料号,0603,0603,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/KT-0603R/2659.html,贴片,1 脚阴极,后续分区验证，首焊不装
+LD2,1,顶面,LED 0603 K1,KENTO,KT-0603R,C2286,已匹配料号,0603,0603,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/KT-0603R/2659.html,贴片,1 脚阴极,后续分区验证，首焊不装
+OK1,1,底面,AQY212S,PANASONIC(松下),AQY212S,C1525231,已匹配料号,SOP4,SOP-4-2.54mm,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/AQY212S/1616030.html,贴片,核对 1 脚及引脚跨度,后续分区验证，首焊不装
+OK2,1,底面,AQY212S,PANASONIC(松下),AQY212S,C1525231,已匹配料号,SOP4,SOP-4-2.54mm,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/AQY212S/1616030.html,贴片,核对 1 脚及引脚跨度,后续分区验证，首焊不装
+OK3,1,底面,LTV-356T-C,LITEON(光宝),LTV-356T-C,C115452,已匹配料号,SOP4,SOP-4-2.54mm,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/LTV-356T-C/116700.html,贴片,核对 1 脚及引脚跨度,后续分区验证，首焊不装
+OK4,1,底面,LTV-356T-C,LITEON(光宝),LTV-356T-C,C115452,已匹配料号,SOP4,SOP-4-2.54mm,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/LTV-356T-C/116700.html,贴片,核对 1 脚及引脚跨度,后续分区验证，首焊不装
+Q1,1,底面,MMBT3904,PANJIT(强茂),MMBT3904_R1_00001,C5674102,已匹配料号,SOT-23,SOT-23,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/MMBT3904_R1_00001/6595350.html,贴片,按型号核对极性,后续分区验证，首焊不装
+Q2,1,底面,MMBT3904,PANJIT(强茂),MMBT3904_R1_00001,C5674102,已匹配料号,SOT-23,SOT-23,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/MMBT3904_R1_00001/6595350.html,贴片,按型号核对极性,后续分区验证，首焊不装
+Q3,1,底面,BSS138,AnBon(安邦),BSS138,C193019,已匹配料号,SOT-23,SOT-23,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/BSS138/226058.html,贴片,按型号核对极性,后续分区验证，首焊不装
+Q4,1,底面,BSS138,AnBon(安邦),BSS138,C193019,已匹配料号,SOT-23,SOT-23,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/BSS138/226058.html,贴片,按型号核对极性,后续分区验证，首焊不装
+Q5,1,底面,BSS138,AnBon(安邦),BSS138,C193019,已匹配料号,SOT-23,SOT-23,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/BSS138/226058.html,贴片,按型号核对极性,后续分区验证，首焊不装
+Q6,1,底面,BSS138,AnBon(安邦),BSS138,C193019,已匹配料号,SOT-23,SOT-23,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/BSS138/226058.html,贴片,按型号核对极性,后续分区验证，首焊不装
+R1,1,底面,10k,UNI-ROYAL(厚声),0402WGF1002TCE,C25744,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF1002TCE/26487.html,贴片,首焊不装，待核核心板 B62 内部分压及反向电流,暂缓，核 B62
+R10,1,顶面,1.5k,UNI-ROYAL(厚声),0402WGF1501TCE,C25867,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf,贴片,1%,后续分区验证，首焊不装
+R16,1,顶面,47k,UNI-ROYAL(厚声),0402WGF4702TCE,C25792,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF4702TCE/26535.html,贴片,SD_EN 47 kΩ 下拉，断电时关闭卡电源,后续分区验证，首焊不装
+R17,1,顶面,22,UNI-ROYAL(厚声),0402WGF220JTCE,C25092,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf,贴片,SDMMC0 时钟源端串阻,后续分区验证，首焊不装
+R18,1,底面,4.7k,UNI-ROYAL(厚声),0402WGF4701TCE,C25900,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF4701TCE/26643.html,贴片,1%,后续分区验证，首焊不装
+R19,1,底面,4.7k,UNI-ROYAL(厚声),0402WGF4701TCE,C25900,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF4701TCE/26643.html,贴片,1%,后续分区验证，首焊不装
+R2,1,底面,14.3k 1%,UNI-ROYAL,0402WGF1432TCE,C25855,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://datasheet.lcsc.com/datasheet/pdf/0a975aaa49b7c97f38a963127be4a823.pdf?productCode=C25855,贴片,首焊不装，待核核心板 B62 内部分压及反向电流,暂缓，核 B62
+R20,1,底面,47k,UNI-ROYAL(厚声),0402WGF4702TCE,C25792,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF4702TCE/26535.html,贴片,1%,后续分区验证，首焊不装
+R21,1,底面,47k,UNI-ROYAL(厚声),0402WGF4702TCE,C25792,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF4702TCE/26535.html,贴片,1%,后续分区验证，首焊不装
+R22,1,底面,330,UNI-ROYAL(厚声),0402WGF3300TCE,C25104,已匹配料号,0402,0402,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/0402WGF3300TCE/25847.html,贴片,1%,后续分区验证，首焊不装
+R23,1,底面,330,UNI-ROYAL(厚声),0402WGF3300TCE,C25104,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF3300TCE/25847.html,贴片,1%,后续分区验证，首焊不装
+R24,1,底面,1k,UNI-ROYAL(厚声),0402WGF1001TCE,C11702,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF1001TCE/12256.html,贴片,1%,后续分区验证，首焊不装
+R25,1,底面,1k,UNI-ROYAL(厚声),0402WGF1001TCE,C11702,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF1001TCE/12256.html,贴片,1%,后续分区验证，首焊不装
+R26,1,底面,47k,UNI-ROYAL(厚声),0402WGF4702TCE,C25792,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF4702TCE/26535.html,贴片,1%,后续分区验证，首焊不装
+R27,1,底面,47k,UNI-ROYAL(厚声),0402WGF4702TCE,C25792,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF4702TCE/26535.html,贴片,1%,后续分区验证，首焊不装
+R28,1,顶面,10k,UNI-ROYAL(厚声),0402WGF1002TCE,C25744,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF1002TCE/26487.html,贴片,U8 使能上拉到 VID33,后续分区验证，首焊不装
+R29,1,底面,2.55k 1%,Panasonic,ERJ2RKF2551X,C242163,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://datasheet.lcsc.com/datasheet/pdf/e1cc8705ed2e5cb1d8032e8badea2c81.pdf?productCode=C242163,贴片,USB 数据模式，每路 2×2.55 kΩ，安装 U7 前核对 Rd,后续分区验证，首焊不装
+R3,1,顶面,470,UNI-ROYAL(厚声),0402WGF4700TCE,C25117,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF4700TCE/25860.html,贴片,1%,后续分区验证，首焊不装
+R30,1,底面,2.55k 1%,Panasonic,ERJ2RKF2551X,C242163,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://datasheet.lcsc.com/datasheet/pdf/e1cc8705ed2e5cb1d8032e8badea2c81.pdf?productCode=C242163,贴片,USB 数据模式，每路 2×2.55 kΩ，安装 U7 前核对 Rd,后续分区验证，首焊不装
+R31,1,底面,2.55k 1%,Panasonic,ERJ2RKF2551X,C242163,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://datasheet.lcsc.com/datasheet/pdf/e1cc8705ed2e5cb1d8032e8badea2c81.pdf?productCode=C242163,贴片,USB 数据模式，每路 2×2.55 kΩ，安装 U7 前核对 Rd,后续分区验证，首焊不装
+R32,1,底面,2.55k 1%,Panasonic,ERJ2RKF2551X,C242163,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://datasheet.lcsc.com/datasheet/pdf/e1cc8705ed2e5cb1d8032e8badea2c81.pdf?productCode=C242163,贴片,USB 数据模式，每路 2×2.55 kΩ，安装 U7 前核对 Rd,后续分区验证，首焊不装
+R33,1,底面,4.7k,UNI-ROYAL(厚声),0402WGF4701TCE,C25900,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF4701TCE/26643.html,贴片,1%,后续分区验证，首焊不装
+R34,1,底面,4.7k,UNI-ROYAL(厚声),0402WGF4701TCE,C25900,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF4701TCE/26643.html,贴片,1%,后续分区验证，首焊不装
+R35,1,底面,4.7k,UNI-ROYAL(厚声),0402WGF4701TCE,C25900,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF4701TCE/26643.html,贴片,1%,后续分区验证，首焊不装
+R36,1,底面,4.7k,UNI-ROYAL(厚声),0402WGF4701TCE,C25900,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF4701TCE/26643.html,贴片,1%,后续分区验证，首焊不装
+R37,1,底面,4.7k,UNI-ROYAL(厚声),0402WGF4701TCE,C25900,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF4701TCE/26643.html,贴片,1%,后续分区验证，首焊不装
+R38,1,底面,4.7k,UNI-ROYAL(厚声),0402WGF4701TCE,C25900,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF4701TCE/26643.html,贴片,1%,后续分区验证，首焊不装
+R39,1,底面,4.7k,UNI-ROYAL(厚声),0402WGF4701TCE,C25900,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF4701TCE/26643.html,贴片,1%,后续分区验证，首焊不装
+R4,1,顶面,470,UNI-ROYAL(厚声),0402WGF4700TCE,C25117,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF4700TCE/25860.html,贴片,1%,后续分区验证，首焊不装
+R40,1,底面,4.7k,UNI-ROYAL(厚声),0402WGF4701TCE,C25900,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF4701TCE/26643.html,贴片,1%,后续分区验证，首焊不装
+R41,1,底面,450k,UNI-ROYAL(厚声),0402WGF4503TCE,C407681,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF4503TCE/396238.html,贴片,1%,后续分区验证，首焊不装
+R42,1,底面,100k,UNI-ROYAL(厚声),0402WGF1003TCE,C25741,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF1003TCE/26484.html,贴片,1%,后续分区验证，首焊不装
+R43,1,底面,66.5k,UNI-ROYAL(厚声),0402WGF6652TCE,C29381,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF6652TCE/30135.html,贴片,1%,后续分区验证，首焊不装
+R44,1,底面,100k,UNI-ROYAL(厚声),0402WGF1003TCE,C25741,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF1003TCE/26484.html,贴片,1%,后续分区验证，首焊不装
+R45,1,底面,100k,UNI-ROYAL(厚声),0402WGF1003TCE,C25741,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF1003TCE/26484.html,贴片,1%,后续分区验证，首焊不装
+R46,1,底面,100k,UNI-ROYAL(厚声),0402WGF1003TCE,C25741,已匹配料号,0402,0402,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/0402WGF1003TCE/26484.html,贴片,1%,后续分区验证，首焊不装
+R47,1,底面,1M,UNI-ROYAL(厚声),0402WGF1004TCE,C26083,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF1004TCE/26826.html,贴片,1%,后续分区验证，首焊不装
+R48,1,顶面,7.68k 1%,UNI-ROYAL(厚声),0402WGF7681TCE,C25919,已匹配料号,0402,0402,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/0402WGF7681TCE/26662.html,贴片,1%,后续分区验证，首焊不装
+R49,1,底面,1k,UNI-ROYAL(厚声),0402WGF1001TCE,C11702,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF1001TCE/12256.html,贴片,1%,后续分区验证，首焊不装
+R5,1,顶面,2.49k 1%,UNI-ROYAL(厚声),0402WGF2491TCE,C25884,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF2491TCE/26627.html,贴片,1% 厚膜，R5 为 PHY 偏置,后续分区验证，首焊不装
+R50,1,顶面,100k,UNI-ROYAL(厚声),0402WGF1003TCE,C25741,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF1003TCE/26484.html,贴片,1%,后续分区验证，首焊不装
+R51,1,顶面,33k,UNI-ROYAL(厚声),0402WGF3302TCE,C25779,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf,贴片,1%,后续分区验证，首焊不装
+R52,1,底面,2.2k,UNI-ROYAL(厚声),0402WGF2201TCE,C25879,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF2201TCE/26622.html,贴片,1%,后续分区验证，首焊不装
+R53,1,底面,2.2k,UNI-ROYAL(厚声),0402WGF2201TCE,C25879,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF2201TCE/26622.html,贴片,1%,后续分区验证，首焊不装
+R54,1,顶面,4.7k,UNI-ROYAL(厚声),0402WGF4701TCE,C25900,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF4701TCE/26643.html,贴片,1%,后续分区验证，首焊不装
+R55,1,顶面,4.7k,UNI-ROYAL(厚声),0402WGF4701TCE,C25900,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF4701TCE/26643.html,贴片,1%,后续分区验证，首焊不装
+R56,1,顶面,102k 0.1%,YAGEO,RT0402BRD07102KL,C852473,已匹配料号,0402,0402,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C852473,贴片,5 V 上臂，±0.1%，25 ppm/°C,首焊电源
+R57,1,顶面,13.7k 0.1%,Viking,ARG02BTC1372,C1509606,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://datasheet.lcsc.com/datasheet/pdf/ec3e308e963624b453a77b63220f4bbf.pdf?productCode=C1509606,贴片,5 V 下臂，±0.1%，25 ppm/°C,首焊电源
+R58,1,顶面,22,UNI-ROYAL(厚声),0402WGF220JTCE,C25092,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf,贴片,1%,后续分区验证，首焊不装
+R59,1,顶面,22,UNI-ROYAL(厚声),0402WGF220JTCE,C25092,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf,贴片,1%,后续分区验证，首焊不装
+R6,1,顶面,2.2k,UNI-ROYAL(厚声),0402WGF2201TCE,C25879,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF2201TCE/26622.html,贴片,1%,后续分区验证，首焊不装
+R60,1,顶面,22,UNI-ROYAL(厚声),0402WGF220JTCE,C25092,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf,贴片,1%,后续分区验证，首焊不装
+R61,1,顶面,22,UNI-ROYAL(厚声),0402WGF220JTCE,C25092,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf,贴片,1%,后续分区验证，首焊不装
+R62,1,顶面,22,UNI-ROYAL(厚声),0402WGF220JTCE,C25092,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf,贴片,1%,后续分区验证，首焊不装
+R63,1,顶面,22,UNI-ROYAL(厚声),0402WGF220JTCE,C25092,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://atta.szlcsc.com/upload/public/pdf/source/20200306/C422600_1E6D84923E4A46A82E41ADD87F860B5C.pdf,贴片,1%,后续分区验证，首焊不装
+R64,1,顶面,10k,UNI-ROYAL(厚声),0402WGF1002TCE,C25744,已匹配料号,0402,0402,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/0402WGF1002TCE/26487.html,贴片,USB 数据模式 AMSEL 上拉,后续分区验证，首焊不装
+R65,1,顶面,10k,UNI-ROYAL(厚声),0402WGF1002TCE,C25744,已匹配料号,0402,0402,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/0402WGF1002TCE/26487.html,贴片,USB 数据模式 AMSEL 下拉,后续分区验证，首焊不装
+R7,1,顶面,2.2k,UNI-ROYAL(厚声),0402WGF2201TCE,C25879,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF2201TCE/26622.html,贴片,1%,后续分区验证，首焊不装
+R8,1,顶面,2.2k,UNI-ROYAL(厚声),0402WGF2201TCE,C25879,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF2201TCE/26622.html,贴片,1%,后续分区验证，首焊不装
+R9,1,顶面,10k,UNI-ROYAL(厚声),0402WGF1002TCE,C25744,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/0402WGF1002TCE/26487.html,贴片,1%,后续分区验证，首焊不装
+SW1,1,顶面,B3F-1000,OMRON(欧姆龙),B3F-1000,C93157,已匹配料号,6×6 THT,"插件-4P,6x6mm",LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/B3F-1000/94352.html,通孔,常开轻触，横向两脚内部常通,后续分区验证，首焊不装
+SW2,1,顶面,B3F-1000,OMRON(欧姆龙),B3F-1000,C93157,已匹配料号,6×6 THT,"插件-4P,6x6mm",LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/B3F-1000/94352.html,通孔,常开轻触，横向两脚内部常通,后续分区验证，首焊不装
+TV1,1,底面,PESD5V0F1BL,Nexperia(安世),"PESD5V0F1BL,315",C45961,已匹配料号,SOD882,DFN1006-2,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/PESD5V0F1BL%252C315/46964.html,贴片,双向低电容 USB 保护,后续分区验证，首焊不装
+TV2,1,底面,PESD5V0F1BL,Nexperia(安世),"PESD5V0F1BL,315",C45961,已匹配料号,SOD882,DFN1006-2,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/PESD5V0F1BL%252C315/46964.html,贴片,双向低电容 USB 保护,后续分区验证，首焊不装
+TV3,1,底面,PESD5V0F1BL,Nexperia(安世),"PESD5V0F1BL,315",C45961,已匹配料号,SOD882,DFN1006-2,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/PESD5V0F1BL%252C315/46964.html,贴片,双向低电容 USB 保护,后续分区验证，首焊不装
+TV4,1,底面,PESD5V0F1BL,Nexperia(安世),"PESD5V0F1BL,315",C45961,已匹配料号,SOD882,DFN1006-2,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/PESD5V0F1BL%252C315/46964.html,贴片,双向低电容 USB 保护,后续分区验证，首焊不装
+U1,1,顶面,YT8531C,Motorcomm(裕太微),YT8531C,C5357044,已匹配料号,QFN40 5×5 P0.4,QFN-40,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/YT8531C/6163409.html,贴片,查国内库存，不能直接以 D/P 版代替,后续分区验证，首焊不装
+U10,1,底面,AP2112K-1.8TRG1,DIODES(美台),AP2112K-1.8TRG1,C176944,已匹配料号,SOT-23-5,SOT-25,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://item.szlcsc.com/datasheet/AP2112K-1.8TRG1/188335.html,贴片,检查引脚及上下电时序,后续分区验证，首焊不装
+U11,1,底面,TLV62569DBVR,TI(德州仪器),TLV62569DBVR,C141836,已匹配料号,SOT-23-5,SOT-23-5,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://www.ti.com/cn/lit/ds/symlink/tlv62569.pdf,贴片,检查引脚及上下电时序,后续分区验证，首焊不装
+U12,1,底面,TLV62569DBVR,TI(德州仪器),TLV62569DBVR,C141836,已匹配料号,SOT-23-5,SOT-23-5,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://www.ti.com/cn/lit/ds/symlink/tlv62569.pdf,贴片,检查引脚及上下电时序,后续分区验证，首焊不装
+U13,1,底面,TLV62569DBVR,TI(德州仪器),TLV62569DBVR,C141836,已匹配料号,SOT-23-5,SOT-23-5,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://www.ti.com/cn/lit/ds/symlink/tlv62569.pdf,贴片,检查引脚及上下电时序,后续分区验证，首焊不装
+U14,1,顶面,TPS54302DDCR,TI(德州仪器),TPS54302DDCR,C311983,已匹配料号,SOT-23-6,TSOT-23-6,LCEDA 原生 OBJ / 已绑定库模型,https://www.ti.com/cn/lit/ds/symlink/tps54302.pdf,贴片,1脚GND，EN悬空自启动，复核下电及环路,首焊电源
+U15,1,顶面,HD3SS3212RKSR,Texas Instruments,HD3SS3212RKSR,,按厂家型号复核,RKS0020A 2.5×4.5 mm,,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://www.ti.com/lit/ds/symlink/hd3ss3212.pdf,贴片,检查 21 脚接地与钢网分窗,后续分区验证，首焊不装
+U2,1,顶面,AP2112K-3.3TRG1,DIODES(美台),AP2112K-3.3TRG1,C51118,已匹配料号,SOT-25,SOT-25-5,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/AP2112K-3.3TRG1/52131.html,贴片,3.3 V，1 VIN、2 GND、3 EN、4 NC、5 VOUT,后续分区验证，首焊不装
+U3,1,底面,AP2112K-3.3TRG1,DIODES(美台),AP2112K-3.3TRG1,C51118,已匹配料号,SOT-23-5,SOT-25-5,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/AP2112K-3.3TRG1/52131.html,贴片,检查引脚及上下电时序,后续分区验证，首焊不装
+U5,1,底面,TS3USB221ARSER,TI(德州仪器),TS3USB221ARSER,C128396,已匹配料号,RSE-10,UQFN-10(1.5x2),参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://www.ti.com/cn/lit/ds/symlink/ts3usb221a.pdf,贴片,USB 2.0 通道开关,后续分区验证，首焊不装
+U6,1,底面,LT6911UXC QFN64-P0.4 VERIFY,Lontium,LT6911UXC,,按厂家型号复核,QFN64 P0.4,,参数化外形 / PCB 焊盘对齐 / 非原厂实体,,贴片,已接 MIPI A，暂缺完整原厂封装及固件证据,暂缓，核原厂资料和固件
+U7,1,顶面,CS5266AN,Capstone,CS5266AN,,按厂家型号复核,QFN68 P0.4,,参数化外形 / PCB 焊盘对齐 / 非原厂实体,,贴片,待确认固件、Rd 和 48/49 脚,暂缓，核原厂资料和固件
+U8,1,顶面,HD3SS460RHRR,TI(德州仪器),HD3SS460RHRR,C473341,已匹配料号,RHR-28,WQFN-28-EP(3.6x5.6),参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://www.ti.com/cn/lit/gpn/hd3ss460,贴片,双通道 DP 与 USB 3.x 翻转开关，核实裸焊盘和 EN 时序,后续分区验证，首焊不装
+U9,1,底面,TLV7031DBVR,TI(德州仪器),TLV7031DBVR,C2869832,已匹配料号,SOT-23-5,SOT-23-5,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://www.ti.com/cn/lit/ds/symlink/tlv7042.pdf,贴片,CC 比较器,后续分区验证，首焊不装
+Y1,1,顶面,25MHz 10pF 3225,ECS,ECS-250-10-33B-CKM-TR,C2450901,已匹配料号,3225 4P,SMD3225-4P,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/ECS-250-10-33B-CKM-TR/2542755.html,贴片,无源晶体，1/3 振荡，2/4 接地,后续分区验证，首焊不装
+Y2,1,底面,24MHz 3225,NDK,NX3225SA-24MHZ-EXS00A-CS08583,C2762192,已匹配料号,3225 4P,SMD3225-4P,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/NX3225SA-24MHZ-EXS00A-CS08583/2887895.html,贴片,24 MHz，按 LT 参考设计复核,后续分区验证，首焊不装

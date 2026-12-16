@@ -1,0 +1,14 @@
+﻿位号,数量,面别,器件值,厂家,厂家型号,立创料号,状态,自定义封装,库封装,模型来源,资料,工序,备注
+J7,1,顶面,FOXCONN JPD1030-N521-4F,FOXCONN(富士康),JPD1030-N521-4F,C426213,已匹配料号,DC 5.5×2.1,插件,按原厂尺寸重建 / 外形和插脚,https://item.szlcsc.com/datasheet/JPD1030-N521-4F/419795.html,通孔,中心正极，3 条镀铜圆头槽，核实成品尺寸及插合
+D4,1,顶面,SS34,MDD(辰达半导体),SS34,C8678,已匹配料号,SMA,SMA(DO-214AC),LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/SS34/9178.html,贴片,1 脚阴极
+U14,1,顶面,TPS54302DDCR,TI(德州仪器),TPS54302DDCR,C311983,已匹配料号,SOT-23-6,TSOT-23-6,LCEDA 原生 OBJ / 已绑定库模型,https://www.ti.com/cn/lit/ds/symlink/tps54302.pdf,贴片,1脚GND，EN悬空自启动，复核下电及环路
+C25,1,顶面,100n,SAMSUNG(三星),CL05B104KB54PNC,C307331,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KB54PNC/291005.html,贴片,25 V 或更高，核查有效容量
+C26,1,顶面,10u 25V,SAMSUNG(三星),CL21A106KAYNNNE,C15850,已匹配料号,0805,0805,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL21A106KAYNNNE/16532.html,贴片,25 V 或更高，核查有效容量
+C27,1,顶面,10u 25V,SAMSUNG(三星),CL21A106KAYNNNE,C15850,已匹配料号,0805,0805,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL21A106KAYNNNE/16532.html,贴片,25 V 或更高，核查有效容量
+C28,1,顶面,22u 10V,muRata(村田),GRM21BR61A226ME51L,C77074,已匹配料号,0805,0805,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/GRM21BR61A226ME51L/78201.html,贴片,X7R/X5R ≥10 V，核查直流偏压
+C72,1,顶面,100n,SAMSUNG(三星),CL05B104KO5NNNC,C1525,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/CL05B104KO5NNNC/1877.html,贴片,X7R/X5R ≥10 V，核查直流偏压
+C73,1,顶面,75p C0G,EYANG(宇阳科技),C0402C0G750J500NTB,C115646,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/C0402C0G750J500NTB/116894.html,贴片,75 pF C0G，备选 GRM1555C1H750JA01D / C162121，确认封装与耐压
+C74,1,顶面,22u 10V,muRata(村田),GRM21BR61A226ME51L,C77074,已匹配料号,0805,0805,LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/GRM21BR61A226ME51L/78201.html,贴片,X7R/X5R ≥10 V，核查直流偏压
+R56,1,顶面,102k 0.1%,YAGEO,RT0402BRD07102KL,C852473,已匹配料号,0402,0402,参数化外形 / PCB 焊盘对齐 / 非原厂实体,https://datasheet.lcsc.com/datasheet/pdf/46d7760c582640714d605308a25a220a.pdf?productCode=C852473,贴片,5 V 上臂，±0.1%，25 ppm/°C
+R57,1,顶面,13.7k 0.1%,Viking,ARG02BTC1372,C1509606,已匹配料号,0402,0402,LCEDA 原生 OBJ / 已绑定库模型,https://datasheet.lcsc.com/datasheet/pdf/ec3e308e963624b453a77b63220f4bbf.pdf?productCode=C1509606,贴片,5 V 下臂，±0.1%，25 ppm/°C
+L5,1,顶面,10uH MWSA0603S,Sunlord(顺络),MWSA0603S-100MT,C132141,已匹配料号,MWSA0603S,"SMD,7x6.6mm",LCEDA 原生 OBJ / 已绑定库模型,https://item.szlcsc.com/datasheet/MWSA0603S-100MT/143440.html,贴片,10uH，2脚为5V输出，复核饱和电流及温升

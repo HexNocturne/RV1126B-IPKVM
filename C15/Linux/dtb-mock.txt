@@ -1,0 +1,8 @@
+PASS Version: DTC 1.7.2 C14 template, GPIO0_B0 active high, 3.3 V, 50 MHz, UHS disabled
+PASS simulated DTB + directory dual
+PASS simulated DTB + directory fixed
+PASS simulated DTB + directory blocked
+PASS simulated DTB + directory unresolved
+PASS simulated DTB + directory disabled
+PASS simulated DTB + directory shared
+PASS simulated DTB + directory no modes

@@ -1,0 +1,43 @@
+/*
+ * C14 integration example. Check the GPIO, pinctrl and controller labels
+ * against the target BSP. GPIO0_B0 is pin 8 in bank 0. Flags 0 = active high.
+ * Assign the GPIO to the fixed regulator, not to an active-low SD power mux.
+ * Configure native DETN with pull-up and CMD/DAT pull-ups in the BSP pinctrl.
+ */
+/ {
+    carrier_tf_3v3: regulator-tf-3v3 {
+        compatible = "regulator-fixed";
+        regulator-name = "carrier_tf_3v3";
+        regulator-min-microvolt = <3300000>;
+        regulator-max-microvolt = <3300000>;
+        gpio = <&gpio0 8 0>;
+        enable-active-high;
+    };
+};
+
+&sdmmc0 {
+    status = "okay";
+    bus-width = <4>;
+    vmmc-supply = <&carrier_tf_3v3>;
+    cap-sd-highspeed;
+    no-1-8-v;
+    max-frequency = <50000000>;
+    /delete-property/ sd-uhs-sdr12;
+    /delete-property/ sd-uhs-sdr25;
+    /delete-property/ sd-uhs-sdr50;
+    /delete-property/ sd-uhs-ddr50;
+    /delete-property/ sd-uhs-sdr104;
+};
+
+/* Only after verifying the module-side adjustable VQMMC and waveforms:
+&sdmmc0 {
+    /delete-property/ no-1-8-v;
+    vqmmc-supply = <&atk_verified_sd_io_regulator>;
+    sd-uhs-sdr12;
+    sd-uhs-sdr25;
+    sd-uhs-sdr50;
+    max-frequency = <100000000>;
+};
+ * Test DDR50 separately with a 50 MHz limit. The Rockchip design guide
+ * gives a controller limit of 200 MHz for SDR104. Verify timing and tuning.
+ */

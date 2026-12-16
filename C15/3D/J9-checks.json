@@ -1,0 +1,336 @@
+{
+  "unit": "mm",
+  "part": "Amphenol 12401610E4#2A",
+  "revision": "C14",
+  "scope": "Nominal connector geometry against the C14 target footprint. Does not inspect PCB or Gerber files, assembly tolerances or electrical behavior.",
+  "drawing": {
+    "revision": "C",
+    "url": "https://jlcpcb.com/api/file/downloadByFileSystemAccessId/8589784768490467328",
+    "sha256": "bb82ebf0b7d24e7ca9f6c3163cee95e57c55d724ffbb41dc3a7157d114ac0bb3"
+  },
+  "model": {
+    "kind": "KiCad community STEP, not vendor-authored",
+    "url": "https://gitlab.com/kicad/libraries/kicad-packages3D/-/raw/master/Connector_USB.3dshapes/USB_C_Receptacle_Amphenol_12401610E4-2A.step",
+    "sha256": "0fff21d93e9849e225695fc34dc559359fefeed80c8046e55eecc9f011ec2d87",
+    "license": "CC BY-SA 4.0 with KiCad design exception",
+    "placement": "Rotate +90 degrees around Z, then translate (+93.61,+59,0) mm, top PCB plane at Z0",
+    "step_readback_valid": true,
+    "bounds_mm": [
+      88.34,
+      54.4,
+      -0.9,
+      98.84,
+      63.6,
+      3.28
+    ],
+    "solids": 39,
+    "mesh_vertices": 5461,
+    "mesh_faces": 10790,
+    "mesh_file_sha256": "823d3524ec768e44e49f2a360d47458fda84c7a52f1588e21c628e9cba219daf"
+  },
+  "top_keepout_xyxy": [
+    91.2,
+    55.25,
+    98,
+    62.75
+  ],
+  "pcb_edge_x": 98,
+  "deviations": [
+    "N2 slot 0.65x0.95 at 89.25/62.60 replaced by round NPTH 0.95 at 89.20/62.60",
+    "S3 PTH and pad moved from 90.50/63.13 to 90.55/63.13"
+  ],
+  "N2_S3_drill_edge_clearance_mm": 0.45118,
+  "N2_S3_oval_pad_clearance_mm": 0.30118,
+  "N2_S3_must_recheck": true,
+  "target_sha256": "3fc1f9a90c4df13fbb8485ebeeab3425f1dcdd30c0ec57d7696aa0716b0a4a73",
+  "nominal_contacts": [
+    {
+      "pin": "A1",
+      "type": "SMD",
+      "terminal_XY_overlap_mm": [
+        0.6,
+        0.2
+      ],
+      "board_seat_mm": -0.0
+    },
+    {
+      "pin": "A2",
+      "type": "SMD",
+      "terminal_XY_overlap_mm": [
+        0.6,
+        0.2
+      ],
+      "board_seat_mm": -0.0
+    },
+    {
+      "pin": "A3",
+      "type": "SMD",
+      "terminal_XY_overlap_mm": [
+        0.6,
+        0.2
+      ],
+      "board_seat_mm": -0.0
+    },
+    {
+      "pin": "A4",
+      "type": "SMD",
+      "terminal_XY_overlap_mm": [
+        0.6,
+        0.2
+      ],
+      "board_seat_mm": -0.0
+    },
+    {
+      "pin": "A5",
+      "type": "SMD",
+      "terminal_XY_overlap_mm": [
+        0.6,
+        0.2
+      ],
+      "board_seat_mm": -0.0
+    },
+    {
+      "pin": "A6",
+      "type": "SMD",
+      "terminal_XY_overlap_mm": [
+        0.6,
+        0.2
+      ],
+      "board_seat_mm": -0.0
+    },
+    {
+      "pin": "A7",
+      "type": "SMD",
+      "terminal_XY_overlap_mm": [
+        0.6,
+        0.2
+      ],
+      "board_seat_mm": -0.0
+    },
+    {
+      "pin": "A8",
+      "type": "SMD",
+      "terminal_XY_overlap_mm": [
+        0.6,
+        0.2
+      ],
+      "board_seat_mm": -0.0
+    },
+    {
+      "pin": "A9",
+      "type": "SMD",
+      "terminal_XY_overlap_mm": [
+        0.6,
+        0.2
+      ],
+      "board_seat_mm": -0.0
+    },
+    {
+      "pin": "A10",
+      "type": "SMD",
+      "terminal_XY_overlap_mm": [
+        0.6,
+        0.2
+      ],
+      "board_seat_mm": -0.0
+    },
+    {
+      "pin": "A11",
+      "type": "SMD",
+      "terminal_XY_overlap_mm": [
+        0.6,
+        0.2
+      ],
+      "board_seat_mm": -0.0
+    },
+    {
+      "pin": "A12",
+      "type": "SMD",
+      "terminal_XY_overlap_mm": [
+        0.6,
+        0.2
+      ],
+      "board_seat_mm": -0.0
+    },
+    {
+      "pin": "B1",
+      "type": "SMD",
+      "terminal_XY_overlap_mm": [
+        0.59,
+        0.2
+      ],
+      "board_seat_mm": -0.0
+    },
+    {
+      "pin": "B2",
+      "type": "SMD",
+      "terminal_XY_overlap_mm": [
+        0.59,
+        0.2
+      ],
+      "board_seat_mm": -0.0
+    },
+    {
+      "pin": "B3",
+      "type": "SMD",
+      "terminal_XY_overlap_mm": [
+        0.59,
+        0.2
+      ],
+      "board_seat_mm": -0.0
+    },
+    {
+      "pin": "B4",
+      "type": "SMD",
+      "terminal_XY_overlap_mm": [
+        0.59,
+        0.2
+      ],
+      "board_seat_mm": -0.0
+    },
+    {
+      "pin": "B5",
+      "type": "SMD",
+      "terminal_XY_overlap_mm": [
+        0.59,
+        0.2
+      ],
+      "board_seat_mm": -0.0
+    },
+    {
+      "pin": "B6",
+      "type": "SMD",
+      "terminal_XY_overlap_mm": [
+        0.59,
+        0.2
+      ],
+      "board_seat_mm": -0.0
+    },
+    {
+      "pin": "B7",
+      "type": "SMD",
+      "terminal_XY_overlap_mm": [
+        0.59,
+        0.2
+      ],
+      "board_seat_mm": -0.0
+    },
+    {
+      "pin": "B8",
+      "type": "SMD",
+      "terminal_XY_overlap_mm": [
+        0.59,
+        0.2
+      ],
+      "board_seat_mm": -0.0
+    },
+    {
+      "pin": "B9",
+      "type": "SMD",
+      "terminal_XY_overlap_mm": [
+        0.59,
+        0.2
+      ],
+      "board_seat_mm": -0.0
+    },
+    {
+      "pin": "B10",
+      "type": "SMD",
+      "terminal_XY_overlap_mm": [
+        0.59,
+        0.2
+      ],
+      "board_seat_mm": -0.0
+    },
+    {
+      "pin": "B11",
+      "type": "SMD",
+      "terminal_XY_overlap_mm": [
+        0.59,
+        0.2
+      ],
+      "board_seat_mm": -0.0
+    },
+    {
+      "pin": "B12",
+      "type": "SMD",
+      "terminal_XY_overlap_mm": [
+        0.59,
+        0.2
+      ],
+      "board_seat_mm": -0.0
+    },
+    {
+      "pin": "S4",
+      "type": "PTH",
+      "nominal_model_XY_section_mm": [
+        96.1,
+        63.39,
+        96.8,
+        63.59
+      ],
+      "Z_mm": -0.1,
+      "min_nominal_clearance_mm": 0.13818
+    },
+    {
+      "pin": "S2",
+      "type": "PTH",
+      "nominal_model_XY_section_mm": [
+        96.1,
+        54.41,
+        96.8,
+        54.61
+      ],
+      "Z_mm": -0.1,
+      "min_nominal_clearance_mm": 0.13818
+    },
+    {
+      "pin": "S1",
+      "type": "PTH",
+      "nominal_model_XY_section_mm": [
+        90.15,
+        54.77,
+        90.85,
+        54.97
+      ],
+      "Z_mm": -0.1,
+      "min_nominal_clearance_mm": 0.13818
+    },
+    {
+      "pin": "S3",
+      "type": "PTH",
+      "nominal_model_XY_section_mm": [
+        90.15,
+        63.03,
+        90.85,
+        63.23
+      ],
+      "Z_mm": -0.1,
+      "min_nominal_clearance_mm": 0.10857
+    },
+    {
+      "pin": "N2",
+      "type": "NPTH",
+      "nominal_model_XY_section_mm": [
+        89.05,
+        62.25012,
+        89.45,
+        62.94988
+      ],
+      "Z_mm": -0.1,
+      "min_nominal_clearance_mm": 0.11687
+    },
+    {
+      "pin": "N1",
+      "type": "NPTH",
+      "nominal_model_XY_section_mm": [
+        89.05012,
+        55.2,
+        89.44988,
+        55.6
+      ],
+      "Z_mm": -0.1,
+      "min_nominal_clearance_mm": 0.12498
+    }
+  ]
+}

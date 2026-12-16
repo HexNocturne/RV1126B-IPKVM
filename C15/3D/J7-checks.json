@@ -1,0 +1,91 @@
+{
+  "part": "Foxconn JPD1030-N521-4F",
+  "reference": "J7",
+  "source": "https://datasheet.lcsc.com/datasheet/pdf/2181851ca4c4b2cfcb97fb3ac4797b59.pdf?productCode=C426213",
+  "kind": "Parametric illustration, reconstructed to published overall dimensions. Not a manufacturer CAD model.",
+  "scope": "Nominal lead/land comparison at z = -0.1 mm. Assumed lead cross-sections do not establish physical fit or hole tolerance.",
+  "units": "mm",
+  "orientation": "PCB global, Z0 top surface, insertion axis +X",
+  "bounds_mm": [
+    [
+      84.75,
+      36.4,
+      -4.1
+    ],
+    [
+      99.25,
+      45.8,
+      10.7
+    ]
+  ],
+  "vertices": 2930,
+  "triangles": 5844,
+  "sha256": "87ec021733201f616c05e927b7b232e7f89c3bb1db5f3de64762e9e3a326bd45",
+  "notes": [
+    "Body 14.5 x 9.0 x 10.7. Axis 6.5 mm above the board. X overhang 1.25 mm compared with vendor flush mounting.",
+    "Blade widths 2.8, 2.3, 2.4 mm per drawing. Thickness estimates 0.4, 0.2, 0.4 mm need measurement.",
+    "Drawing shows rectangular apertures. Each obround slot is 0.20 mm longer to accommodate rounded ends. Measure an actual connector for final fit."
+  ],
+  "nominal_contacts": [
+    {
+      "pin": "1",
+      "hole_center_mm": [
+        85.45,
+        40.9
+      ],
+      "hole_XY_mm": [
+        0.7,
+        3.3
+      ],
+      "model_sections_z_minus_0p1_mm": [
+        [
+          85.25,
+          39.5,
+          85.65,
+          42.3
+        ]
+      ],
+      "nominal_min_clearance_mm": 0.12638
+    },
+    {
+      "pin": "2",
+      "hole_center_mm": [
+        91.5,
+        40.9
+      ],
+      "hole_XY_mm": [
+        0.5,
+        2.7
+      ],
+      "model_sections_z_minus_0p1_mm": [
+        [
+          91.4,
+          39.75,
+          91.6,
+          42.05
+        ]
+      ],
+      "nominal_min_clearance_mm": 0.13818
+    },
+    {
+      "pin": "3",
+      "hole_center_mm": [
+        88.55,
+        45.6
+      ],
+      "hole_XY_mm": [
+        2.8,
+        0.7
+      ],
+      "model_sections_z_minus_0p1_mm": [
+        [
+          87.35,
+          45.4,
+          89.75,
+          45.8
+        ]
+      ],
+      "nominal_min_clearance_mm": 0.09999
+    }
+  ]
+}

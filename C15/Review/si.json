@@ -1,0 +1,995 @@
+{
+ "impedance": [
+  {
+   "nativePair": "AUX",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "CSI_D0",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "CSI_D1",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "CSI_D2",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "CSI_D3",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "CSI_CK",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "MDI0",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "MDI1",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "MDI2",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "MDI3",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "USB",
+   "targetOhm": 90,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "CAM_D0",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "CAM_D1",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "CAM_D2",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "CAM_D3",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "CAM_CK",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "TXA",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "TXB",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "RXA",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "RXB",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "DP0",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "DP1",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "TMC",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "TM0",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "TM1",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "TM2",
+   "targetOhm": 100,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "B",
+   "targetOhm": 90,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "C",
+   "targetOhm": 90,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "SOT",
+   "targetOhm": 90,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "SIT",
+   "targetOhm": 90,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "SIR",
+   "targetOhm": 90,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "SBT",
+   "targetOhm": 90,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "SBR",
+   "targetOhm": 90,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "SCT",
+   "targetOhm": 90,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "nativePair": "SCR",
+   "targetOhm": 90,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "net": "RXC",
+   "targetOhm": 50,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "net": "RXEN",
+   "targetOhm": 50,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "net": "RX0",
+   "targetOhm": 50,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "net": "RX1",
+   "targetOhm": 50,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "net": "RX2",
+   "targetOhm": 50,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "net": "RX3",
+   "targetOhm": 50,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "net": "TXC",
+   "targetOhm": 50,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "net": "TXEN",
+   "targetOhm": 50,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "net": "TX0",
+   "targetOhm": 50,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "net": "TX1",
+   "targetOhm": 50,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "net": "TX2",
+   "targetOhm": 50,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "net": "TX3",
+   "targetOhm": 50,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "net": "PRXC",
+   "targetOhm": 50,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "net": "PRXEN",
+   "targetOhm": 50,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "net": "PRX0",
+   "targetOhm": 50,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "net": "PRX1",
+   "targetOhm": 50,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "net": "PRX2",
+   "targetOhm": 50,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  },
+  {
+   "net": "PRX3",
+   "targetOhm": 50,
+   "tolerancePercent": 10,
+   "referenceNet": "GND",
+   "references": {
+    "1": [
+     15
+    ],
+    "2": [
+     18
+    ],
+    "16": [
+     15,
+     17
+    ]
+   }
+  }
+ ],
+ "power": [
+  {
+   "net": "ETH_3V3",
+   "sources": [
+    {
+     "ref": "U2",
+     "pin": "5",
+     "voltageV": 3.3
+    }
+   ],
+   "loads": [
+    {
+     "ref": "U1",
+     "pin": "11",
+     "currentA": 0.0341
+    },
+    {
+     "ref": "U1",
+     "pin": "40",
+     "currentA": 0.033
+    },
+    {
+     "ref": "U1",
+     "pin": "28",
+     "currentA": 0.0308
+    },
+    {
+     "ref": "U1",
+     "pin": "29",
+     "currentA": 0.0627
+    }
+   ],
+   "maxDropMv": 70,
+   "temperatureC": 60,
+   "viaPlatingMm": 0.02
+  }
+ ]
+}

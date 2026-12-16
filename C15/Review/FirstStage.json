@@ -1,0 +1,25 @@
+{
+  "sourceSha256": "7294b43390c04aad65cf0e581600b1e1fff5b17ad54c17e7a7248d1523601eae",
+  "stencilSha256": "8a17da9c163c9965027ab23bddd7b4f7fd88f787ac1ab8a3d609aa2814fd818e",
+  "apertures": 28,
+  "deltaMm2": 4.0326852968064473e-13,
+  "topSmt": [
+    "C25",
+    "C26",
+    "C27",
+    "C28",
+    "C72",
+    "C73",
+    "C74",
+    "D4",
+    "L5",
+    "R56",
+    "R57",
+    "U14"
+  ],
+  "hand": [
+    "J7"
+  ],
+  "outline": "Gerber_BoardOutlineLayer.GKO",
+  "outlineSha256": "3a06b2fd8a4130f44ca67c973b3a3907a8a207ad6d84a40ff0b943ea33c11950"
+}

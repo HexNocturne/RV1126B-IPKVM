@@ -1,0 +1,56 @@
+{
+  "routes": {
+    "B HS": {
+      "segments": "USB B",
+      "targetOhm": 90
+    },
+    "C A HS": {
+      "segments": "USB C",
+      "targetOhm": 90
+    },
+    "C B HS": {
+      "segments": "USB C",
+      "targetOhm": 90
+    },
+    "B TX": {
+      "segments": "SOT SIT SBT",
+      "targetOhm": 90
+    },
+    "B RX": {
+      "segments": "SIR SBR",
+      "targetOhm": 90
+    },
+    "C POL0 TX": {
+      "segments": "SOT SIT SCT TXA",
+      "targetOhm": 90
+    },
+    "C POL0 RX": {
+      "segments": "SIR SCR RXB",
+      "targetOhm": 90
+    },
+    "C POL1 TX": {
+      "segments": "SOT SIT SCT TXB",
+      "targetOhm": 90
+    },
+    "C POL1 RX": {
+      "segments": "SIR SCR RXA",
+      "targetOhm": 90
+    }
+  },
+  "ends": [
+    "near",
+    "far"
+  ],
+  "padFactors": [
+    0.5,
+    1,
+    1.5
+  ],
+  "edgesPs": [
+    50,
+    100,
+    200,
+    500
+  ],
+  "deltaTolerancePp": 0.002
+}

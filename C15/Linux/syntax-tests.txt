@@ -1,0 +1,7 @@
+PASS sh -n kvm-gadget.sh
+PASS dash -n kvm-gadget.sh
+PASS sh -n mmc-status.sh
+PASS dash -n mmc-status.sh
+PASS Python syntax check-vqmmc.py
+PASS Python syntax verify-local.py
+PASS unit structure and read-only invocation (not systemd-analyze)

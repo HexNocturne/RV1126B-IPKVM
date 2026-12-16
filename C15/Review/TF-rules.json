@@ -1,0 +1,152 @@
+{
+ "pcbUuid": "a0202e605fe59c4d",
+ "layers": 6,
+ "nets": {
+  "SD1": {
+   "pins": [
+    "J1.B32",
+    "J8.8"
+   ],
+   "layers": [
+    1,
+    2,
+    16
+   ],
+   "maxVias": 8,
+   "maxMm": 101.6
+  },
+  "SD0": {
+   "pins": [
+    "J1.B33",
+    "J8.7"
+   ],
+   "layers": [
+    1,
+    2,
+    16
+   ],
+   "maxVias": 8,
+   "maxMm": 101.6
+  },
+  "SDCMD": {
+   "pins": [
+    "J1.B35",
+    "J8.3"
+   ],
+   "layers": [
+    1,
+    2,
+    16
+   ],
+   "maxVias": 8,
+   "maxMm": 101.6
+  },
+  "SD3": {
+   "pins": [
+    "J1.B36",
+    "J8.2"
+   ],
+   "layers": [
+    1,
+    2,
+    16
+   ],
+   "maxVias": 8,
+   "maxMm": 101.6
+  },
+  "SD2": {
+   "pins": [
+    "J1.B37",
+    "J8.1"
+   ],
+   "layers": [
+    1,
+    2,
+    16
+   ],
+   "maxVias": 8,
+   "maxMm": 101.6
+  },
+  "SDCK": {
+   "pins": [
+    "J1.B34",
+    "R17.1"
+   ],
+   "layers": [
+    1,
+    2,
+    16
+   ],
+   "maxVias": 8,
+   "maxMm": 101.6
+  },
+  "SDCLK": {
+   "pins": [
+    "R17.2",
+    "J8.5"
+   ],
+   "layers": [
+    1,
+    2,
+    16
+   ],
+   "maxVias": 8,
+   "maxMm": 101.6
+  },
+  "SD_CD": {
+   "pins": [
+    "J1.B31",
+    "J8.9"
+   ],
+   "layers": [
+    1,
+    2,
+    16
+   ],
+   "maxVias": 8,
+   "maxMm": 101.6
+  },
+  "SD_EN": {
+   "pins": [
+    "J1.B30",
+    "U3.3",
+    "R16.1"
+   ],
+   "layers": [
+    1,
+    2,
+    16
+   ],
+   "maxVias": 8,
+   "maxMm": 101.6
+  },
+  "SD_3V3": {
+   "pins": [
+    "U3.5",
+    "J8.4",
+    "C30.1",
+    "C31.1"
+   ],
+   "layers": [
+    1,
+    2,
+    16
+   ],
+   "maxVias": 8,
+   "maxMm": 101.6
+  }
+ },
+ "groups": [
+  {
+   "name": "DATA_CMD",
+   "nets": [
+    "SD0",
+    "SD1",
+    "SD2",
+    "SD3",
+    "SDCMD"
+   ],
+   "maxSpreadMm": 3.048
+  }
+ ]
+}

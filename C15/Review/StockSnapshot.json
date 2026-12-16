@@ -1,0 +1,122 @@
+{
+  "scope": "LCSC public product offers at retrieval. No reservation, domestic stock or SMT allocation implied.",
+  "readings": [
+    {
+      "ref": "R56",
+      "sku": "C852473",
+      "mpn": "RT0402BRD07102KL",
+      "lcscInternationalInventoryLevel": 54420,
+      "url": "https://www.lcsc.com/product-detail/C852473.html",
+      "capturedAt": "2026-12-15T18:37:27+08:00",
+      "htmlSha256": "27225daae85f01caf52bc9e71b0a636fb0434a41c3024aee1e120fd282ccc5c3"
+    },
+    {
+      "ref": "R57",
+      "sku": "C1509606",
+      "mpn": "ARG02BTC1372",
+      "lcscInternationalInventoryLevel": 6620,
+      "url": "https://www.lcsc.com/product-detail/C1509606.html",
+      "capturedAt": "2026-12-15T18:37:27+08:00",
+      "htmlSha256": "cf0e9f8d4af8f17b7f205b4d7461d2841b3250a50f9855ecc5a609abb011a3e9"
+    },
+    {
+      "ref": "R2",
+      "sku": "C25855",
+      "mpn": "0402WGF1432TCE",
+      "lcscInternationalInventoryLevel": 111100,
+      "url": "https://www.lcsc.com/product-detail/C25855.html",
+      "capturedAt": "2026-12-15T18:47:38+08:00",
+      "htmlSha256": "62352547b38ee2d0b1931f253659364e9dcd84f41a68779a07139151e8e4fcad"
+    },
+    {
+      "ref": "R29-R32",
+      "sku": "C242163",
+      "mpn": "ERJ2RKF2551X",
+      "lcscInternationalInventoryLevel": 14900,
+      "url": "https://www.lcsc.com/product-detail/C242163.html",
+      "capturedAt": "2026-12-15T18:47:38+08:00",
+      "htmlSha256": "a0b85dd7abc89c650d4a287c5974c2ad6c9aa2441882d28f2a5bffa3d8f0ed00"
+    },
+    {
+      "ref": "J1",
+      "sku": "C2936851",
+      "mpn": "AXK5A2137YG",
+      "lcscInternationalInventoryLevel": 826,
+      "url": "https://www.lcsc.com/product-detail/C2936851.html",
+      "capturedAt": "2026-12-15T18:48:13+08:00",
+      "htmlSha256": "083ff52af711c14d9f6154e1a26785936795f8173e93aad66cc6fa907d17bd37"
+    },
+    {
+      "ref": "J7",
+      "sku": "C426213",
+      "mpn": "JPD1030-N521-4F",
+      "lcscInternationalInventoryLevel": 2611,
+      "url": "https://www.lcsc.com/product-detail/C426213.html",
+      "capturedAt": "2026-12-15T18:48:13+08:00",
+      "htmlSha256": "611e2fc68376426b6625dd1d27afa6084297a3acdef6644105aa8e7590bfb2c0"
+    },
+    {
+      "ref": "J8",
+      "sku": "C111196",
+      "mpn": "TF-15x15",
+      "lcscInternationalInventoryLevel": 93635,
+      "url": "https://www.lcsc.com/product-detail/C111196.html",
+      "capturedAt": "2026-12-15T18:48:14+08:00",
+      "htmlSha256": "0b6b695a6a0da71b9198c5537de44df824f3316be6e1cf374a08450dd2208070"
+    },
+    {
+      "ref": "J9",
+      "sku": "C5119948",
+      "mpn": "12401610E4#2A",
+      "lcscInternationalInventoryLevel": 3904,
+      "url": "https://www.lcsc.com/product-detail/C5119948.html",
+      "capturedAt": "2026-12-15T18:48:13+08:00",
+      "htmlSha256": "a54af0622173487a72ee221c8509e146b9fbafd962847757e16dba57d51f6d75"
+    },
+    {
+      "ref": "U1",
+      "sku": "C5357044",
+      "mpn": "YT8531C",
+      "lcscInternationalInventoryLevel": 0,
+      "url": "https://www.lcsc.com/product-detail/C5357044.html",
+      "capturedAt": "2026-12-15T18:48:13+08:00",
+      "htmlSha256": "ab35b0f6a536b22b01f8ac6a48875374a2eb71e7fa9078b453d3cb5530ca15b7"
+    },
+    {
+      "ref": "U14",
+      "sku": "C311983",
+      "mpn": "TPS54302DDCR",
+      "lcscInternationalInventoryLevel": 48385,
+      "url": "https://www.lcsc.com/product-detail/C311983.html",
+      "capturedAt": "2026-12-15T18:48:13+08:00",
+      "htmlSha256": "622989e64378cb013367df746e0cd3b9d9515bb87a00d27133d6ef9027255cc8"
+    },
+    {
+      "ref": "U2,U3",
+      "sku": "C51118",
+      "mpn": "AP2112K-3.3TRG1",
+      "lcscInternationalInventoryLevel": 3860,
+      "url": "https://www.lcsc.com/product-detail/C51118.html",
+      "capturedAt": "2026-12-15T18:48:14+08:00",
+      "htmlSha256": "9fa20ac3f778cceaa5e1b97ec98a759127a673b014940eafc5e81d3bbc7c4e48"
+    },
+    {
+      "ref": "D4",
+      "sku": "C8678",
+      "mpn": "SS34",
+      "lcscInternationalInventoryLevel": 565000,
+      "url": "https://www.lcsc.com/product-detail/C8678.html",
+      "capturedAt": "2026-12-15T18:48:13+08:00",
+      "htmlSha256": "fb9070810e1cb8076960595aa9e3901d14969e63da906f0ab62b68608bdbc2d8"
+    },
+    {
+      "ref": "C73 alternate",
+      "sku": "C162121",
+      "mpn": "GRM1555C1H750JA01D",
+      "lcscInternationalInventoryLevel": 1600,
+      "url": "https://www.lcsc.com/product-detail/C162121.html",
+      "capturedAt": "2026-12-15T18:48:53+08:00",
+      "htmlSha256": "975fa692e24e3b0f4e4295ad9edb86149585f33aff21f936f07fadb4d61adee9"
+    }
+  ]
+}

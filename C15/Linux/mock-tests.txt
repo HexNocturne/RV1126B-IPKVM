@@ -1,0 +1,16 @@
+PASS mock start /dev/mmcblk7p1 Specify the whole SD card
+PASS mock start /dev/mmcblk7 Refusing non-SD media
+PASS mock start /dev/mmcblk7 rw Mounted or inaccessible
+PASS mock start /dev/mmcblk7 rw Swap active
+PASS mock start /dev/mmcblk7 rw Write protected
+PASS mock start /dev/mmcblk7 rw UDC not SuperSpeed
+PASS mock start /dev/mmcblk7 Held by another device
+PASS mock start /dev/mmcblk7 ok
+PASS mock start /dev/mmcblk7 already exists
+PASS mock stop ok
+PASS mock start /dev/mmcblk7 rw kvm ok
+PASS kbd 63 bytes
+PASS mouse 50 bytes
+PASS mock status ok
+PASS mock stop Eject the disk
+PASS mock stop --host-ejected ok

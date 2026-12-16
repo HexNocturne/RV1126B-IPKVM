@@ -1,0 +1,1 @@
+{"description":"Hirose FH12 catalogue 0.5 mm bottom contact p4 and land p11, connector mounted bottom, tail enters from +Y. Looking through from PCB top, pin 1 at left.","connectors":[{"ref":"J2","side":"bottom","pins":["1","30"],"pin1ToLast":[1,0],"toleranceDeg":1}]}

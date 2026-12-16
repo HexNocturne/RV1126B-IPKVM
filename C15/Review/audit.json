@@ -1,0 +1,7125 @@
+{
+ "documentUuid": "a0202e605fe59c4d",
+ "mode": "preview",
+ "layerCount": 6,
+ "copper": [
+  {
+   "id": 1,
+   "name": "Top Layer",
+   "outer": true,
+   "material": "1 oz",
+   "thicknessMm": 0.035,
+   "labelOz": 1,
+   "estimatedOz": 1,
+   "expectedOz": 1,
+   "matches": true
+  },
+  {
+   "id": 15,
+   "name": "Inner1",
+   "outer": false,
+   "material": "0.5 oz",
+   "thicknessMm": 0.0152,
+   "labelOz": 0.5,
+   "estimatedOz": 0.434286,
+   "expectedOz": 0.5,
+   "matches": true
+  },
+  {
+   "id": 16,
+   "name": "Inner2",
+   "outer": false,
+   "material": "0.5 oz",
+   "thicknessMm": 0.0152,
+   "labelOz": 0.5,
+   "estimatedOz": 0.434286,
+   "expectedOz": 0.5,
+   "matches": true
+  },
+  {
+   "id": 17,
+   "name": "Inner3",
+   "outer": false,
+   "material": "0.5 oz",
+   "thicknessMm": 0.0152,
+   "labelOz": 0.5,
+   "estimatedOz": 0.434286,
+   "expectedOz": 0.5,
+   "matches": true
+  },
+  {
+   "id": 18,
+   "name": "Inner4",
+   "outer": false,
+   "material": "0.5 oz",
+   "thicknessMm": 0.0152,
+   "labelOz": 0.5,
+   "estimatedOz": 0.434286,
+   "expectedOz": 0.5,
+   "matches": true
+  },
+  {
+   "id": 2,
+   "name": "Bottom Layer",
+   "outer": true,
+   "material": "1 oz",
+   "thicknessMm": 0.035,
+   "labelOz": 1,
+   "estimatedOz": 1,
+   "expectedOz": 1,
+   "matches": true
+  }
+ ],
+ "unit": "mm",
+ "changes": [
+  {
+   "label": "Track min",
+   "before": 0.11999999999999998,
+   "after": 0.15
+  },
+  {
+   "label": "Via pad min",
+   "before": 0.4000000000000001,
+   "after": 0.6
+  },
+  {
+   "label": "Via pad default",
+   "before": 0.45,
+   "after": 0.6
+  },
+  {
+   "label": "Track/Track",
+   "before": 0.11999999999999998,
+   "after": 0.15
+  }
+ ],
+ "findings": [
+  {
+   "id": "007bab298af749df",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 35.55,
+    "y": 77
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "00834215006e2475",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 90.996,
+    "y": 61.04
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "00a6f0adc8e487ca",
+   "net": "X1B",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 66.352,
+    "y": 13.311999
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "01845b217f553c13",
+   "net": "VIDEO_5V",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 33.95,
+    "y": 65.2
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "01c99b5ddcd3da9a",
+   "net": "SCR_P",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 84.426105,
+    "y": 55.542584
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "025bccc9d45a7301",
+   "net": "LT_SCL",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 31.65,
+    "y": 51.8
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "02e77d15ff78c2a0",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 38.038277,
+    "y": 49.435228
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "03bb8808007b390f",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 61.055623,
+    "y": 78.269239
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "04ba5d88af9c03e1",
+   "net": "CS_SCL",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 67.188947,
+    "y": 55.509585
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "059effba7dabc7e4",
+   "net": "ETH_3V3",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 66.783091,
+    "y": 16.702975
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "0673634914b14391",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 53.6,
+    "y": 78.3
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "068b6e1473bd2d89",
+   "net": "PLED_A",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 50.7,
+    "y": 12.85
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "06b035e7178742d8",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 68.25,
+    "y": 53
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "071b36757bc6f43c",
+   "net": "FLIP",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 85.860003,
+    "y": 57.775597
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "080406560c78a98f",
+   "net": "SD1",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 53.660268,
+    "y": 73.892265
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "08a2e9245410ed71",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 55.868753,
+    "y": 63.008413
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "0984c2221c20eea5",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 60.2,
+    "y": 54.85
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "09c67cf013ff2a87",
+   "net": "PHY_1V1",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 69.734372,
+    "y": 17.640055
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "09eaf7283a6bb2f3",
+   "net": "USB_SEL",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 39.490478,
+    "y": 78.761039
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "0aea912040505b66",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 58.049761,
+    "y": 75.707933
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "0be2d434fb5951d8",
+   "net": "CS10",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 69.666378,
+    "y": 57.699715
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "0c868b6790d511b9",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 77.6044,
+    "y": 65.500982
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "0c9bfa1532b29189",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 72.65,
+    "y": 54.5
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "0d4a6308e3d515e0",
+   "net": "SBUA",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 84.112167,
+    "y": 62.3443
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "0e248a957bbbc418",
+   "net": "VIDEO_5V",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 66.9,
+    "y": 65.5
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "0e718cf2e7007b55",
+   "net": "CCB",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 90.996,
+    "y": 59.67
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "0e72b35f86971a0f",
+   "net": "ETH_3V3",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 71.47785,
+    "y": 74.881206
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "0ea74eb2ded59734",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 52.03053,
+    "y": 73.758365
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "0eeb7aab996ab477",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 10.67,
+    "y": 49.82
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "0f9c5fed5a081061",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 29.7,
+    "y": 51.2
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "10922295b9e074ce",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 83.4,
+    "y": 59
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "10c44c23c90c2b79",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 50.45,
+    "y": 53.2
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "113998003de76def",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 59.1,
+    "y": 70.7
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "113ce27047f1c75b",
+   "net": "VIDEO_5V",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 33.1,
+    "y": 66.05
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "12299c2d19b07dda",
+   "net": "RXA_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 85.871063,
+    "y": 61.395444
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "1238e5d8a18a9b05",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 51.55,
+    "y": 43.35
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "13136d9e0d320ca8",
+   "net": "SBR_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 76.513678,
+    "y": 74.770246
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "1438c2aa32a262a8",
+   "net": "PHY_1V1",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 64.925575,
+    "y": 16.647705
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "158ebc1889e19b62",
+   "net": "GND",
+   "layer": "跨���",
+   "positionMm": {
+    "x": 90.338,
+    "y": 64.620241
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "1643991cc93dc7be",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 43.1,
+    "y": 92.55
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "1692f9ae9cb925a7",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 55,
+    "y": 58
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "171584d52fca6e17",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 35.5,
+    "y": 37.05
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "174c112d451a7aa6",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 66.4,
+    "y": 63.9
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "179138ab2a836082",
+   "net": "LT12",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 38.5,
+    "y": 63.45
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "17aa11f308cb1ede",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 14.6,
+    "y": 26.798
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "181bd267928e77ac",
+   "net": "DP_EN",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 79.771581,
+    "y": 62.672858
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "188b4e9bd40a68d4",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 70.077545,
+    "y": 79.804342
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "18aa40fa4bcfe25d",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 55.891609,
+    "y": 67.440447
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "18d29d03e2c4b888",
+   "net": "RST_A",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 52.887662,
+    "y": 4.662227
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "18e1e42a53b71342",
+   "net": "PHY_1V1",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 70.228197,
+    "y": 21.533
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "19187be67b4b8622",
+   "net": "HPD",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 64.7,
+    "y": 63.4
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "199281be631f49a6",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 88.35,
+    "y": 78.388
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "1abc61363b15cb7e",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 75.15,
+    "y": 51.85
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "1ac3fb1904a51d6e",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 47.6,
+    "y": 75.7
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "1b08ceae7a78f462",
+   "net": "CS10",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 69.590208,
+    "y": 63.90977
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "1d43d811d33af580",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 61.20468,
+    "y": 23.20348
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "1da90f9fcf373982",
+   "net": "LT12",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 40.3,
+    "y": 66.250188
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "1e40334ef581b393",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 68.702123,
+    "y": 18.197992
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "1eb7c658c3b03eb8",
+   "net": "SYS_5V",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 20.500345,
+    "y": 54.930667
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "1ed209f4ca6e9343",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 71.25,
+    "y": 46.65
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "1ee9ad399966934c",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 60.25,
+    "y": 78.55
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "1eee38efa94fca18",
+   "net": "TM1_P",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 61.45,
+    "y": 57.08
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "1f837bfb9cfb26ba",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 46.1,
+    "y": 75.7
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "1f9a15126f7a11d0",
+   "net": "SCL4",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 38.65,
+    "y": 52.65
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "20291e0e3a1b8df9",
+   "net": "SD_CD",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 43.98584,
+    "y": 69.20046
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "212ab0462261643b",
+   "net": "LT_SDA",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 34.45,
+    "y": 52.95
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "22687447a778bc9e",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 78.758,
+    "y": 18.45
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "22c9527e38d5f1c8",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 9.98,
+    "y": 49.82
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "234cce43f2b723c5",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 47.1,
+    "y": 73.3
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "239e8873e0c76eac",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 71.071806,
+    "y": 60.833743
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "24a95f3e524d6bea",
+   "net": "SYS_5V",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 43.25,
+    "y": 39.1
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "24daf3dbd4503705",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 90.124747,
+    "y": 62.104989
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "24fc5fc7cb3a2985",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 76.5,
+    "y": 62.9
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "258e63f9f5c5d520",
+   "net": "SYS_5V",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 5.21,
+    "y": 54.82
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "25c1b70996611ccf",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 62.416884,
+    "y": 58.32454
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "25ed1a8083f9a429",
+   "net": "SD_CD",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 14.128315,
+    "y": 54.746057
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "26208ec39c5f89c4",
+   "net": "RXA_P",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 86.682488,
+    "y": 61.382349
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "26ca8848b260a68f",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 55,
+    "y": 59.505
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "27b19ea419d234af",
+   "net": "SDCLK",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 11.579284,
+    "y": 29.495069
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "280bbb086fc431bf",
+   "net": "CSI_D2_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 45.338,
+    "y": 87.468181
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "281f0abfc6e8fc2d",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 82.8,
+    "y": 64
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "284345916d6e0307",
+   "net": "SDCLK",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 21.6,
+    "y": 50.75
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "289c2f7707c2cbb1",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 68.45,
+    "y": 50.95
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "28aeb7477799cdf2",
+   "net": "ETH_3V3",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 35.7,
+    "y": 29.15
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "28e56b2df7666c26",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 70.34,
+    "y": 74.25
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "29a0191d68af7c35",
+   "net": "SD2",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 44.69105,
+    "y": 56.838586
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "29dbaaaa770364e3",
+   "net": "SD1",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 11.58347,
+    "y": 32.803989
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "2a4cac33d7898c5b",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 52.352201,
+    "y": 74.777858
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "2b34d909b4ff04ad",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 85.1,
+    "y": 50.7
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "2c0e2fc0619bb111",
+   "net": "PHY_1V1",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 61.147329,
+    "y": 22.552
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "2c2c5b1fee20df39",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 20.123,
+    "y": 34.2
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "2c2e5ee3f6e5c8cf",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 63.952,
+    "y": 15
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "2e0b545dda4b6ea0",
+   "net": "VIDEO_5V",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 62.364554,
+    "y": 66.492947
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "2e4c2cfb7d7b827f",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 45,
+    "y": 79.6
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "2e97cf2befb0d091",
+   "net": "PHY_1V1",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 64.680721,
+    "y": 17.148
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "2fda108ccfa04f5f",
+   "net": "CS10",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 78,
+    "y": 44.9
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "301357f9e575b0c4",
+   "net": "SD_CD",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 28.715028,
+    "y": 66.414921
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "3085ef7f85a31917",
+   "net": "SYS_5V",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 22,
+    "y": 42.75
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "30fdea86f5522916",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 23.542,
+    "y": 50.1
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "310cdd5b7b984b42",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 82.479932,
+    "y": 54.482937
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "312d3fd74046be8a",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 61.2,
+    "y": 51.2
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "319dbe750203ab2d",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 60.674996,
+    "y": 58.365
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "323ee073e5218f4a",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 50.805322,
+    "y": 74.777137
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "3288d00767f5898d",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 27.65,
+    "y": 32.5
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "32ac055d1c49259c",
+   "net": "VIDEO_5V",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 34.50011,
+    "y": 61.923106
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "32bdf308fc621617",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 37.05,
+    "y": 35.7
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "32c011a8e94e9a05",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 16.709,
+    "y": 26.759
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "331f0607986d7f08",
+   "net": "LT_IRQ",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 40.4,
+    "y": 51.5
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "3338e0aeacbfa3e1",
+   "net": "VIN",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 18.5,
+    "y": 53.85
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "349fa74e802ee19f",
+   "net": "DDC_SDA",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 64.2,
+    "y": 62.8
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "34baa05d63673568",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 87.392822,
+    "y": 55.55869
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "355f3c45540f1f74",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 64.85,
+    "y": 20.348
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "355fbf5dce8d08ed",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 78.25,
+    "y": 59.8
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "35964d4040844ea3",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 75.217688,
+    "y": 66.987374
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "35c4dc19f010249a",
+   "net": "RESET",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 37.675241,
+    "y": 48.307903
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "35fd5d7954e76284",
+   "net": "LT12",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 37.433087,
+    "y": 61.783421
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "36147d89fd7cdd64",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 54.95,
+    "y": 55.15
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "37437a72125ba2f1",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 26.25,
+    "y": 29
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "378889a885ddd0a0",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 66.351487,
+    "y": 13.991
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "384141184f5a5ea8",
+   "net": "USB_SEL",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 49.131557,
+    "y": 80.100042
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "391391ad28ff50e0",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 48.55,
+    "y": 43.35
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "39c16600bad5898e",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 57.6,
+    "y": 70.7
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "3a3a342cbee7d5b2",
+   "net": "SDCMD",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 17.2,
+    "y": 27.25
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "3b16fc7150e2c407",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 55.55,
+    "y": 38.35
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "3be0d700e8c7e841",
+   "net": "CS10",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 65.805807,
+    "y": 56.27791
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "3cac49225b77cd79",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 65.3,
+    "y": 53.5
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "3ccb3cf4ea59df20",
+   "net": "CSI_CK_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 43.818356,
+    "y": 80.464213
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "3d4b53def1f8453f",
+   "net": "VBUS",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 22.6,
+    "y": 77
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "3d774dad302dbd30",
+   "net": "CAM_D0_P",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 49.534816,
+    "y": 74.156789
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "3d976b86a3e1f561",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 48.95,
+    "y": 73.4
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "3e9edca6dde23b4c",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 43.83874,
+    "y": 79.785519
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "3eb6ec841ff9f68c",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 51.85,
+    "y": 52.3
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "3fbdee2ad4b32822",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 54.082887,
+    "y": 38.383313
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "3fc874dd067ed68f",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 39.850105,
+    "y": 43.466528
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "400558bd49d54b95",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 87.179442,
+    "y": 57.025764
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "40d782c5c67a109e",
+   "net": "SCL4",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 46.55,
+    "y": 40.7
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "4149a8beaf828176",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 85.238019,
+    "y": 56.195688
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "41c07389e1875e5d",
+   "net": "TMC_P",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 61.007805,
+    "y": 60.393336
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "41d6632066f20f19",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 61,
+    "y": 85.15
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "42418e7abea2e9c9",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 70.7,
+    "y": 56.1
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "425d9ad87487f05d",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 41.6,
+    "y": 75.7
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "432eb712bb82fb2c",
+   "net": "CS10",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 72.65,
+    "y": 63.9
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "4343f6881141d373",
+   "net": "LT12",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 46.25,
+    "y": 62.55
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "436ab9e2f0192ec2",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 55.15,
+    "y": 89
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "438fe19fab1bf369",
+   "net": "BOOT",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 19.85,
+    "y": 70.5
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "43f73f73bdd334b1",
+   "net": "BRIDGE_5V",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 28.8,
+    "y": 88
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "449fc710322989d0",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 68.8,
+    "y": 22.802
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "455b0de97d9aa0dc",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 47.472184,
+    "y": 80.449213
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "45900c27e84edd95",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 67.414011,
+    "y": 16.452001
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "45922ed0071fa0e7",
+   "net": "SD3",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 43.042252,
+    "y": 68.157666
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "45a9b43269ecb899",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 49.327274,
+    "y": 74.77699
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "45b6b28aba7aec25",
+   "net": "CS10",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 73.529611,
+    "y": 64.842271
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "45ccf1ce6f8965d4",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 64.048,
+    "y": 12.7
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "4680dd445bbab622",
+   "net": "IO18",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 31.75,
+    "y": 59.05
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "47aae560488dc212",
+   "net": "CAM_CK_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 52.588146,
+    "y": 75.387814
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "48626c8ff8bdea42",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 45.165,
+    "y": 57.6
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "486eb36a811418e0",
+   "net": "LT_RST",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 46.95,
+    "y": 50.3
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "489fceb54048aaf1",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 73.79058,
+    "y": 79.018907
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "499c32fb398cba06",
+   "net": "USB_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 71.546716,
+    "y": 80.639894
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "49f87191c053ec0d",
+   "net": "ETH_3V3",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 73.356052,
+    "y": 80.252693
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "4a8a9a43ed875ade",
+   "net": "MDC",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 64.05,
+    "y": 25.4
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "4a97b7e508e22d34",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 49.007725,
+    "y": 75.732561
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "4aae3170e0467ebd",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 55.778,
+    "y": 17.099919
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "4bf8029b2fb9474f",
+   "net": "CBS",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 92.15,
+    "y": 51.9
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "4c0a91b5ebe252d2",
+   "net": "RXA_P",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 87.473527,
+    "y": 61.462738
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "4c19fd0383e6a05e",
+   "net": "LED2",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 46.694576,
+    "y": 15.805094
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "4c4c36c55970cab2",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 59.05,
+    "y": 53.8
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "4d49f83ace3b2ef9",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 66.95,
+    "y": 54.3
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "4d6371b6b0f78a0a",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 37.6,
+    "y": 73.3
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "4dfbfd17b04d07c8",
+   "net": "VIDEO_5V",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 40.95,
+    "y": 40.05
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "4e8f28c8308085d5",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 56.505,
+    "y": 58
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "4e90e36c9e6fccf1",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 64.8,
+    "y": 65.9
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "4edd584e484ea039",
+   "net": "CAM_D3_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 58.702994,
+    "y": 73.455358
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "4eff52a4446fe3a3",
+   "net": "MDIO",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 64.449528,
+    "y": 27.299526
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "4fdeed679d1a02cc",
+   "net": "PLED_A",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 53.885901,
+    "y": 4.914423
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "4ff0c08859aad10c",
+   "net": "BRIDGE_5V",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 52.8,
+    "y": 88
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "503058e7b746da36",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 13.3,
+    "y": 57.5
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "504fd5251d34ce73",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 61.630241,
+    "y": 60.163806
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "5069ff1cca2428a8",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 40.838,
+    "y": 79.81544
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "51fcae7bcb57322e",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 68.45,
+    "y": 68.6
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "522a1660b5dab2e8",
+   "net": "SDA4",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 44.15,
+    "y": 49.4
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "5234b33cedf51631",
+   "net": "SD_EN",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 44.394225,
+    "y": 68.689639
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "5273e038466e9200",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 43.55,
+    "y": 38.35
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "5275af46336a51d6",
+   "net": "SD1",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 32.963379,
+    "y": 68.226344
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "53b79a81a0f5941d",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 62.6,
+    "y": 75.7
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "54423f7cfff39a03",
+   "net": "LT_SCL",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 31.9,
+    "y": 53.15
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "54a141215735639e",
+   "net": "BRIDGE_5V",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 28,
+    "y": 88
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "55140e786991e142",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 31.35,
+    "y": 22.298
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "565345b27b68d65d",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 68.45,
+    "y": 52.15
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "56a9a505872247b3",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 51.2,
+    "y": 53.4
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "56eacc26682a0e63",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 77.826121,
+    "y": 66.72505
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "574b2ae40084cf34",
+   "net": "SD3",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 37.397401,
+    "y": 49.304868
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "5805b6c10fe85bcb",
+   "net": "HPD",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 55.65,
+    "y": 53.2
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "592991166043c035",
+   "net": "CS10",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 72.85,
+    "y": 52.55
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "592f9a2f5282bcff",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 22.759,
+    "y": 51.23
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "59b01757ae016e26",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 46.004649,
+    "y": 85.99842
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "59ccce897124be16",
+   "net": "SPOS",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 83.05,
+    "y": 63.05
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "5a4da809461d0294",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 63.35,
+    "y": 62.85
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "5b610cacedd17b2e",
+   "net": "TM1_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 61.984379,
+    "y": 57.801109
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "5b8644e33a131e9a",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 66.698,
+    "y": 24.946955
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "5bd8627b3d3e8417",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 44.55,
+    "y": 38.35
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "5bdc1e9ef4b6eb9f",
+   "net": "PWR_K",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 50.200005,
+    "y": 7.950005
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "5c56a0cd4e7c4aae",
+   "net": "CS10",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 67.15,
+    "y": 67.9
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "5c66e91e2183765b",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 87.196577,
+    "y": 59.54907
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "5c7668ea9ad56047",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 35.5,
+    "y": 61.9
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "5d3396fee09746c0",
+   "net": "LT_SDA",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 29,
+    "y": 53.7
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "5d3911c84782478a",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 88.463864,
+    "y": 55.709864
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "5dc934eaa5dc358e",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 79.902776,
+    "y": 63.313563
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "5e3413936ab1250a",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 45.341464,
+    "y": 56.906985
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "5e3fa1ced806750c",
+   "net": "CS_SDA",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 75.597944,
+    "y": 77.74412
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "5e98031f60eb4595",
+   "net": "VIDEO_5V",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 38.85,
+    "y": 39.9
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "5eab84e1e137b9f6",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 50.6,
+    "y": 78.3
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "5f71da9f9dddbcbb",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 87.253343,
+    "y": 53.869005
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "5f7b53d230a5a85e",
+   "net": "LT_IRQ_L",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 38.6,
+    "y": 73.5
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "5faaa3a18d742c46",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 68.692121,
+    "y": 67.042462
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "5fab05d2e389f0f1",
+   "net": "SCT_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 81.661886,
+    "y": 67.68985
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "60c80b47707e45f1",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 44.850572,
+    "y": 69.158115
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "617413ff17b670e4",
+   "net": "SD0",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 14.23956,
+    "y": 32.35
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "61a4e27f0771b00c",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 58.697972,
+    "y": 18.752001
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "61bcdecc20162e53",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 92.15,
+    "y": 47
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "61e38a6561a11299",
+   "net": "BOOT",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 44.003054,
+    "y": 56.916088
+   },
+   "rule": "过孔���径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "624c6105593c6b37",
+   "net": "C_P",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 89.483548,
+    "y": 59.122001
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "6366061255e65ab1",
+   "net": "LED2",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 50.699992,
+    "y": 11.797739
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "64d15f203c6e99de",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 63.548902,
+    "y": 20.148902
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "651598778fa4895a",
+   "net": "VBUS",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 59.7,
+    "y": 84.2
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "657cfaac22f77ca3",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 72.65,
+    "y": 79.173
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "65b91dc42066cdfc",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 4.41,
+    "y": 50.91
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "667d42db1b858243",
+   "net": "PHY_1V1",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 69.191302,
+    "y": 17.763901
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "66cfb099bea365a5",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 39.3,
+    "y": 15.257
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "67a3db274637a940",
+   "net": "ATX_RST",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 48.778464,
+    "y": 34.821752
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "67ba8968df5a6a0b",
+   "net": "SD3",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 53.526928,
+    "y": 73.252001
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "684d1b69164c1f51",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 58.278516,
+    "y": 19.11848
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "68b5c7725ac325de",
+   "net": "RST_K",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 49.800047,
+    "y": 8.999996
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "692b7167da7f8d1d",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 55.1,
+    "y": 75.7
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "6943ae0bc2471d56",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 50.55,
+    "y": 54
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "69b198933f0a735c",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 51.5,
+    "y": 54
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "69c6d69044dbeca6",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 70.897343,
+    "y": 80.717556
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "69f8686e9519c746",
+   "net": "PLED_A",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 47.221582,
+    "y": 16.328259
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "6ab50f82dd8edc29",
+   "net": "VBUS_C",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 73.65,
+    "y": 53.752
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "6b1ab27d002bc625",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 48.55,
+    "y": 61.98
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "6b60df5db083fe80",
+   "net": "VBUS_C",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 35.640938,
+    "y": 68.63538
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "6b7ad7548759b13a",
+   "net": "LT_RST",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 35.952499,
+    "y": 51.14219
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "6c2ea8522e4ec87e",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 16.778,
+    "y": 36.4
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "6cfa7d68cd051f64",
+   "net": "ETH_3V3",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 65.904727,
+    "y": 17.323798
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "6d445692cac6f9b9",
+   "net": "C_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 89.338292,
+    "y": 58.068373
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "6d52ff3a44350c1a",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 84.25,
+    "y": 59
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "6d9fe3c1e037ab5b",
+   "net": "LT_RST_L",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 36.6,
+    "y": 61.8
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "6ddf8f0b0a6e2cb5",
+   "net": "SCR_P",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 80.939025,
+    "y": 67.723025
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "6f12f1068b799b2b",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 13.852,
+    "y": 30.1
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "6f7ec8ade510c42d",
+   "net": "IO18",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 32.9,
+    "y": 57.9
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "6fc12dc6e38b7a8c",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 66.352,
+    "y": 14.548
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "703fdf8abf03e71c",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 69.45388,
+    "y": 59.241881
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "70467298d3f4dd44",
+   "net": "SDCMD",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 35.71317,
+    "y": 53.100718
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "711126bc80eae178",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 44.47256,
+    "y": 79
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "711a012603412220",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 69.545075,
+    "y": 62.359491
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "711e5bfe0669f147",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 87.06703,
+    "y": 61.975075
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "7151a06edf888aa0",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 22.23536,
+    "y": 52.15725
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "718d4a438d63b394",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 35.35,
+    "y": 37.75
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "72585889f5a7506f",
+   "net": "SPOS",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 82.31,
+    "y": 62.245
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "725c993b0d305db9",
+   "net": "CSI_D0_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 40.838,
+    "y": 80.46944
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "726f155b772b6297",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 26.97438,
+    "y": 45.531189
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "731a663d59f8da9e",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 46.3,
+    "y": 51.3
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "737fcb3b06fd0d80",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 59.7,
+    "y": 86.5
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "739a788487d4c548",
+   "net": "DDC_SCL",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 61.75,
+    "y": 53.4
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "73e935e3434cf0b1",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 39.342,
+    "y": 60.589
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "748a23b53accb5c1",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 59.7,
+    "y": 24
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "751cf6ee985e8b5e",
+   "net": "PHY_RST",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 68.1,
+    "y": 26.698
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "75b9b0654ed9a052",
+   "net": "TM0_P",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 61.57,
+    "y": 59
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "760488b730b50c68",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 72.65,
+    "y": 62.8
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "769fbdc3b8ae1152",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 52.1,
+    "y": 78.3
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "76d3de910c6d42e1",
+   "net": "RST_A",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 49.4,
+    "y": 17.65
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "76d5fbcc6ef1f394",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 61.121393,
+    "y": 55.171398
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "77069ba0a3954645",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 40,
+    "y": 46.25
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "770da9a99a852580",
+   "net": "FLIP",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 86.779187,
+    "y": 54.407928
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "77872532e8b83dc1",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 80.424657,
+    "y": 63.999893
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "77f0f5016ca815db",
+   "net": "SENSE_HDD",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 40.175423,
+    "y": 10.082371
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "77f53d98906c7e6a",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 74.620953,
+    "y": 56.821052
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "784d53b911884dff",
+   "net": "HD_INT",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 39.2,
+    "y": 75.7
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "785401cf9d058ef0",
+   "net": "HD_DET",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 38.859522,
+    "y": 78.588961
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "78a1a240d3506394",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 46.6,
+    "y": 45.1
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "78bb5c8d10a843e2",
+   "net": "RXB_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 89.58799,
+    "y": 56.858638
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "78c3cd7d0f89e654",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 56.494333,
+    "y": 74.647787
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "79c3b3ffaa983add",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 64.45,
+    "y": 54.8
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "79d4a35e360f71e9",
+   "net": "LT_RST",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 50.1,
+    "y": 52.1
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "7a49b30eb4fbc7dd",
+   "net": "SCT_P",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 82.327216,
+    "y": 67.750134
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "7a8ad9b8b3388673",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 73.078271,
+    "y": 65.315567
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "7b954910b27d3608",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 73.41,
+    "y": 56.975
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "7bd166a6e602022d",
+   "net": "TXB_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 86.621487,
+    "y": 59.23762
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "7c6ed4b51f413267",
+   "net": "VBUS_C",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 90.996,
+    "y": 57.25
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "7cad67e99a66671b",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 10.998,
+    "y": 20
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "7d1412529ff2c59e",
+   "net": "REXT",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 56.29,
+    "y": 62.42
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "7d50efd2171125c1",
+   "net": "SD0",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 38.774285,
+    "y": 61.391388
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "7d6169d199522af1",
+   "net": "CAM_D1_P",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 51.064789,
+    "y": 74.17681
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "7d8c2a4a69b7a58a",
+   "net": "SBUB",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 90.996,
+    "y": 57.91
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "7e58b40695e5c6a8",
+   "net": "SCR_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 80.205999,
+    "y": 67.673999
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "7f363d1bbbd0c04d",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 62.55,
+    "y": 20.348
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "7f716f007b1ffa56",
+   "net": "CS10",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 76.65,
+    "y": 43.8
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "81634f7126c3acd8",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 76.651482,
+    "y": 74.119797
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "81b6257125b35cb7",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 67.361044,
+    "y": 56.140535
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "828b7aae8c416cc6",
+   "net": "TM0_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 62.022232,
+    "y": 59.640299
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "837e6647b2f15572",
+   "net": "RESET",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 41.55,
+    "y": 46.05
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "83fcad06e0ceaa12",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 94.062,
+    "y": 64.62
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "845e7c003e1bccfe",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 47.95,
+    "y": 52
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8535e55111ecac79",
+   "net": "VIN",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 43.8,
+    "y": 39.8
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8536134f8899baf6",
+   "net": "SD_3V3",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 14,
+    "y": 27.9
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8537397f5a5771c2",
+   "net": "SDCMD",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 44.047174,
+    "y": 57.623499
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8548fa45d33a2c3a",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 89.375283,
+    "y": 63.715897
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8580d0d3f30ea677",
+   "net": "PLED_K",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 48.3,
+    "y": 13
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "86381b45cf73c60e",
+   "net": "SD2",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 13.852,
+    "y": 24.610439
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "86c3000a8076343a",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 83.119928,
+    "y": 54.481339
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "870e7b4b22935cd9",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 49.6,
+    "y": 79.4
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "87575faf2ba6c33f",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 50.537431,
+    "y": 73.725016
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8765a8aff1a0cc71",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 43.7,
+    "y": 44.7
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "88237e158a010af9",
+   "net": "SD2",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 27.102036,
+    "y": 44.889769
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8835c3498ecab3c2",
+   "net": "SENSE_HDD",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 50.663143,
+    "y": 20.49366
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "88a3f45166b220c7",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 2,
+    "y": 36.077
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "89836f8a652134a3",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 42.468709,
+    "y": 43.349845
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "89a164a28ab13351",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 33.15,
+    "y": 51.9
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "89b2723649b6913a",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 68.249675,
+    "y": 28.902
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8a339f3b69045588",
+   "net": "SENSE_PWR",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 50.55,
+    "y": 33.7
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8a381802a7727138",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 74.25,
+    "y": 77.35
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8a82ebc0e160a26a",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 76.075359,
+    "y": 57.27096
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8abd3eb709825059",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 11.042985,
+    "y": 33.172217
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8b383c909cccbe43",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 87.470179,
+    "y": 59.0639
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8b55a3b3f40caa16",
+   "net": "CAM_D1_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 51.077289,
+    "y": 75.371906
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8b813593fcc7d0cd",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 80.543,
+    "y": 66.701
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8bd58d7a3aaece8b",
+   "net": "PHY_RST",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 67,
+    "y": 26.698
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8be7a3ac6076c151",
+   "net": "VBUS_C",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 85.999879,
+    "y": 55.002919
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8d41cf1de21ac596",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 21.35,
+    "y": 17
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8d539a0ef25092a6",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 62.696497,
+    "y": 13.998
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8da2e4b7f6f7f697",
+   "net": "ETH_3V3",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 72.24363,
+    "y": 33.653816
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8def2068db2ac18f",
+   "net": "XI",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 58.5,
+    "y": 61.7
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8e1086fd2e7acdcb",
+   "net": "CBS",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 88.85,
+    "y": 52.75
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8ea4539bff1ccb15",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 50.05,
+    "y": 43.35
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8f01b68b23d3b8e7",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 56.05,
+    "y": 43.35
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8f29438c999e4e79",
+   "net": "TXB_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 89.337076,
+    "y": 60.620085
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "8fc2319947188465",
+   "net": "CCB",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 77.65,
+    "y": 51.9
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "91f3643b544e8d3f",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 25.15,
+    "y": 25.6
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "9277c8facfd6a2a4",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 16.22438,
+    "y": 26.331189
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "92a349492498ff91",
+   "net": "AMSEL",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 86.05,
+    "y": 63.35
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "93b2d6636d950d69",
+   "net": "CS10",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 72.6,
+    "y": 57.7
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "93cced5c4831d473",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 52.15,
+    "y": 58
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "93eda42bef49b428",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 83.45,
+    "y": 49.95
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "94ced005f76e9c71",
+   "net": "PHY_RST",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 66.248,
+    "y": 27.3
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "94e8fc8f515a0897",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 40.05,
+    "y": 38.35
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "95a1ca0da5ccb546",
+   "net": "SENSE_PWR",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 36.029723,
+    "y": 16.503505
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "95ce2963d676fe3b",
+   "net": "LT_RST",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 42.95,
+    "y": 50.25
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "961ff049f994719e",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 62.55,
+    "y": 61.9
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "96927fba7eabfda4",
+   "net": "HLED_K",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 53.4,
+    "y": 8.55
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "96e8336ef30aeac9",
+   "net": "CCA",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 90.46387,
+    "y": 51.220998
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "96f021f15645849b",
+   "net": "PHY_1V1",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 69.879735,
+    "y": 17.102352
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "974e93a9e8c28d1d",
+   "net": "RXB_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 86.123178,
+    "y": 57.152873
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "980ae1dda950a252",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 41.05,
+    "y": 65.5
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "98fb250be60a6896",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 44.6,
+    "y": 75.7
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "98ff7a177b6c817a",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 73,
+    "y": 50.25
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "9913f44ce21a9ff7",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 53.05,
+    "y": 43.35
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "995597b384698741",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 34.977,
+    "y": 31.065572
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "99881b622cc97957",
+   "net": "VBUS_B",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 62.3,
+    "y": 83.5
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "99c780037d3500c8",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 41.75,
+    "y": 43.4
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "9a01af9ef1b84762",
+   "net": "LT12",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 55,
+    "y": 60.7
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "9a580a924f910f34",
+   "net": "SENSE_PWR",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 52.375099,
+    "y": 31.175099
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "9a70178a6a61d2c6",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 35.745557,
+    "y": 51.788885
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "9a84ee714e642003",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 81.415268,
+    "y": 56.014815
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "9ac97fdfed4f8742",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 79.543,
+    "y": 67.69
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "9b4176eef2c643f5",
+   "net": "RX_DBG",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 61.613652,
+    "y": 78.656078
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "9c418df8b4954091",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 74.8,
+    "y": 43.9
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "9c67fbc9668f7955",
+   "net": "CS10",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 64.8,
+    "y": 61.052
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "9cddb846edeb1e06",
+   "net": "LT_RST",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 36.39042,
+    "y": 53.149433
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "9d0e5c80a4a8be8c",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 64.9,
+    "y": 13.95
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "9dc88a3e733bcc1c",
+   "net": "SD_EN",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 23.008861,
+    "y": 48.351341
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "9e1014059e181a1b",
+   "net": "CSI_D3_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 46.818356,
+    "y": 80.464213
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "9e8bf21cbae5d443",
+   "net": "C_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 89.293999,
+    "y": 59.747929
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "9ea6547aecc8c770",
+   "net": "SCT_P",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 83.117797,
+    "y": 55.544989
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "9f3d5e1f953bf042",
+   "net": "LT12",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 49.5,
+    "y": 54
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "9f933a60be3e9930",
+   "net": "IO18",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 33.6,
+    "y": 56.35
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "9f95c7b6971581fd",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 77.083328,
+    "y": 84.015669
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "9fbc549fd2181181",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 86.295776,
+    "y": 62.002904
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "9fc8bc1dc9b3278f",
+   "net": "IO18",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 28,
+    "y": 55.2
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "a12498d0ae456b76",
+   "net": "CS10",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 70.15,
+    "y": 55.35
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "a166b501b7f61ea8",
+   "net": "BRIDGE_5V",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 52,
+    "y": 88
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "a1b7d1cde8a48894",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 53.5,
+    "y": 51.3
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "a28c6581603848ec",
+   "net": "ETH_3V3",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 57.422,
+    "y": 15.4
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "a37fdebf01e6ee35",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 12.102055,
+    "y": 35.652
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "a4639bbf089011d0",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 39.3,
+    "y": 7.557
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "a4732a1b6c129eb3",
+   "net": "TXB_P",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 85.96748,
+    "y": 59.239173
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "a4f78753e6cb810c",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 41.6,
+    "y": 92.55
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "a534c2b6f2cafb6e",
+   "net": "HD_RST",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 36.9,
+    "y": 78.35
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "a676e0a000b88402",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 58.205,
+    "y": 78.285
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "a6859bc667fecdfe",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 54.55,
+    "y": 43.35
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "a69791b1b996e06c",
+   "net": "ETH_3V3",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 74.742305,
+    "y": 65.72851
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "a6cff30cfa24f9a5",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 66.1,
+    "y": 42.05
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "a73a5341bb2abae3",
+   "net": "CAM_CK_P",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 52.550739,
+    "y": 74.154722
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "a7e93eccb691f24c",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 49.15,
+    "y": 78.3
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "a8ba2ab89f82c263",
+   "net": "SD_EN",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 18.62,
+    "y": 32.3
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "a8e2c19f2ab13664",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 23.542,
+    "y": 53.81
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "a97a5240360a20c8",
+   "net": "VBUS_C",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 71.193029,
+    "y": 66.15698
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "a986119b360a6a63",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 79.33456,
+    "y": 64.68
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "aa093e326a96662c",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 67.942192,
+    "y": 60.752918
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "aa4cf501f14091fa",
+   "net": "SD0",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 44.661648,
+    "y": 67.621237
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "aad26fed07e483ef",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 45.338,
+    "y": 86.814181
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "aaef7caf5dab0e59",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 72.65,
+    "y": 60.4
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "ac8c59624a20eef2",
+   "net": "CFG_EXT",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 58.848588,
+    "y": 14.299215
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "ad5269ec02ab8738",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 49.1,
+    "y": 92.55
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "adc0d7d3d718e929",
+   "net": "LT_SDA",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 56.25,
+    "y": 52.1
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "aefa40c957048ce0",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 92.15,
+    "y": 48.4
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "af836111f2deb4a6",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 78.45,
+    "y": 46.55
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b016b9bb93f7d029",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 56.856787,
+    "y": 75.070724
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b04560d04bf3e6f2",
+   "net": "VIDEO_5V",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 35.336966,
+    "y": 64.161982
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b080e9766e342652",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 33.714799,
+    "y": 68.219761
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b08fe39473a8ed73",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 55.24,
+    "y": 65.49
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b0fc88eedbcaf1d8",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 65.55,
+    "y": 35.7
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b260efbd6d4a1871",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 44.472184,
+    "y": 80.449213
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b305c9cd112277ae",
+   "net": "VBUS_C",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 90.996,
+    "y": 60.34
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b3f3e0e2cefd669c",
+   "net": "CAM_D3_P",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 58.178877,
+    "y": 73.979803
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b45423ed1599a451",
+   "net": "CS10",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 66.455442,
+    "y": 57.720939
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b45aa012377a0232",
+   "net": "SCR_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 83.772036,
+    "y": 55.537789
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b472d64b29dc5fde",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 87.74,
+    "y": 62.06
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b48b32ee8eb51b6b",
+   "net": "IO18",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 31,
+    "y": 55.8
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b49aa2c8035d1303",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 76.7,
+    "y": 57.75
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b4d2eed40bd8766b",
+   "net": "CSI_D1_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 42.338,
+    "y": 80.46944
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b5043ca88321fd41",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 40.55,
+    "y": 44
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b519cc93177ef8c5",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 51.45,
+    "y": 49.95
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b5ceba2e47661a34",
+   "net": "ETH_3V3",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 39.3,
+    "y": 20.45
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b60d7eac2c6fb87b",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 61.55,
+    "y": 35.65
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b678e2ae1311917e",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 72.65,
+    "y": 67
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b72729fd4285bec8",
+   "net": "CS_SDA",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 68.4,
+    "y": 56.148
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b89e565cf52364f7",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 33.15,
+    "y": 46
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b8b3d9adff0db4f4",
+   "net": "CS10",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 75.398,
+    "y": 59.993001
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b97406de0189b29e",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 2,
+    "y": 20.577
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b9972313786d204b",
+   "net": "AUX_P",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 77.914113,
+    "y": 66.076997
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b99a8ff67f7ae3da",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 66,
+    "y": 53.5
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "b9cb69b41f2a7b29",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 54.6,
+    "y": 73.3
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "ba31d119ab21c496",
+   "net": "USB_P",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 70.68255,
+    "y": 80.099834
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "ba94e1439b687e44",
+   "net": "VBUS_C",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 76.649014,
+    "y": 66.163176
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "bb12b96350d5fceb",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 44.165137,
+    "y": 69.85536
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "bb7b0dbce347839b",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 30.084562,
+    "y": 62.945513
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "bba5b7dbf0b5408c",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 30.1,
+    "y": 59.9
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "bbd9a848c291d40b",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 53.495,
+    "y": 58
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "bc03686c47dd180f",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 43.1,
+    "y": 75.7
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "bc14d535d1334006",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 60.072,
+    "y": 80.184
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "bce99abb1f09554d",
+   "net": "LT12",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 54.3,
+    "y": 51.3
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "be0768862b58f131",
+   "net": "RX_DBG",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 60.1,
+    "y": 73.33
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "be3822848d66f589",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 42.338,
+    "y": 79.81544
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "be67a1110ce5a5b2",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 13.849941,
+    "y": 23.956442
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "bfb52556d454020f",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 46.4,
+    "y": 43.65
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c03f8819882d833a",
+   "net": "CCB",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 92.045329,
+    "y": 53.399897
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c0727eff19919fc1",
+   "net": "TX_DBG",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 58.444236,
+    "y": 75.040788
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c0a8895f0ca86dbc",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 59.400665,
+    "y": 12.198
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c0aaeacc0cfb33a4",
+   "net": "LT_RST",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 48.3,
+    "y": 51.3
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c1916543700ff7ea",
+   "net": "X1A",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 63.338464,
+    "y": 13.873119
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c20f76a0a509872f",
+   "net": "ETH_3V3",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 73.221252,
+    "y": 78.648792
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c22d41b25c1b787d",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 71.097834,
+    "y": 65.484686
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c2828ec174da187f",
+   "net": "SDA3",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 42.749974,
+    "y": 70.581071
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c2947ba892a88d9d",
+   "net": "CSI_CK_P",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 43.81856,
+    "y": 79
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c3670d3d1b30e728",
+   "net": "SD1",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 21.69136,
+    "y": 51.794234
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c376697707d815a5",
+   "net": "ATX_PWR",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 48.228714,
+    "y": 35.321485
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c3b7a3b325b49101",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 27.35,
+    "y": 17
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c3d18289c912cec2",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 34.977,
+    "y": 23.345052
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c3f35c702073a5c4",
+   "net": "CAM_D2_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 57.054637,
+    "y": 75.694081
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c41737a4bddcf5cc",
+   "net": "CSI_D2_P",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 45.350835,
+    "y": 86.013992
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c44fd0db8452c5c9",
+   "net": "SBUA",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 87.889682,
+    "y": 59.565629
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c45147a4fbb600fa",
+   "net": "USB_SEL",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 60.4,
+    "y": 81.150423
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c4f64ee765a02e78",
+   "net": "LT_RST",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 37.85,
+    "y": 52.65
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c56e8bcf7f81155f",
+   "net": "DDC_SCL",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 66.543661,
+    "y": 60.856208
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c5ed1a496bd3758d",
+   "net": "SENSE_PWR",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 38.173,
+    "y": 16.55
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c65994dd8eb992db",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 38.1,
+    "y": 78.3
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c6764a29780370d7",
+   "net": "AUX_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 78.67756,
+    "y": 64.739
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c6c4cf6a6c47c80a",
+   "net": "ETH_3V3",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 59.351,
+    "y": 18.938
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c711c64f7ae49048",
+   "net": "TM2_N",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 62.040672,
+    "y": 56.350753
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c7193ceb87429e32",
+   "net": "CFG_EXT",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 59.75,
+    "y": 15.2
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c73ed443359f4c32",
+   "net": "MDC",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 47.766249,
+    "y": 35.78396
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c82aca630e1db855",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 39.15,
+    "y": 64.55
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c95c7ab7bcb3dc91",
+   "net": "TM2_P",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 61.583842,
+    "y": 55.633844
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c96dfca0ad00457c",
+   "net": "VID33",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 38.2,
+    "y": 50.7
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c9781da955e4333c",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 35.55,
+    "y": 72
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "c9f0998c435c1ad4",
+   "net": "SD_CD",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 34.625383,
+    "y": 69.12351
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "ca339f29bcdfd098",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 57.05,
+    "y": 38.35
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "caf94f5c1ce31834",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 61.971265,
+    "y": 61.723102
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "cb2b32bd8c6ce392",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 73.820253,
+    "y": 82.69648
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "cbf4a785463f3910",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 38.55,
+    "y": 40.7
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "cbf7bea7d3b25efa",
+   "net": "C_P",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 90.996,
+    "y": 59.015
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "cd4e6a51d50ec089",
+   "net": "CS10",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 77.5,
+    "y": 49.1
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "cd68c150e79adc89",
+   "net": "VIDEO_5V",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 35.535162,
+    "y": 48.706609
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "cdc0dd8f5b0758c4",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 47.472602,
+    "y": 78.999985
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "cdf24b5d817c1b65",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 59.45,
+    "y": 52.3
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "cdfbef789f28985d",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 64.05,
+    "y": 54
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "cebcefac68b02526",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 40.1,
+    "y": 75.7
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "cf172f976aee4e40",
+   "net": "LT_RST",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 57.3,
+    "y": 53.4
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "cf2ad258e6bfb04d",
+   "net": "SCL3",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 36.000115,
+    "y": 69.868875
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "cf33af0daafdf271",
+   "net": "SD2",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 35.710084,
+    "y": 54.215091
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "cf9b543cb30a53d5",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 37.75,
+    "y": 44.95
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "d018c455799e7a1b",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 81.1,
+    "y": 84.17
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "d0654b5cfee28669",
+   "net": "SENSE_HDD",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 50.841814,
+    "y": 32.746568
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "d094ff39e571c093",
+   "net": "ETH_3V3",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 65.952002,
+    "y": 17.878791
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "d0ba3fbf0c23b93a",
+   "net": "LT12",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 54.55,
+    "y": 53.2
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "d172ce3030a7f8a1",
+   "net": "CS10",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 75.45,
+    "y": 50.45
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "d17e08cf4ba0e143",
+   "net": "PHY_RST",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 48.70003,
+    "y": 35.774891
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "d2974dd117304396",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 57.1,
+    "y": 64.55
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "d2bc4bbc710f9fa2",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 61.024724,
+    "y": 56.546312
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  },
+  {
+   "id": "d392f67d464277fa",
+   "net": "GND",
+   "layer": "跨层",
+   "positionMm": {
+    "x": 69.501714,
+    "y": 60.798753
+   },
+   "rule": "过孔孔径",
+   "actualMm": 0.29972,
+   "limitMm": 0.3,
+   "feeRisk": "小孔可能收费"
+  }
+ ],
+ "limitations": [],
+ "profile": "6L-FR4",
+ "netConstraints": {
+  "AUX_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 AUX"
+   ],
+   "trackRules": []
+  },
+  "AUX_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 AUX"
+   ],
+   "trackRules": []
+  },
+  "B_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 B"
+   ],
+   "trackRules": []
+  },
+  "B_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 B"
+   ],
+   "trackRules": []
+  },
+  "CAM_CK_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 CAM_CK"
+   ],
+   "trackRules": []
+  },
+  "CAM_CK_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 CAM_CK"
+   ],
+   "trackRules": []
+  },
+  "CAM_D0_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 CAM_D0"
+   ],
+   "trackRules": []
+  },
+  "CAM_D0_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 CAM_D0"
+   ],
+   "trackRules": []
+  },
+  "CAM_D1_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 CAM_D1"
+   ],
+   "trackRules": []
+  },
+  "CAM_D1_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 CAM_D1"
+   ],
+   "trackRules": []
+  },
+  "CAM_D2_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 CAM_D2"
+   ],
+   "trackRules": []
+  },
+  "CAM_D2_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 CAM_D2"
+   ],
+   "trackRules": []
+  },
+  "CAM_D3_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 CAM_D3"
+   ],
+   "trackRules": []
+  },
+  "CAM_D3_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 CAM_D3"
+   ],
+   "trackRules": []
+  },
+  "CSI_CK_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 CSI_CK"
+   ],
+   "trackRules": []
+  },
+  "CSI_CK_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 CSI_CK"
+   ],
+   "trackRules": []
+  },
+  "CSI_D0_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 CSI_D0"
+   ],
+   "trackRules": []
+  },
+  "CSI_D0_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 CSI_D0"
+   ],
+   "trackRules": []
+  },
+  "CSI_D1_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 CSI_D1"
+   ],
+   "trackRules": []
+  },
+  "CSI_D1_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 CSI_D1"
+   ],
+   "trackRules": []
+  },
+  "CSI_D2_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 CSI_D2"
+   ],
+   "trackRules": []
+  },
+  "CSI_D2_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 CSI_D2"
+   ],
+   "trackRules": []
+  },
+  "CSI_D3_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 CSI_D3"
+   ],
+   "trackRules": []
+  },
+  "CSI_D3_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 CSI_D3"
+   ],
+   "trackRules": []
+  },
+  "C_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 C"
+   ],
+   "trackRules": []
+  },
+  "C_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 C"
+   ],
+   "trackRules": []
+  },
+  "DP0_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 DP0"
+   ],
+   "trackRules": []
+  },
+  "DP0_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 DP0"
+   ],
+   "trackRules": []
+  },
+  "DP1_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 DP1"
+   ],
+   "trackRules": []
+  },
+  "DP1_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 DP1"
+   ],
+   "trackRules": []
+  },
+  "MDI0_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 MDI0"
+   ],
+   "trackRules": []
+  },
+  "MDI0_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 MDI0"
+   ],
+   "trackRules": []
+  },
+  "MDI1_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 MDI1"
+   ],
+   "trackRules": []
+  },
+  "MDI1_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 MDI1"
+   ],
+   "trackRules": []
+  },
+  "MDI2_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 MDI2"
+   ],
+   "trackRules": []
+  },
+  "MDI2_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 MDI2"
+   ],
+   "trackRules": []
+  },
+  "MDI3_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 MDI3"
+   ],
+   "trackRules": []
+  },
+  "MDI3_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 MDI3"
+   ],
+   "trackRules": []
+  },
+  "RXA_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 RXA"
+   ],
+   "trackRules": []
+  },
+  "RXA_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 RXA"
+   ],
+   "trackRules": []
+  },
+  "RXB_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 RXB"
+   ],
+   "trackRules": []
+  },
+  "RXB_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 RXB"
+   ],
+   "trackRules": []
+  },
+  "SBR_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 SBR"
+   ],
+   "trackRules": []
+  },
+  "SBR_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 SBR"
+   ],
+   "trackRules": []
+  },
+  "SBT_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 SBT"
+   ],
+   "trackRules": []
+  },
+  "SBT_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 SBT"
+   ],
+   "trackRules": []
+  },
+  "SCR_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 SCR"
+   ],
+   "trackRules": []
+  },
+  "SCR_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 SCR"
+   ],
+   "trackRules": []
+  },
+  "SCT_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 SCT"
+   ],
+   "trackRules": []
+  },
+  "SCT_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 SCT"
+   ],
+   "trackRules": []
+  },
+  "SIR_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 SIR"
+   ],
+   "trackRules": []
+  },
+  "SIR_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 SIR"
+   ],
+   "trackRules": []
+  },
+  "SIT_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 SIT"
+   ],
+   "trackRules": []
+  },
+  "SIT_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 SIT"
+   ],
+   "trackRules": []
+  },
+  "SOT_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 SOT"
+   ],
+   "trackRules": []
+  },
+  "SOT_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 SOT"
+   ],
+   "trackRules": []
+  },
+  "TM0_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 TM0"
+   ],
+   "trackRules": []
+  },
+  "TM0_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 TM0"
+   ],
+   "trackRules": []
+  },
+  "TM1_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 TM1"
+   ],
+   "trackRules": []
+  },
+  "TM1_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 TM1"
+   ],
+   "trackRules": []
+  },
+  "TM2_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 TM2"
+   ],
+   "trackRules": []
+  },
+  "TM2_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 TM2"
+   ],
+   "trackRules": []
+  },
+  "TMC_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 TMC"
+   ],
+   "trackRules": []
+  },
+  "TMC_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 TMC"
+   ],
+   "trackRules": []
+  },
+  "TXA_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 TXA"
+   ],
+   "trackRules": []
+  },
+  "TXA_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 TXA"
+   ],
+   "trackRules": []
+  },
+  "TXB_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 TXB"
+   ],
+   "trackRules": []
+  },
+  "TXB_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 TXB"
+   ],
+   "trackRules": []
+  },
+  "USB_N": {
+   "classes": [],
+   "reasons": [
+    "差分对 USB"
+   ],
+   "trackRules": []
+  },
+  "USB_P": {
+   "classes": [],
+   "reasons": [
+    "差分对 USB"
+   ],
+   "trackRules": []
+  }
+ },
+ "configuration": {
+  "requested": "preview",
+  "blockers": []
+ },
+ "drillDensity": {
+  "holes": 685,
+  "areaMm2": 9603.999918,
+  "perM2": 71324,
+  "basis": "过孔和圆形焊盘孔，按板框面积估算"
+ },
+ "coverage": {
+  "routeObjects": 2930,
+  "vias": 603,
+  "outlineObjects": 1
+ },
+ "nativeDrc": {
+  "state": "passed",
+  "failedItems": 0,
+  "total": 0,
+  "violations": []
+ },
+ "findingCount": 1721,
+ "countsByRule": {
+  "过孔孔径": 603,
+  "线宽": 501,
+  "过孔焊盘直径": 603,
+  "异网线距": 14
+ },
+ "page": {
+  "offset": 0,
+  "limit": 500,
+  "nextOffset": 500
+ }
+}
