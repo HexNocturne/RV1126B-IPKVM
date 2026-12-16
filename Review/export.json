@@ -233,7 +233,7 @@
   "sha256": {
     "gerber.zip": "64ad1c18ba1dd70203242320102a4fadc32acad2c38f4b778879ba31b2e8931c",
     "board.356": "2de3a7c6a8c0626084c6a700abf1117faf68212d4b9adcb7ef1177255f774ffe",
-    "pcb-netlist.json": "02d451e7ee49d4e7d688de022adc9c1cf1c1df4dd6fe16d8b7e239123217014d",
-    "schematic-netlist.json": "33bc01696dbe0727654d439d8274c904c12d935407df782132a265a81c0d478e"
+    "pcb-netlist.json": "142f1d1d0a86921c14ca5eeae66f60bf46fe3ef291179bf1a89857115c7262f0",
+    "schematic-netlist.json": "cbeaad6b3f471e180cd61b2d3659e58b0d6221a0ed37548e404350ea3a6c9445"
   }
 }

@@ -14,12 +14,25 @@
   "C17": {
     "pcbId": "91e6f0826e3eaed0",
     "source": {
-      "EDA/pcb/KVM.epcb2": "41e91ab321e4193e8dc7c9d776e72468881ed54e2461ddb2714fe6de4b299804",
-      "EDA/sch/KVM/KVM.esch2": "ba2e696724db516b17f11643fbe7a911cd51e6008df84043d307976e7c0c9677",
+      "EDA/pcb/KVM.epcb2": "ee583725b2abf6b96ddc3b55042d87ad22fb37853a8a9ba5c550889e0e174acb",
       "Prototype/C17-Gerber.zip": "691db19cd7bc49cf64895a18a4e615cf31a177f19585721f13d03c1e281cd828",
       "Review/Cfit-si.json": "c4550b8406d0d97aab2eed713d695e97e44005e902d9bcefd7d417d340f341d8",
       "Review/Slice.csv": "74b51dccb03f2331ca8a50380a04a65a124c2308a2702f4280e1f36838510547",
-      "Review/board.356": "2de3a7c6a8c0626084c6a700abf1117faf68212d4b9adcb7ef1177255f774ffe"
+      "Review/board.356": "2de3a7c6a8c0626084c6a700abf1117faf68212d4b9adcb7ef1177255f774ffe",
+      "EDA/KVM.eprj3": "6999ffc7dba3b9705370e05d521b70c5236d8dda537ac11cb0298a7b9c3e1e90",
+      "EDA/sch/KVM/01 核心板与索引.esch2": "5ae9e49d8de0fc58085422ecb4e059725a24d3c33a717be37fb1491dc57d47e2",
+      "EDA/sch/KVM/02 系统电源.esch2": "bcd05f06b3c5956b7a2ebbf883332c0ab7cb1a3d834bf2ad162f3fb7f05bd293",
+      "EDA/sch/KVM/03 千兆以太网.esch2": "c014dfa7adcf233890d12b225d728723d46fa968013ab9aefa1f3e51828a7e0c",
+      "EDA/sch/KVM/04 PHY供电与时钟.esch2": "8b399253f8576b91021c0c5b3082726957522cce5b48878ad5700b4278bbc477",
+      "EDA/sch/KVM/05 USB-B与端口选择.esch2": "11e08c00bc909121c323927482aa79bfa10a81c18e51a3a9007be635af513e3a",
+      "EDA/sch/KVM/06 USB-C与正反插.esch2": "fe07d76503fc98d38179057cc4ab741b02ea0cbfd7a4dce547c844eba454e7ce",
+      "EDA/sch/KVM/07 视频供电.esch2": "c2190a2a104d2a99efbf8ea2d9531d924c0f24344bc85b3b2c703f441663dced",
+      "EDA/sch/KVM/08 CS5266AN.esch2": "09afb5edb93154f0ba726e42ada3aaad2ddd13614f7f082b7d2788c718c6492e",
+      "EDA/sch/KVM/09 LT6911UXC.esch2": "e2fae387dc4c39181f86d98e44a9923ea8e33ffc5209e16ec58387a74aec57b7",
+      "EDA/sch/KVM/10 外置采集与电平转换.esch2": "f8cd49f6c75bf00d72635c433b4d0dc3456056af8b31bc268cce87fd6e3caf6d",
+      "EDA/sch/KVM/11 TF卡与调试.esch2": "c95747764acad35b37be771e607c9a6c8fddab3b4a1cb0eeca60999352ebf934",
+      "EDA/sch/KVM/12 ATX控制.esch2": "cba06eda50d013ddc0a2ab508ff89dd726ae2fe56a3856a7cfe78d402c3fa5ac",
+      "EDA/sch/KVM/KVM.ecfg": "60be3098f8237d447a7ccde7430b1d170c65be6c0944a925f4167cdbe80d47d3"
     },
     "geometry": "05bf73d9eea6a7ec31a87c5f0dd587b98e21bd277ba4a27732375ff48b712ebb"
   },

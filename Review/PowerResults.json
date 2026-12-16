@@ -106,7 +106,7 @@
   "ipcAssignmentsChecked": 89,
   "feedbackChecks": {
     "pcb": {
-      "sha256": "02d451e7ee49d4e7d688de022adc9c1cf1c1df4dd6fe16d8b7e239123217014d",
+      "sha256": "142f1d1d0a86921c14ca5eeae66f60bf46fe3ef291179bf1a89857115c7262f0",
       "values": {
         "R56": [
           "102k 0.1%",
@@ -121,7 +121,7 @@
       }
     },
     "schematic": {
-      "sha256": "33bc01696dbe0727654d439d8274c904c12d935407df782132a265a81c0d478e",
+      "sha256": "cbeaad6b3f471e180cd61b2d3659e58b0d6221a0ed37548e404350ea3a6c9445",
       "values": {
         "R56": [
           "102k 0.1%",

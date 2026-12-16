@@ -8,7 +8,7 @@
 |首焊|[13 件清单](Prototype/Power-first.csv) · [上电步骤](Prototype/PowerChecks.md) · [阶段表](Prototype/Stages.csv)|
 |机械|[交互式 3D](3D/3D.html) · [原图、尺寸差异和试装方法](3D/Mechanical-C17.md) · [接口位置](Assembly/Panel.csv)|
 |电气复核|[完整结论](Review/Signoff.md) · [USB 走线](Review/USB.html) · [接口与跳帽](Review/Interfaces.md) · [铜箔压降](Review/DC.md)|
-|源文件|[嘉立创 EDA 专业版工程](EDA/KVM.eprj3) · [PCB](EDA/pcb/KVM.epcb2) · [原理图](EDA/sch/KVM/KVM.esch2)|
+|源文件|[嘉立创 EDA 专业版工程](EDA/KVM.eprj3) · [PCB](EDA/pcb/KVM.epcb2) · [12 页原理图目录](Schematic/README.md) · [离线检索](Schematic/index.html)|
 |后续装配|[顶面](Assembly/Top.png) · [底面](Assembly/Bottom.png) · [分阶段物料](Assembly/Parts.csv) · [针脚坐标](Assembly/Pinmap.csv) · [核心板双座](Assembly/J1-sockets.csv)|
 |TF 导出为引导盘|[Linux 配置与验证](Linux/README.md) · [SDMMC0 电源域](Linux/SDMMC0.md)|
 

@@ -291,8 +291,8 @@
   },
   "allPinCount": 1006,
   "sha256": {
-    "Review/pcb-netlist.json": "02d451e7ee49d4e7d688de022adc9c1cf1c1df4dd6fe16d8b7e239123217014d",
-    "Review/schematic-netlist.json": "33bc01696dbe0727654d439d8274c904c12d935407df782132a265a81c0d478e",
+    "Review/pcb-netlist.json": "142f1d1d0a86921c14ca5eeae66f60bf46fe3ef291179bf1a89857115c7262f0",
+    "Review/schematic-netlist.json": "cbeaad6b3f471e180cd61b2d3659e58b0d6221a0ed37548e404350ea3a6c9445",
     "Review/Cfit-routes.json": "a8f479a90df446f460d235744df936e8f547f5124d1c706efc4d7c211839d4a4",
     "Assembly/Pinmap.csv": "7a1fe5b086cd68789683e61054071f10cebda4f746cbb86c3fc2f7245469da5e",
     "Review/USB/UsbBranches.csv": "929acac25552f7ba7c6a4e50ed305fb8bd2b5a869221e89df144443015c18443"

@@ -29,9 +29,108 @@
     "sheets": {
       "ab8885e75733c732": {
         "uuid": "ab8885e75733c732",
-        "title": "KVM",
+        "title": "01 核心板与索引",
         "schematic_uuid": "efc4ac003c402746",
         "zIndex": 1,
+        "source": "",
+        "version": "1",
+        "updateTime": 1
+      },
+      "50babb4c3b5a1845": {
+        "uuid": "50babb4c3b5a1845",
+        "title": "02 系统电源",
+        "schematic_uuid": "efc4ac003c402746",
+        "zIndex": 2,
+        "source": "",
+        "version": "1",
+        "updateTime": 1
+      },
+      "e9ecd3e0cad85a05": {
+        "uuid": "e9ecd3e0cad85a05",
+        "title": "03 千兆以太网",
+        "schematic_uuid": "efc4ac003c402746",
+        "zIndex": 3,
+        "source": "",
+        "version": "1",
+        "updateTime": 1
+      },
+      "0195e0cfc284d040": {
+        "uuid": "0195e0cfc284d040",
+        "title": "04 PHY供电与时钟",
+        "schematic_uuid": "efc4ac003c402746",
+        "zIndex": 4,
+        "source": "",
+        "version": "1",
+        "updateTime": 1
+      },
+      "44dcdeb1c0d79cc9": {
+        "uuid": "44dcdeb1c0d79cc9",
+        "title": "05 USB-B与端口选择",
+        "schematic_uuid": "efc4ac003c402746",
+        "zIndex": 5,
+        "source": "",
+        "version": "1",
+        "updateTime": 1
+      },
+      "54bb04a96985355e": {
+        "uuid": "54bb04a96985355e",
+        "title": "06 USB-C与正反插",
+        "schematic_uuid": "efc4ac003c402746",
+        "zIndex": 6,
+        "source": "",
+        "version": "1",
+        "updateTime": 1
+      },
+      "34eb594e69ebb5b8": {
+        "uuid": "34eb594e69ebb5b8",
+        "title": "07 视频供电",
+        "schematic_uuid": "efc4ac003c402746",
+        "zIndex": 7,
+        "source": "",
+        "version": "1",
+        "updateTime": 1
+      },
+      "6148cbfb2ffb9434": {
+        "uuid": "6148cbfb2ffb9434",
+        "title": "08 CS5266AN",
+        "schematic_uuid": "efc4ac003c402746",
+        "zIndex": 8,
+        "source": "",
+        "version": "1",
+        "updateTime": 1
+      },
+      "4c3b9d6f7c9ae2b9": {
+        "uuid": "4c3b9d6f7c9ae2b9",
+        "title": "09 LT6911UXC",
+        "schematic_uuid": "efc4ac003c402746",
+        "zIndex": 9,
+        "source": "",
+        "version": "1",
+        "updateTime": 1
+      },
+      "473bab9279796722": {
+        "uuid": "473bab9279796722",
+        "title": "10 外置采集与电平转换",
+        "schematic_uuid": "efc4ac003c402746",
+        "zIndex": 10,
+        "source": "",
+        "version": "1",
+        "updateTime": 1
+      },
+      "44979961d46facff": {
+        "uuid": "44979961d46facff",
+        "title": "11 TF卡与调试",
+        "schematic_uuid": "efc4ac003c402746",
+        "zIndex": 11,
+        "source": "",
+        "version": "1",
+        "updateTime": 1
+      },
+      "ca70aab91c34c31e": {
+        "uuid": "ca70aab91c34c31e",
+        "title": "12 ATX控制",
+        "schematic_uuid": "efc4ac003c402746",
+        "zIndex": 12,
         "source": "",
         "version": "1",
         "updateTime": 1
